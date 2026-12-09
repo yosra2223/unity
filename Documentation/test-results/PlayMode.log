@@ -1,0 +1,942 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 24200)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 52676)
+VBCSCompiler prewarm took 35.05 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.11f1 (34837772f4f8) revision 3441527'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-MOHAMED AMINE" at "2026-12-09T11:49:02.9414543Z"
+OS: 'Windows 11  (10.0.26200) Core' Language: 'fr' Physical Memory: 14173 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-09T11:49:02Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 6500, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.19.0'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-MOHAMED AMINE"
+[Licensing::IpcConnector] LicenseClient-MOHAMED AMINE channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-MOHAMED AMINE-1.19.0" at "2026-12-09T11:49:03.0304129Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 25268, path: "C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              03ba5d1804884c519ef90a25e6a38a7c
+  Correlation Id:          53880a1b7aee55d88145ec4de570c4ed
+  External correlation Id: 4099809151113257236
+  Machine Id:              9/4FLxYCcuq/qmOFx8oEdlq4Pc8=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-MOHAMED AMINE-1.19.0" (connect: 0.00s, validation: 0.00s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-MOHAMED AMINE-1.19.0-notifications" at "2026-12-09T11:49:03.1006527Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 11270712242548-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Module] Licensing Background thread has ended after 0.16s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Unity.exe
+-batchmode
+-buildTarget
+Win64
+-projectPath
+C:\Users\MOHAMED AMINE\My project (1)
+-logFile
+C:\Users\MOHAMED AMINE\My project (1)\Documentation\test-results\PlayMode.log
+-fireReadyDesktop
+-nographics
+-runTests
+-testPlatform
+PlayMode
+-testResults
+C:\Users\MOHAMED AMINE\My project (1)\Documentation\test-results\PlayMode.xml
+Successfully changed project path to: C:\Users\MOHAMED AMINE\My project (1)
+C:/Users/MOHAMED AMINE/My project (1)
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [42940]  Target information:
+
+Player connection [42940]  * "[IP] 192.168.56.1 [Port] 55505 [Flags] 2 [Guid] 2456677983 [EditorId] 2456677983 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [42940]  * "[IP] 192.168.11.100 [Port] 55505 [Flags] 2 [Guid] 2456677983 [EditorId] 2456677983 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [42940]  * "[IP] 192.168.12.100 [Port] 55505 [Flags] 2 [Guid] 2456677983 [EditorId] 2456677983 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [42940]  * "[IP] 172.18.208.1 [Port] 55505 [Flags] 2 [Guid] 2456677983 [EditorId] 2456677983 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [42940]  * "[IP] 192.168.1.123 [Port] 55505 [Flags] 2 [Guid] 2456677983 [EditorId] 2456677983 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [42940] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [42940] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-8576" after 0.6 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: be81bb9e8cd2150b25917a801fcbcc6f
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/MOHAMED AMINE/My project (1)Unity Data Store running and initialised
+Targeting platform: Win64
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.11f1 (34837772f4f8)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/MOHAMED AMINE/My project (1)/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56576
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.009603 seconds.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.392 seconds
+Domain Reload Profiling: 2620ms
+	BeginReloadAssembly (292ms)
+		CreateAndSetChildDomain (14ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (34ms)
+	initialDomainReloadingComplete (161ms)
+	LoadAllAssembliesAndSetupDomain (728ms)
+		LoadAssemblies (270ms)
+		TypeCache.Refresh (473ms)
+			TypeCache.ScanAssembly (441ms)
+		AnalyzeDomain (3ms)
+	FinalizeReload (1394ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (22ms)
+			BeforeProcessingInitializeOnLoad (222ms)
+			ProcessInitializeOnLoadAttributes (217ms)
+			ProcessInitializeOnLoadMethodAttributes (519ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 62 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.collab-proxy@2.14.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96)
+    com.unity.ide.rider@3.1.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.28 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.1 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.inputsystem@2436e68c60c4)
+    com.unity.xr.core-utils@2.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.core-utils@a8b900321199)
+    com.unity.xr.interaction.toolkit@3.6.1 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.interaction.toolkit@530ce2e6c59e)
+    com.unity.xr.management@4.7.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.management@2ad85c7dd480)
+    com.unity.xr.openxr@1.18.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.openxr@b5b77b4027be)
+    com.unity.xr.legacyinputhelpers@3.0.1 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.legacyinputhelpers@3f62d634f63b)
+    com.unity.searcher@4.9.5 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.render-pipelines.universal@dd3d9560a6c5)
+    com.unity.test-framework@1.8.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6)
+    com.unity.ugui@2.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.ugui@94a7352bff9c)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.mathematics@1.4.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.render-pipelines.core@8e1845564a47)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.shadergraph@807b608040c3)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.collections@c70d71c1212e)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.test-framework.performance@816c370aad5b)
+[Subsystems] Looking for new subsystems at path C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.openxr@b5b77b4027be
+[Subsystems] Novel subsystem found at Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/MOHAMED AMINE/My project (1)/Assets
+[Subsystems] Discovering subsystems at path C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.openxr@b5b77b4027be
+[Subsystems] No descriptors matched for  examples in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json.
+[Package Manager] Done registering packages in 0.04 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/MOHAMED AMINE/My project (1)
+DisplayProgressbar: Compiling Scripts
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 1s32ms
+[ 839/1095  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.82 seconds), 1 items updated, 1095 evaluated
+AssetDatabase: script compilation time: 2.136161s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 13.03 ms, found 9 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.252 seconds
+Domain Reload Profiling: 4937ms
+	BeginReloadAssembly (717ms)
+		DisableScriptedObjects (93ms)
+		CreateAndSetChildDomain (225ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (147ms)
+	LoadAllAssembliesAndSetupDomain (1766ms)
+		LoadAssemblies (955ms)
+		TypeCache.Refresh (371ms)
+			TypeCache.ScanAssembly (331ms)
+		AnalyzeDomain (183ms)
+			BuildScriptInfoCaches (167ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (2254ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (7ms)
+			InitializePlatformSupportModulesInManaged (18ms)
+			BeforeProcessingInitializeOnLoad (273ms)
+			ProcessInitializeOnLoadAttributes (588ms)
+			ProcessInitializeOnLoadMethodAttributes (281ms)
+			AfterProcessingInitializeOnLoad (21ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (52ms)
+Starting new worker id: 0 with log in C:/Users/MOHAMED AMINE/My project (1)/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=90a3f5735cceab1428fea8fbbb75394f): Total: 8.669 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3385 ms
+		Asset DB Callback time: managed=90 ms, native=52 ms
+		Scripting: domain reloads=1, domain reload time=2852 ms, compile time=2143 ms, other=145 ms
+		Project Asset Count: scripts=1428, non-scripts=2237
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 56.885ms
+	ApplyChangesToAssetFolders: 1.596ms
+	Scan: 192.786ms
+	Collect global state as custom dependencies: 42.607ms
+	CategorizeScriptCompilationAssets: 64.064ms
+	ProcessAssetsWithTransientArtifactChanges: 209.102ms
+	CategorizeAssets: 143.752ms
+	CompileScripts: 2142.784ms
+	ImportOutOfDateAssets: 2323.506ms (2294.936ms without children)
+		ReloadNativeAssets: 0.104ms
+		UnloadImportedAssets: 4.048ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.132ms
+		ImportSchedulerStart: 22.278ms
+	PostProcessAllAssets: 90.348ms
+		MonoPostProcessAllAssets: 90.134ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 48.585ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 5.165ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.343ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 2.127ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.700ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.394ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.568ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.558ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.545ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.418ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.385ms
+			SyncVS.PostprocessSyncProject 0.192ms
+	UnloadStreamsBegin: 4.248ms
+	PersistCurrentRevisions: 0.454ms
+	GenerateScriptTypeHashes: 5.229ms
+	GenerateScriptTypeSerializationHashes: 9.759ms
+	Untracked: 3331.778ms
+
+Application.AssetDatabase Initial Refresh End
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Scanning for USB devices : 1.412ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-FireReadyVR_Evacuation
+Unloading 27 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5854 unused Assets / (3.7 MB). Loaded Objects now: 6928.
+Memory consumption went from 388.3 MB to 384.6 MB.
+Total: 33.095000 ms (FindLiveObjects: 1.308700 ms CreateObjectMapping: 1.609500 ms MarkObjects: 24.812300 ms  DeleteObjects: 4.595500 ms)
+
+Microsoft Media Foundation video decoding to texture disabled: graphics device is Null, only Direct3D 11 and Direct3D 12 (only on desktop) are supported for hardware-accelerated video decoding.
+[Project] Loading completed in 14.953 seconds
+	Project init time: 				13.901 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.605 seconds
+		Asset Database init time: 		1.094 seconds
+		Global illumination init time: 	0.004 seconds
+		Assemblies load time: 			2.739 seconds
+		Unity extensions init time: 	0.075 seconds
+		Asset Database refresh time: 	8.669 seconds
+	Scene opening time: 			0.580 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796816957832,"processId":8576,"projectLoad":14.9529349,"projectInit":13.9007714,"templateInit":0.0,"packageManagerInit":0.6046389,"assetDatabaseInit":1.0943948,"globalIlluminationInit":0.0044312,"assembliesLoad":2.7389114,"unityExtensionsInit":0.0745951,"assetDatabaseRefresh":8.6691131,"sceneOpening":0.5799979}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796816957833,"processId":8576,"editorVersion":"6000.6.11f1 (34837772f4f8)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+[Licensing::Client] Successfully resolved entitlement details
+Running tests for ExecutionSettings with details:
+targetPlatform = 
+playerHeartbeatTimeout = 600
+filters[0] = 
+   Filter with settings:
+   testMode = PlayMode
+   targetPlatform = 
+   testNames = null
+   groupNames = null
+   categoryNames = null
+   assemblyNames = null
+ignoreTests = {}
+featureFlags = null
+
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:InitializeAndExecuteRun (string[]) (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/Executer.cs:53)
+UnityEditor.TestTools.TestRunner.CommandLineTest.TestStarter:InitializeAndExecuteRun () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/TestStarter.cs:64)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/Executer.cs Line: 53)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+[UnityConnectServicesConfig] config is NOT valid, switching to default
+Created GICache directory at C:/Users/MOHAMED AMINE/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.050s, timestamps: [14.959 - 15.009]
+Unloading 12 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (Unknown). Loaded Objects now: 7096.
+Memory consumption went from 432.6 MB to 432.6 MB.
+Total: 23.945800 ms (FindLiveObjects: 0.731300 ms CreateObjectMapping: 0.313700 ms MarkObjects: 22.130600 ms  DeleteObjects: 0.055800 ms)
+
+Importing 'GUID: cdf8d0fd0a560604d8f92c56ab577b6b - Path: Assets/InitTestScene57192434-0ea6-401a-a44e-c64aed2da682.unity' with importer (DefaultImporter)
+Imported 'GUID: cdf8d0fd0a560604d8f92c56ab577b6b' -> (Import Result ID: '5eaba1725eb8d51607caaf7592214a56') in 0.015 seconds [static dependencies only]. Details - ImportResultOutputID=c98ffd890e27d16a9bc075a159cdbfde DependenciesID=5e2808eae2489bb2b89f7d4e417103cf StaticDependenciesID=b76342e9a4fec3371c8aa59670c6adb8 
+Refreshing native plugins compatible for Editor in 16.75 ms, found 9 plugins.
+
+Asset Pipeline Refresh (id=0ed395c168e67184293f2ec60ff27946): Total: 0.590 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=176 ms
+		Asset DB Callback time: managed=356 ms, native=52 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1428, non-scripts=2238
+		Asset File Changes: new=1, changed=1, moved=0, deleted=0
+		Scan Filter Count: 2
+	ApplyChangesToAssetFolders: 0.226ms
+	Scan: 52.495ms
+	Collect global state as custom dependencies: 0.991ms
+	OnSourceAssetsModified: 2.462ms
+	ProcessAssetsWithTransientArtifactChanges: 0.123ms
+	CategorizeAssets: 87.334ms
+	ImportOutOfDateAssets: 26.532ms (1.143ms without children)
+		ImportManagerImport: 23.172ms (2.999ms without children)
+			UpdateCategorizedAssets: 0.067ms
+		ReloadNativeAssets: 0.083ms
+		UnloadImportedAssets: 0.512ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.099ms
+		ImportSchedulerStart: 0.512ms
+	PostProcessAllAssets: 383.833ms
+		XRBuildSystem.XRAssetImported 26.718ms
+		VersionControlSettings.HiddenFilePostprocess 0.687ms
+		VCAutoAddAssetPostprocess 0.683ms
+		MonoPostProcessAllAssets: 350.536ms
+			AssetPostprocessor.OnPostprocessAllAssets 214.396ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 34.349ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 34.242ms
+			AssetCallbacks.OnPostprocessAllAssets 28.085ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 14.099ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 4.322ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.574ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.359ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.313ms
+			AssetChangedListener.OnPostprocessAllAssets 1.112ms
+			PostProcessor.OnPostprocessAllAssets 1.102ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.041ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.970ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.895ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.783ms
+			AssetEvents.OnPostprocessAllAssets 0.583ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.521ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.481ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.379ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.348ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.341ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.273ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.251ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.233ms
+			SyncVS.PostprocessSyncProject 0.072ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.056ms
+	PostAssetChangesProfiler: 23.377ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.476ms
+	PersistCurrentRevisions: 1.240ms
+	UnloadStreamsEnd: 0.082ms
+	Untracked: 11.093ms
+
+Executing IPrebuildSetup for: Unity.PerformanceTesting.Editor.TestRunBuilder.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<ExecuteMethods>d__8<UnityEngine.TestTools.IPrebuildSetup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:48)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<Execute>d__7<UnityEngine.TestTools.IPrebuildSetup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:34)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteStep () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:194)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteCallback () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:129)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs Line: 48)
+
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            6.103 ms
+	Integration:            274.135 ms
+	Integration of assets:  0.013 ms
+	Thread Wait Time:       0.460 ms
+	Total Operation Time:   280.711 ms
+Worker ready: AssetImportWorkerHW0 0
+Unloading 53 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 0.411400 ms
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Loaded scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+	Deserialize:            320.456 ms
+	Integration:            394.475 ms
+	Integration of assets:  45.421 ms
+	Thread Wait Time:       1.583 ms
+	Total Operation Time:   761.935 ms
+Unloading 183 unused Assets / (194.4 KB). Loaded Objects now: 8495.
+Memory consumption went from 456.8 MB to 456.7 MB.
+Total: 35.719600 ms (FindLiveObjects: 1.476600 ms CreateObjectMapping: 0.524600 ms MarkObjects: 30.050900 ms  DeleteObjects: 2.853300 ms)
+
+Rapport sauvegardé : C:/Users/MOHAMED AMINE/AppData/LocalLow/FireReadyVR/FireReadyVR_Evacuation\EvacuationReports\eb49b80670cd473c9ed485abf2117ce7.json
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FireReadyVR.Evacuation.ReportManager:Save (FireReadyVR.Evacuation.ModuleResult) (at Assets/FireReadyVR/Scripts/Evaluation/ReportManager.cs:18)
+FireReadyVR.Evacuation.GameManager:Complete () (at Assets/FireReadyVR/Scripts/Core/GameManager.cs:61)
+FireReadyVR.Evacuation.AssemblyPoint:OnTriggerEnter (UnityEngine.Collider) (at Assets/FireReadyVR/Scripts/Evacuation/AssemblyPoint.cs:8)
+
+(Filename: Assets/FireReadyVR/Scripts/Evaluation/ReportManager.cs Line: 18)
+
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 61.298500 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+	Deserialize:            93.120 ms
+	Integration:            117.793 ms
+	Integration of assets:  0.267 ms
+	Thread Wait Time:       2.535 ms
+	Total Operation Time:   213.715 ms
+Unloading 42 unused Assets / (219.6 KB). Loaded Objects now: 8043.
+Memory consumption went from 455.8 MB to 455.6 MB.
+Total: 35.569600 ms (FindLiveObjects: 1.864300 ms CreateObjectMapping: 0.609000 ms MarkObjects: 31.602300 ms  DeleteObjects: 0.569200 ms)
+
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 6.916800 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+	Deserialize:            110.874 ms
+	Integration:            83.219 ms
+	Integration of assets:  0.545 ms
+	Thread Wait Time:       16.883 ms
+	Total Operation Time:   211.521 ms
+Unloading 22 unused Assets / (49.6 KB). Loaded Objects now: 8502.
+Memory consumption went from 456.5 MB to 456.5 MB.
+Total: 38.216800 ms (FindLiveObjects: 2.545700 ms CreateObjectMapping: 0.634000 ms MarkObjects: 34.166000 ms  DeleteObjects: 0.282600 ms)
+
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 7.643100 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+	Deserialize:            68.970 ms
+	Integration:            55.574 ms
+	Integration of assets:  0.158 ms
+	Thread Wait Time:       0.797 ms
+	Total Operation Time:   125.499 ms
+Unloading 46 unused Assets / (218.7 KB). Loaded Objects now: 8043.
+Memory consumption went from 456.0 MB to 455.8 MB.
+Total: 29.688000 ms (FindLiveObjects: 0.964200 ms CreateObjectMapping: 1.200600 ms MarkObjects: 26.351800 ms  DeleteObjects: 0.365500 ms)
+
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 3.913200 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+	Deserialize:            76.698 ms
+	Integration:            67.029 ms
+	Integration of assets:  0.191 ms
+	Thread Wait Time:       0.567 ms
+	Total Operation Time:   144.484 ms
+Unloading 22 unused Assets / (50.7 KB). Loaded Objects now: 8502.
+Memory consumption went from 456.5 MB to 456.5 MB.
+Total: 35.409500 ms (FindLiveObjects: 1.296900 ms CreateObjectMapping: 0.655300 ms MarkObjects: 32.793800 ms  DeleteObjects: 0.262000 ms)
+
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 7.423300 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+	Deserialize:            82.746 ms
+	Integration:            66.800 ms
+	Integration of assets:  0.171 ms
+	Thread Wait Time:       0.678 ms
+	Total Operation Time:   150.395 ms
+Unloading 46 unused Assets / (282.4 KB). Loaded Objects now: 8043.
+Memory consumption went from 456.0 MB to 455.7 MB.
+Total: 32.651600 ms (FindLiveObjects: 1.685800 ms CreateObjectMapping: 0.705600 ms MarkObjects: 29.242700 ms  DeleteObjects: 0.346500 ms)
+
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.833500 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+	Deserialize:            81.680 ms
+	Integration:            55.569 ms
+	Integration of assets:  0.203 ms
+	Thread Wait Time:       0.684 ms
+	Total Operation Time:   138.136 ms
+Unloading 22 unused Assets / (78.8 KB). Loaded Objects now: 8502.
+Memory consumption went from 456.6 MB to 456.5 MB.
+Total: 31.459500 ms (FindLiveObjects: 1.681700 ms CreateObjectMapping: 0.637200 ms MarkObjects: 27.652800 ms  DeleteObjects: 0.496300 ms)
+
+Rapport sauvegardé : C:/Users/MOHAMED AMINE/AppData/LocalLow/FireReadyVR/FireReadyVR_Evacuation\EvacuationReports\f382f54d8a834ff19bcb3c278c78aa88.json
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FireReadyVR.Evacuation.ReportManager:Save (FireReadyVR.Evacuation.ModuleResult) (at Assets/FireReadyVR/Scripts/Evaluation/ReportManager.cs:18)
+FireReadyVR.Evacuation.GameManager:Complete () (at Assets/FireReadyVR/Scripts/Core/GameManager.cs:61)
+FireReadyVR.Evacuation.AssemblyPoint:OnTriggerEnter (UnityEngine.Collider) (at Assets/FireReadyVR/Scripts/Evacuation/AssemblyPoint.cs:8)
+
+(Filename: Assets/FireReadyVR/Scripts/Evaluation/ReportManager.cs Line: 18)
+
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 10.526900 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+	Deserialize:            64.860 ms
+	Integration:            65.761 ms
+	Integration of assets:  0.252 ms
+	Thread Wait Time:       0.824 ms
+	Total Operation Time:   131.697 ms
+Unloading 46 unused Assets / (223.3 KB). Loaded Objects now: 8043.
+Memory consumption went from 456.1 MB to 455.9 MB.
+Total: 38.870000 ms (FindLiveObjects: 2.346000 ms CreateObjectMapping: 2.206000 ms MarkObjects: 32.728800 ms  DeleteObjects: 0.841600 ms)
+
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 6.279700 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+	Deserialize:            128.640 ms
+	Integration:            71.036 ms
+	Integration of assets:  0.433 ms
+	Thread Wait Time:       13.726 ms
+	Total Operation Time:   213.835 ms
+Unloading 22 unused Assets / (50.7 KB). Loaded Objects now: 8502.
+Memory consumption went from 456.7 MB to 456.6 MB.
+Total: 34.637500 ms (FindLiveObjects: 1.918000 ms CreateObjectMapping: 1.090400 ms MarkObjects: 31.161600 ms  DeleteObjects: 0.137500 ms)
+
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 7.588400 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+	Deserialize:            55.216 ms
+	Integration:            53.727 ms
+	Integration of assets:  0.150 ms
+	Thread Wait Time:       0.558 ms
+	Total Operation Time:   109.651 ms
+Unloading 46 unused Assets / (220.3 KB). Loaded Objects now: 8043.
+Memory consumption went from 456.1 MB to 455.9 MB.
+Total: 27.911600 ms (FindLiveObjects: 1.381400 ms CreateObjectMapping: 1.086100 ms MarkObjects: 24.619400 ms  DeleteObjects: 0.425200 ms)
+
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 6.845600 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+	Deserialize:            70.121 ms
+	Integration:            62.915 ms
+	Integration of assets:  0.327 ms
+	Thread Wait Time:       0.789 ms
+	Total Operation Time:   134.152 ms
+Unloading 22 unused Assets / (46.7 KB). Loaded Objects now: 8502.
+Memory consumption went from 456.7 MB to 456.6 MB.
+Total: 42.053100 ms (FindLiveObjects: 1.755100 ms CreateObjectMapping: 0.483200 ms MarkObjects: 38.852400 ms  DeleteObjects: 0.254100 ms)
+
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 6.762600 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+	Deserialize:            73.325 ms
+	Integration:            50.579 ms
+	Integration of assets:  0.194 ms
+	Thread Wait Time:       0.844 ms
+	Total Operation Time:   124.942 ms
+Unloading 33 unused Assets / (64.1 KB). Loaded Objects now: 8056.
+Memory consumption went from 456.1 MB to 456.1 MB.
+Total: 25.342200 ms (FindLiveObjects: 1.083900 ms CreateObjectMapping: 0.292700 ms MarkObjects: 23.095200 ms  DeleteObjects: 0.439300 ms)
+
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.979500 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+	Deserialize:            79.733 ms
+	Integration:            52.626 ms
+	Integration of assets:  0.285 ms
+	Thread Wait Time:       0.734 ms
+	Total Operation Time:   133.379 ms
+Unloading 22 unused Assets / (49.9 KB). Loaded Objects now: 8504.
+Memory consumption went from 456.8 MB to 456.8 MB.
+Total: 23.103700 ms (FindLiveObjects: 1.238100 ms CreateObjectMapping: 0.437200 ms MarkObjects: 20.903500 ms  DeleteObjects: 0.182500 ms)
+
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 8.879100 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+	Deserialize:            96.616 ms
+	Integration:            57.326 ms
+	Integration of assets:  0.250 ms
+	Thread Wait Time:       0.816 ms
+	Total Operation Time:   155.008 ms
+Unloading 48 unused Assets / (202.3 KB). Loaded Objects now: 8043.
+Memory consumption went from 456.2 MB to 456.0 MB.
+Total: 31.205100 ms (FindLiveObjects: 2.159900 ms CreateObjectMapping: 0.522400 ms MarkObjects: 27.648400 ms  DeleteObjects: 0.485100 ms)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 3.573300 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+	Deserialize:            59.213 ms
+	Integration:            55.666 ms
+	Integration of assets:  0.079 ms
+	Thread Wait Time:       0.348 ms
+	Total Operation Time:   115.305 ms
+Unloading 15 unused Assets / (12.1 KB). Loaded Objects now: 8044.
+Memory consumption went from 456.1 MB to 456.1 MB.
+Total: 33.206200 ms (FindLiveObjects: 1.276900 ms CreateObjectMapping: 0.393600 ms MarkObjects: 30.811200 ms  DeleteObjects: 0.176500 ms)
+
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.215800 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+	Deserialize:            78.907 ms
+	Integration:            57.881 ms
+	Integration of assets:  0.291 ms
+	Thread Wait Time:       0.953 ms
+	Total Operation Time:   138.032 ms
+Unloading 22 unused Assets / (78.9 KB). Loaded Objects now: 8504.
+Memory consumption went from 456.9 MB to 456.8 MB.
+Total: 30.676200 ms (FindLiveObjects: 1.150900 ms CreateObjectMapping: 0.245900 ms MarkObjects: 28.411200 ms  DeleteObjects: 0.177600 ms)
+
+The character with Unicode value \u25B6 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [Texte].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 5.924100 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+	Deserialize:            52.825 ms
+	Integration:            71.101 ms
+	Integration of assets:  0.188 ms
+	Thread Wait Time:       0.856 ms
+	Total Operation Time:   124.971 ms
+Unloading 48 unused Assets / (291.3 KB). Loaded Objects now: 8043.
+Memory consumption went from 456.4 MB to 456.1 MB.
+Total: 37.879300 ms (FindLiveObjects: 1.706500 ms CreateObjectMapping: 0.566500 ms MarkObjects: 34.127900 ms  DeleteObjects: 0.797200 ms)
+
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.283000 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+	Deserialize:            69.398 ms
+	Integration:            61.093 ms
+	Integration of assets:  0.379 ms
+	Thread Wait Time:       0.740 ms
+	Total Operation Time:   131.610 ms
+Unloading 22 unused Assets / (66.6 KB). Loaded Objects now: 8502.
+Memory consumption went from 457.0 MB to 456.9 MB.
+Total: 34.974000 ms (FindLiveObjects: 1.738400 ms CreateObjectMapping: 0.388100 ms MarkObjects: 32.193500 ms  DeleteObjects: 0.203400 ms)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 5.879300 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+	Deserialize:            46.481 ms
+	Integration:            46.891 ms
+	Integration of assets:  0.110 ms
+	Thread Wait Time:       0.279 ms
+	Total Operation Time:   93.761 ms
+Unloading 31 unused Assets / (161.1 KB). Loaded Objects now: 8503.
+Memory consumption went from 457.1 MB to 456.9 MB.
+Total: 26.794300 ms (FindLiveObjects: 1.505200 ms CreateObjectMapping: 0.264000 ms MarkObjects: 24.349100 ms  DeleteObjects: 0.264700 ms)
+
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.787500 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+	Deserialize:            42.386 ms
+	Integration:            40.940 ms
+	Integration of assets:  0.124 ms
+	Thread Wait Time:       0.386 ms
+	Total Operation Time:   83.836 ms
+Unloading 44 unused Assets / (209.2 KB). Loaded Objects now: 8045.
+Memory consumption went from 456.4 MB to 456.2 MB.
+Total: 28.132000 ms (FindLiveObjects: 1.216900 ms CreateObjectMapping: 0.433700 ms MarkObjects: 25.283700 ms  DeleteObjects: 0.579700 ms)
+
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 2.518900 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+	Deserialize:            57.663 ms
+	Integration:            43.310 ms
+	Integration of assets:  0.267 ms
+	Thread Wait Time:       0.740 ms
+	Total Operation Time:   101.980 ms
+Unloading 22 unused Assets / (47.0 KB). Loaded Objects now: 8504.
+Memory consumption went from 457.0 MB to 456.9 MB.
+Total: 21.480600 ms (FindLiveObjects: 1.003500 ms CreateObjectMapping: 0.489300 ms MarkObjects: 18.916200 ms  DeleteObjects: 0.290800 ms)
+
+TrimDiskCacheJob: Current cache size 0mb
+Rapport sauvegardé : C:/Users/MOHAMED AMINE/AppData/LocalLow/FireReadyVR/FireReadyVR_Evacuation\EvacuationReports\81de05d8389c4b0d9ad057ba4fec40d1.json
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FireReadyVR.Evacuation.ReportManager:Save (FireReadyVR.Evacuation.ModuleResult) (at Assets/FireReadyVR/Scripts/Evaluation/ReportManager.cs:18)
+FireReadyVR.Evacuation.GameManager:Complete () (at Assets/FireReadyVR/Scripts/Core/GameManager.cs:61)
+FireReadyVR.Evacuation.AssemblyPoint:OnTriggerEnter (UnityEngine.Collider) (at Assets/FireReadyVR/Scripts/Evacuation/AssemblyPoint.cs:8)
+
+(Filename: Assets/FireReadyVR/Scripts/Evaluation/ReportManager.cs Line: 18)
+
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 6.160700 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+	Deserialize:            68.713 ms
+	Integration:            45.199 ms
+	Integration of assets:  0.158 ms
+	Thread Wait Time:       0.586 ms
+	Total Operation Time:   114.657 ms
+Unloading 48 unused Assets / (283.1 KB). Loaded Objects now: 8043.
+Memory consumption went from 456.4 MB to 456.1 MB.
+Total: 23.851000 ms (FindLiveObjects: 1.821100 ms CreateObjectMapping: 0.653400 ms MarkObjects: 20.312600 ms  DeleteObjects: 0.416900 ms)
+
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 3.565000 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+	Deserialize:            53.834 ms
+	Integration:            40.470 ms
+	Integration of assets:  0.178 ms
+	Thread Wait Time:       5.939 ms
+	Total Operation Time:   100.421 ms
+Unloading 22 unused Assets / (48.8 KB). Loaded Objects now: 8502.
+Memory consumption went from 457.0 MB to 456.9 MB.
+Total: 21.614800 ms (FindLiveObjects: 1.066700 ms CreateObjectMapping: 0.257800 ms MarkObjects: 19.697300 ms  DeleteObjects: 0.162100 ms)
+
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.606400 ms
+Loaded scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+	Deserialize:            40.102 ms
+	Integration:            35.981 ms
+	Integration of assets:  0.143 ms
+	Thread Wait Time:       0.661 ms
+	Total Operation Time:   76.887 ms
+Unloading 46 unused Assets / (145.2 KB). Loaded Objects now: 8043.
+Memory consumption went from 456.3 MB to 456.2 MB.
+Total: 22.499100 ms (FindLiveObjects: 1.337700 ms CreateObjectMapping: 0.244100 ms MarkObjects: 19.155800 ms  DeleteObjects: 1.393900 ms)
+
+Saving results to: C:/Users/MOHAMED AMINE/AppData/LocalLow/FireReadyVR/FireReadyVR_Evacuation\TestResults.xml
+Saving results to: C:\Users\MOHAMED AMINE\My project (1)\Documentation\test-results\PlayMode.xml
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.607 ms
+	Integration:            26.560 ms
+	Integration of assets:  0.010 ms
+	Thread Wait Time:       0.008 ms
+	Total Operation Time:   28.186 ms
+Unloading 12 unused Assets / (62.1 KB). Loaded Objects now: 7125.
+Memory consumption went from 456.1 MB to 456.0 MB.
+Total: 25.199100 ms (FindLiveObjects: 0.974000 ms CreateObjectMapping: 0.369800 ms MarkObjects: 23.221100 ms  DeleteObjects: 0.160800 ms)
+
+Executing IPostBuildCleanup for: Unity.PerformanceTesting.Editor.TestRunBuilder.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<ExecuteMethods>d__8<UnityEngine.TestTools.IPostBuildCleanup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:48)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<Execute>d__7<UnityEngine.TestTools.IPostBuildCleanup>:MoveNext () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:34)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteStep () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:194)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteCallback () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:129)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs Line: 48)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (Unknown). Loaded Objects now: 7130.
+Memory consumption went from 476.1 MB to 476.1 MB.
+Total: 23.709700 ms (FindLiveObjects: 1.044200 ms CreateObjectMapping: 0.693700 ms MarkObjects: 21.500400 ms  DeleteObjects: 0.035900 ms)
+
+Refreshing native plugins compatible for Editor in 16.45 ms, found 9 plugins.
+Asset Pipeline Refresh (id=c4f4b8f94eed60a45a519158755aa68d): Total: 0.178 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+DisplayProgressbar: Undo
+Test run completed. Exiting with code 2 (Failed). One or more tests failed.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitApplication (UnityEditor.TestTools.TestRunner.CommandLineTest.Executer/ReturnCodes,string) (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/Executer.cs:81)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitIfRunIsCompleted () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/Executer.cs:74)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/Executer.cs Line: 81)
+
+MonoPathRemapper: Attempts to remap: 29983; Successful remaps: 17828
+Serialized file version minimum: 22, current 23
+Killing ADB server in 2,2320226 seconds.
+Importing 'GUID: 392f390815eced042858b392bd83a3d4 - Path: Assets/FireReadyVR/Materials/Témoin_socket_attente.mat' with importer (NativeFormatImporter)
+Main Object Name 'Témoin socket attente' does not match filename 'Témoin_socket_attente'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitApplication (UnityEditor.TestTools.TestRunner.CommandLineTest.Executer/ReturnCodes,string) (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/Executer.cs:83)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitIfRunIsCompleted () (at ./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/Executer.cs:74)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[./Library/PackageCache/com.unity.test-framework@01a8b42f9cf6/UnityEditor.TestRunner/CommandLineTest/Executer.cs line 83]
+
+Imported 'GUID: 392f390815eced042858b392bd83a3d4' -> (Import Result ID: '2280cec506e957a23082ebb2804d269b') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=6314ebf37d32ca924680e85d3a776bff DependenciesID=075def23fc8e3983fb2ee5243cb4b7b8 StaticDependenciesID=4a2fcd2fc22fe04c35ab800e6b060d0d 
+Refreshing native plugins compatible for Editor in 10.50 ms, found 9 plugins.
+Asset Pipeline Refresh (id=f4467d12d6328db4ca5d3108157ecfab): Total: 0.101 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-MOHAMED AMINE-1.19.0-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-MOHAMED AMINE-1.19.0 channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000012884, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000010448, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000012884, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000010448, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3280
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796817003757,"processId":8576,"allocatedMemory":15443938,"memoryLabels":[{"Default":194259},{"Permanent":15516},{"NewDelete":70479},{"Thread":4197944},{"Manager":34685},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":849438},{"Material":132},{"GfxDevice":55968},{"Animation":952},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":69120},{"Input":42840},{"JobScheduler":264},{"TextLib":336},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1461744},{"BaseObject":64944},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":19281},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":355817},{"StaticString":3808},{"Utility":2674838},{"Curl":2696},{"PoolAlloc":2264},{"AI":80},{"TypeTree":20997},{"ScriptManager":12688},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":576},{"WebRequest":552},{"VR":49794},{"SceneManager":608},{"Video":64},{"LazyScriptCache":32},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":192},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":464},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14536},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":128},{"EditorUtility":120869},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4643544},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":40465},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":290},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3234},{"Windowing":456},{"Licensing":12766},{"AssetReference":32},{"IPCStream":32}]}

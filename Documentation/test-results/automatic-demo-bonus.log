@@ -1,0 +1,35 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 69928)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 68144)
+VBCSCompiler prewarm took 72.22 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.11f1 (34837772f4f8) revision 3441527'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Core' Language: 'fr' Physical Memory: 14173 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-08T19:02:28Z
+[Licensing::IpcConnector] Connection to channel LicenseClient-MOHAMED AMINE refused
+[Licensing::Module] Successfully launched the LicensingClient (PId: 65340)
+Assertion failed on expression: 'SUCCEEDED(hr)'
+Assertion failed on expression: 'wmiOpened'
+Assertion failed on expression: 'ERROR_SUCCESS == status'
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Unity.exe
+-batchmode
+-nographics
+-fireReadyDesktop
+-projectPath
+C:\Users\MOHAMED AMINE\My project (1)
+-runTests
+-testPlatform
+PlayMode
+-testFilter
+AutomaticDemoCompletesRealRouteWithoutErrors
+-testResults
+C:\Users\MOHAMED AMINE\My project (1)\Documentation\test-results\automatic-demo-bonus.xml
+-logFile
+C:\Users\MOHAMED AMINE\My project (1)\Documentation\test-results\automatic-demo-bonus.log
+Successfully changed project path to: C:\Users\MOHAMED AMINE\My project (1)
+C:/Users/MOHAMED AMINE/My project (1)
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 1

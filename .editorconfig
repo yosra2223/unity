@@ -1,0 +1,4 @@
+root = true
+
+[Library/PackageCache/com.unity.xr.arfoundation@*/Editor/**/*.cs]
+dotnet_diagnostic.UAC0005.severity = none

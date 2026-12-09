@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-08 12:36:46Z" end-time="2026-12-08 12:36:53Z" duration="7,580252">
+  <test-suite type="TestSuite" id="1016" name="FireReadyVR_Evacuation" fullname="FireReadyVR_Evacuation" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-08 12:36:46Z" end-time="2026-12-08 12:36:53Z" duration="7.580252" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1028" name="FireReadyVR.Evacuation.PlayModeTests.dll" fullname="C:/Users/MOHAMED AMINE/My project (1)/tmp/AutomaticDemoValidation/Library/ScriptAssemblies/FireReadyVR.Evacuation.PlayModeTests.dll" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-08 12:36:46Z" end-time="2026-12-08 12:36:53Z" duration="7.553694" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="43904" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1017" name="ScenarioPlayModeTests" fullname="ScenarioPlayModeTests" classname="ScenarioPlayModeTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-08 12:36:46Z" end-time="2026-12-08 12:36:53Z" duration="7.547059" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1026" name="AutomaticDemoCompletesRealRouteWithoutErrors" fullname="ScenarioPlayModeTests.AutomaticDemoCompletesRealRouteWithoutErrors" methodname="AutomaticDemoCompletesRealRouteWithoutErrors" classname="ScenarioPlayModeTests" runstate="Runnable" seed="1488710732" result="Passed" start-time="2026-12-08 12:36:46Z" end-time="2026-12-08 12:36:53Z" duration="7.490128" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Rapport sauvegardé : C:/Users/MOHAMED AMINE/AppData/LocalLow/FireReadyVR/FireReadyVR_Evacuation\EvacuationReports\4ce3db2c64944f0692869c0d69f21d64.json
+Saving results to: C:/Users/MOHAMED AMINE/AppData/LocalLow/FireReadyVR/FireReadyVR_Evacuation\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,1171 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 62448)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 62172)
+VBCSCompiler prewarm took 54.50 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.11f1 (34837772f4f8) revision 3441527'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-MOHAMED AMINE" at "2026-12-09T12:05:21.04894Z"
+OS: 'Windows 11  (10.0.26200) Core' Language: 'fr' Physical Memory: 14173 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-09T12:05:21Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 6500, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.19.0'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-MOHAMED AMINE"
+[Licensing::IpcConnector] LicenseClient-MOHAMED AMINE channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-MOHAMED AMINE-1.19.0" at "2026-12-09T12:05:21.1762778Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 25268, path: "C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              a9c2cf3222f044f5a021bdd0ebb627cb
+  Correlation Id:          53880a1b7aee55d88145ec4de570c4ed
+  External correlation Id: 462093926716692704
+  Machine Id:              9/4FLxYCcuq/qmOFx8oEdlq4Pc8=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-MOHAMED AMINE-1.19.0" (connect: 0.00s, validation: 0.00s, handshake: 0.08s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-MOHAMED AMINE-1.19.0-notifications" at "2026-12-09T12:05:21.2592324Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 11270712242548-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.23s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Unity.exe
+-batchmode
+-buildTarget
+Win64
+-projectPath
+C:\Users\MOHAMED AMINE\My project (1)
+-logFile
+C:\Users\MOHAMED AMINE\My project (1)\Documentation\test-results\grab-socket-windows-build-final.log
+-fireReadyDesktop
+-quit
+-executeMethod
+EvacuationBuild.Windows
+Successfully changed project path to: C:\Users\MOHAMED AMINE\My project (1)
+C:/Users/MOHAMED AMINE/My project (1)
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [5996]  Target information:
+
+Player connection [5996]  * "[IP] 192.168.56.1 [Port] 55505 [Flags] 2 [Guid] 3929832396 [EditorId] 3929832396 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [5996]  * "[IP] 192.168.11.100 [Port] 55505 [Flags] 2 [Guid] 3929832396 [EditorId] 3929832396 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [5996]  * "[IP] 192.168.12.100 [Port] 55505 [Flags] 2 [Guid] 3929832396 [EditorId] 3929832396 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [5996]  * "[IP] 172.18.208.1 [Port] 55505 [Flags] 2 [Guid] 3929832396 [EditorId] 3929832396 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [5996]  * "[IP] 192.168.1.123 [Port] 55505 [Flags] 2 [Guid] 3929832396 [EditorId] 3929832396 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [5996] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [5996] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-30648" after 0.8 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: be81bb9e8cd2150b25917a801fcbcc6f
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/MOHAMED AMINE/My project (1)Unity Data Store running and initialised
+Targeting platform: Win64
+Refreshing native plugins compatible for Editor in 4.40 ms, found 0 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.11f1 (34837772f4f8)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/MOHAMED AMINE/My project (1)/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        AMD Radeon (TM) Graphics (ID=0x15e7)
+    Vendor:          ATI
+    VRAM:            7086 MB
+    App VRAM Budget: 8406 MB
+    Driver:          31.0.21914.9003
+    Unified Memory Architecture
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56648
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.021923 seconds.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.082 seconds
+Domain Reload Profiling: 5264ms
+	BeginReloadAssembly (490ms)
+		CreateAndSetChildDomain (11ms)
+	RebuildCommonClasses (16ms)
+	RebuildNativeTypeToScriptingClass (52ms)
+	initialDomainReloadingComplete (299ms)
+	LoadAllAssembliesAndSetupDomain (1320ms)
+		LoadAssemblies (471ms)
+		TypeCache.Refresh (879ms)
+			TypeCache.ScanAssembly (825ms)
+		AnalyzeDomain (4ms)
+	FinalizeReload (3086ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (36ms)
+			BeforeProcessingInitializeOnLoad (382ms)
+			ProcessInitializeOnLoadAttributes (350ms)
+			ProcessInitializeOnLoadMethodAttributes (1567ms)
+			EditorAssembliesLoaded (5ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 62 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.collab-proxy@2.14.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96)
+    com.unity.ide.rider@3.1.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.28 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.1 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.inputsystem@2436e68c60c4)
+    com.unity.xr.core-utils@2.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.core-utils@a8b900321199)
+    com.unity.xr.interaction.toolkit@3.6.1 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.interaction.toolkit@530ce2e6c59e)
+    com.unity.xr.management@4.7.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.management@2ad85c7dd480)
+    com.unity.xr.openxr@1.18.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.openxr@b5b77b4027be)
+    com.unity.xr.legacyinputhelpers@3.0.1 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.legacyinputhelpers@3f62d634f63b)
+    com.unity.searcher@4.9.5 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.render-pipelines.universal@dd3d9560a6c5)
+    com.unity.test-framework@1.8.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6)
+    com.unity.ugui@2.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.ugui@94a7352bff9c)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.mathematics@1.4.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.render-pipelines.core@8e1845564a47)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.shadergraph@807b608040c3)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.collections@c70d71c1212e)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.test-framework.performance@816c370aad5b)
+[Subsystems] Looking for new subsystems at path C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.openxr@b5b77b4027be
+[Subsystems] Novel subsystem found at Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/MOHAMED AMINE/My project (1)/Assets
+[Subsystems] Discovering subsystems at path C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.openxr@b5b77b4027be
+[Subsystems] No descriptors matched for  examples in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json.
+[Package Manager] Done registering packages in 0.07 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/MOHAMED AMINE/My project (1)
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 6s63ms
+[ 367/1095  0s] WriteResponseFile Library/Bee/artifacts/rsp/4747638433968585886.rsp
+[ 835/1095  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1079/1095  2s] Csc Library/Bee/artifacts/1900b0aE.dag/FireReadyVR.Evacuation.dll (+2 others)
+Assets\FireReadyVR\Scripts\Core\AutomaticDemo.cs(137,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\FireReadyVR\Scripts\Core\AutomaticDemo.cs(137,28): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+[1083/1095  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/FireReadyVR.Evacuation.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/FireReadyVR.Evacuation.Tests.dll, with 149 defines and 304 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1084/1095  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/FireReadyVR.Evacuation.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/FireReadyVR.Evacuation.dll, with 151 defines and 309 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1085/1095  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/FireReadyVR.Evacuation.PlayModeTests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/FireReadyVR.Evacuation.PlayModeTests.dll, with 151 defines and 296 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1086/1095  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/FireReadyVR.Evacuation.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/FireReadyVR.Evacuation.Editor.dll, with 149 defines and 321 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1091/1095  0s] CopyFiles Library/ScriptAssemblies/FireReadyVR.Evacuation.pdb
+[1094/1095  0s] CopyFiles Library/ScriptAssemblies/FireReadyVR.Evacuation.dll
+*** Tundra build success (5.73 seconds), 9 items updated, 1095 evaluated
+Assets\FireReadyVR\Scripts\Core\AutomaticDemo.cs(137,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\FireReadyVR\Scripts\Core\AutomaticDemo.cs(137,28): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+AssetDatabase: script compilation time: 8.583586s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 41.39 ms, found 9 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.551 seconds
+Domain Reload Profiling: 7641ms
+	BeginReloadAssembly (1060ms)
+		DisableScriptedObjects (89ms)
+		CreateAndSetChildDomain (290ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (50ms)
+	initialDomainReloadingComplete (276ms)
+	LoadAllAssembliesAndSetupDomain (2669ms)
+		LoadAssemblies (1514ms)
+		TypeCache.Refresh (612ms)
+			TypeCache.ScanAssembly (559ms)
+		AnalyzeDomain (310ms)
+			BuildScriptInfoCaches (285ms)
+			ResolveRequiredComponents (20ms)
+	FinalizeReload (3555ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (9ms)
+			InitializePlatformSupportModulesInManaged (25ms)
+			BeforeProcessingInitializeOnLoad (408ms)
+			ProcessInitializeOnLoadAttributes (923ms)
+			ProcessInitializeOnLoadMethodAttributes (551ms)
+			AfterProcessingInitializeOnLoad (56ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (81ms)
+Starting new worker id: 0 with log in C:/Users/MOHAMED AMINE/My project (1)/Logs/AssetImportWorkerHW0.log
+Refreshing native plugins compatible for Editor in 22.19 ms, found 9 plugins.
+
+Asset Pipeline Refresh (id=79b4086cc5e3496428c1d73dca161481): Total: 21.659 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=6137 ms
+		Asset DB Callback time: managed=2183 ms, native=151 ms
+		Scripting: domain reloads=1, domain reload time=4329 ms, compile time=8592 ms, other=262 ms
+		Project Asset Count: scripts=1428, non-scripts=2237
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 92.344ms
+	ApplyChangesToAssetFolders: 3.727ms
+	Scan: 583.405ms
+	Collect global state as custom dependencies: 72.452ms
+	OnSourceAssetsModified: 3.131ms
+	CategorizeScriptCompilationAssets: 163.389ms
+	ProcessAssetsWithTransientArtifactChanges: 277.236ms
+	CategorizeAssets: 388.063ms
+	CompileScripts: 8591.965ms
+	ImportOutOfDateAssets: 3694.805ms (3651.105ms without children)
+		ReloadNativeAssets: 1.056ms
+		UnloadImportedAssets: 5.520ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.752ms
+		ImportSchedulerStart: 34.364ms
+	PostProcessAllAssets: 2208.821ms
+		VCAutoAddAssetPostprocess 7.955ms
+		XRBuildSystem.XRAssetImported 6.609ms
+		PostProcessCallbackCreateDeferredMaterials 2.232ms
+		WindowTitlePostprocess 0.567ms
+		ShaderAssetModifiedCallback 0.541ms
+		MonoPostProcessAllAssets: 2181.868ms
+			AssetPostprocessor.OnPostprocessAllAssets 1720.169ms
+			AssetCallbacks.OnPostprocessAllAssets 131.942ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 95.903ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 64.273ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 19.593ms
+			AssetChangedListener.OnPostprocessAllAssets 14.627ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 13.124ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 12.541ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 9.182ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 8.946ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 4.854ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 4.187ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 4.056ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 3.097ms
+			MaterialPostprocessor.OnPostprocessAllAssets 2.179ms
+			PostProcessor.OnPostprocessAllAssets 2.030ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 1.911ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.817ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 1.594ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.342ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 1.299ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 1.196ms
+			ThemePostprocessor.OnPostprocessAllAssets 1.135ms
+			AssetEvents.OnPostprocessAllAssets 1.126ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 1.068ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.928ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.696ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.680ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.632ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.536ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.498ms
+			SyncVS.PostprocessSyncProject 0.441ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.407ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.366ms
+	PostAssetChangesProfiler: 42.412ms
+	UnloadStreamsBegin: 4.808ms
+	PersistCurrentRevisions: 0.253ms
+	GenerateScriptTypeHashes: 9.446ms
+	GenerateScriptTypeSerializationHashes: 18.611ms
+	Untracked: 5442.110ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+Scanning for USB devices : 4.747ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-FireReadyVR_Evacuation
+Unloading 33 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5855 unused Assets / (7.9 MB). Loaded Objects now: 6934.
+Memory consumption went from 417.7 MB to 409.8 MB.
+Total: 41.230000 ms (FindLiveObjects: 1.471200 ms CreateObjectMapping: 1.715900 ms MarkObjects: 28.029600 ms  DeleteObjects: 8.864100 ms)
+
+Asset Pipeline Refresh (id=780a674666d627a49b3828e0e4477cc4): Total: 0.290 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: 'e2ac2069ada15a54339707a80d83aba2') in 0.024 seconds [static dependencies only]. Details - ImportResultOutputID=054c890a8f4b6dddbea933bc5e4b7df4 DependenciesID=d15a75b4f0e2bdb6aea3821f6078d589 StaticDependenciesID=8bab64084cf9dd0ce6075f9506e7b28c 
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '11bcc5efcf1801d2c069949e206f48b2') in 0.013 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=f613935aaa73c73560f2eace2c009663 StaticDependenciesID=c514bb00fa2c8ca3d65da61fc7dc1e01 
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: '8e49b7514b312643f4365535c63f61b4') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=0a89a5c5f492143e0fa186859e17ba6f DependenciesID=05cda61f9ee0f18f219c4348a8ac70ca StaticDependenciesID=3114ada331109bf330e196e38fac2c10 
+Importing 'GUID: 00000000000000006100000000000000 - Path: ProjectSettings/GraphicsSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000006100000000000000' -> (Import Result ID: 'd0168ae0ece034c5bfd7aa510b220535') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=a2dcdb8bc9503711bc0f2e2d72cfd36c DependenciesID=e02170005771c7cd522b3a5f995fc647 StaticDependenciesID=7083cd2ced3719f46aa10be2ea654acb 
+Importing 'GUID: 4b83569d67af61e458304325a23e5dfd - Path: Assets/Settings/PC_RPAsset.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 4b83569d67af61e458304325a23e5dfd' -> (Import Result ID: '50eb113f9a7af828ede37161b81286b6') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=eae66dc0e7a749d738136f6c7279b2f0 DependenciesID=b1679a2e67c07c085bceb53eebe66866 StaticDependenciesID=111159dc3ff164d47151c377c775c7df 
+Importing 'GUID: 1e2541c8c2bac244a86f039939b26b2e - Path: Assets/FireReadyVR/XR/StandaloneGeneral.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1e2541c8c2bac244a86f039939b26b2e' -> (Import Result ID: '8c6c0271c83ddbd8b223439dbf9fb1de') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=16ed78147a354f5d05b20f988bffc726 DependenciesID=655c2c0641b219f5591320d3f8d71942 StaticDependenciesID=31567216c22ffbcff3d0e7bd9565c10c 
+Importing 'GUID: 5e6cbd92db86f4b18aec3ed561671858 - Path: Assets/Settings/Mobile_RPAsset.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 5e6cbd92db86f4b18aec3ed561671858' -> (Import Result ID: '372cfab417a74063248eab3e5b3dd0d8') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=87c79727be4dab5ed51d3da607f590f1 DependenciesID=54a75bd0cec51d6d5418b211f88b8c3b StaticDependenciesID=8a3b10f620848675b5e348e3abcffaee 
+Refreshing native plugins compatible for Editor in 24.07 ms, found 9 plugins.
+Asset Pipeline Refresh (id=b3bc1817ffc0ba848bf279d3733401b3): Total: 0.207 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f0f366671ad97a241bc1dc7d3f617cdb - Path: Assets/FireReadyVR/XR/StandaloneManager.asset' with importer (NativeFormatImporter)
+Imported 'GUID: f0f366671ad97a241bc1dc7d3f617cdb' -> (Import Result ID: '94ebf99077b67fc51cdf4ceeb48c1542') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=c4ba7deb78db4639444075965bbec8fc DependenciesID=187b2b019a250b77ef951fef698d9de8 StaticDependenciesID=8d69450ce8397ac4d1898b307090cfce 
+Importing 'GUID: f07a55523a247054c8e4ea211b4d63e6 - Path: Assets/FireReadyVR/XR/AndroidGeneral.asset' with importer (NativeFormatImporter)
+Imported 'GUID: f07a55523a247054c8e4ea211b4d63e6' -> (Import Result ID: 'ef7024c11769dde9189ccc2a59abee91') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=7af7945ed8bddedcda1b76991f380d06 DependenciesID=61314621a147dad3a1dceb35f50a3441 StaticDependenciesID=2c41e2149ccbced29be0dbd51b136a89 
+Importing 'GUID: c2e84f073c416e44f9459472ecdec218 - Path: Assets/XR/Settings/OpenXR Package Settings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c2e84f073c416e44f9459472ecdec218' -> (Import Result ID: 'eb07f8281e702ac1c9f98afbdbf8790a') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=220435a851e0a040c71889adbdf4c382 DependenciesID=53ea9819238f8c18ccd03dc0563451a6 StaticDependenciesID=2ee6397b41d03ee26c57bcef0a77dd99 
+Importing 'GUID: 1e2541c8c2bac244a86f039939b26b2e - Path: Assets/FireReadyVR/XR/StandaloneGeneral.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1e2541c8c2bac244a86f039939b26b2e' -> (Import Result ID: '8c6c0271c83ddbd8b223439dbf9fb1de') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=16ed78147a354f5d05b20f988bffc726 DependenciesID=655c2c0641b219f5591320d3f8d71942 StaticDependenciesID=31567216c22ffbcff3d0e7bd9565c10c 
+Refreshing native plugins compatible for Editor in 23.76 ms, found 9 plugins.
+Asset Pipeline Refresh (id=581f62219084d574ab675822e48b1cef): Total: 0.101 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: '8e49b7514b312643f4365535c63f61b4') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=0a89a5c5f492143e0fa186859e17ba6f DependenciesID=05cda61f9ee0f18f219c4348a8ac70ca StaticDependenciesID=3114ada331109bf330e196e38fac2c10 
+Importing 'GUID: f07a55523a247054c8e4ea211b4d63e6 - Path: Assets/FireReadyVR/XR/AndroidGeneral.asset' with importer (NativeFormatImporter)
+Imported 'GUID: f07a55523a247054c8e4ea211b4d63e6' -> (Import Result ID: 'ef7024c11769dde9189ccc2a59abee91') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=7af7945ed8bddedcda1b76991f380d06 DependenciesID=61314621a147dad3a1dceb35f50a3441 StaticDependenciesID=2c41e2149ccbced29be0dbd51b136a89 
+Importing 'GUID: c2e84f073c416e44f9459472ecdec218 - Path: Assets/XR/Settings/OpenXR Package Settings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c2e84f073c416e44f9459472ecdec218' -> (Import Result ID: 'eb07f8281e702ac1c9f98afbdbf8790a') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=220435a851e0a040c71889adbdf4c382 DependenciesID=53ea9819238f8c18ccd03dc0563451a6 StaticDependenciesID=2ee6397b41d03ee26c57bcef0a77dd99 
+Importing 'GUID: c3f236adbdb48ee479488c084737044e - Path: Assets/FireReadyVR/XR/GeneralSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c3f236adbdb48ee479488c084737044e' -> (Import Result ID: '2d0bc446e04d51f2848415a93d16ce59') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=a2dc2bfaa5749e1b98b0d4996702f0d5 DependenciesID=a791ae8a25a24631cc76c190518d673e StaticDependenciesID=0fc57dbae0636a8786ee65934474dc23 
+Importing 'GUID: 8f3a4862abfc30149b12829634622efc - Path: Assets/FireReadyVR/XR/AndroidManager.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 8f3a4862abfc30149b12829634622efc' -> (Import Result ID: '241205822ca7c386d25da8a2501a7c80') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=b393c1f87d9c86bdf07e4616e0ca8cb6 DependenciesID=bb29776cd1859d6637a8236db2d7f8cb StaticDependenciesID=ce8056a268a0250e5bcce2ce8fe82fb9 
+Refreshing native plugins compatible for Editor in 19.80 ms, found 9 plugins.
+Asset Pipeline Refresh (id=e1b52bd7b06ebf7439d24a3453f6cf5f): Total: 0.106 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c3f236adbdb48ee479488c084737044e - Path: Assets/FireReadyVR/XR/GeneralSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c3f236adbdb48ee479488c084737044e' -> (Import Result ID: '2d0bc446e04d51f2848415a93d16ce59') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=a2dc2bfaa5749e1b98b0d4996702f0d5 DependenciesID=a791ae8a25a24631cc76c190518d673e StaticDependenciesID=0fc57dbae0636a8786ee65934474dc23 
+Refreshing native plugins compatible for Editor in 19.22 ms, found 9 plugins.
+Asset Pipeline Refresh (id=d9bdcb86283162644bb19f49a934a0ef): Total: 0.078 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+FireReadyVR : OpenXR, profils contrôleurs et Input System configurés. Vérifier Project Validation pour le casque retenu.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EvacuationSceneBuilder:Setup () (at Assets/FireReadyVR/Editor/EvacuationSceneBuilder.cs:115)
+EvacuationBuild:Windows () (at Assets/FireReadyVR/Editor/EvacuationBuild.cs:34)
+
+(Filename: Assets/FireReadyVR/Editor/EvacuationSceneBuilder.cs Line: 115)
+
+Opening scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+Unloading 9 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/FireReadyVR/Scenes/MainMenu.unity'
+	Deserialize:            194.599 ms
+	Integration:            192.488 ms
+	Integration of assets:  3.001 ms
+	Thread Wait Time:       -1.186 ms
+	Total Operation Time:   388.903 ms
+Unloading 55 unused Assets / (58.0 KB). Loaded Objects now: 7848.
+Memory consumption went from 405.5 MB to 405.5 MB.
+Total: 23.676800 ms (FindLiveObjects: 1.300700 ms CreateObjectMapping: 0.326200 ms MarkObjects: 21.095100 ms  DeleteObjects: 0.342400 ms)
+
+Opening scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+Unloading 18 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity'
+	Deserialize:            127.684 ms
+	Integration:            56.566 ms
+	Integration of assets:  2.239 ms
+	Thread Wait Time:       -0.434 ms
+	Total Operation Time:   186.055 ms
+Unloading 6 unused Assets / (1.2 MB). Loaded Objects now: 8302.
+Memory consumption went from 408.8 MB to 407.6 MB.
+Total: 28.146300 ms (FindLiveObjects: 1.619300 ms CreateObjectMapping: 0.597800 ms MarkObjects: 24.647000 ms  DeleteObjects: 0.246500 ms)
+
+FireReady VR : validation structurelle réussie.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EvacuationSceneBuilder:Validate () (at Assets/FireReadyVR/Editor/EvacuationSceneBuilder.cs:285)
+EvacuationBuild:Windows () (at Assets/FireReadyVR/Editor/EvacuationBuild.cs:35)
+
+(Filename: Assets/FireReadyVR/Editor/EvacuationSceneBuilder.cs Line: 285)
+
+Importing 'GUID: 4b83569d67af61e458304325a23e5dfd - Path: Assets/Settings/PC_RPAsset.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 4b83569d67af61e458304325a23e5dfd' -> (Import Result ID: '50eb113f9a7af828ede37161b81286b6') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=eae66dc0e7a749d738136f6c7279b2f0 DependenciesID=b1679a2e67c07c085bceb53eebe66866 StaticDependenciesID=111159dc3ff164d47151c377c775c7df 
+Refreshing native plugins compatible for Editor in 23.38 ms, found 9 plugins.
+Asset Pipeline Refresh (id=1eb0ae90edfa60b4abad304705e5f243): Total: 0.104 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+1 URP assets included in build
+- PC_RPAsset - Assets/Settings/PC_RPAsset.asset
+	 - PC_Renderer - Assets/Settings/PC_Renderer.asset - UnityEngine.Rendering.Universal.UniversalRendererData
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.Rendering.Universal.URPPreprocessBuild:LogIncludedAssets (System.Collections.Generic.List`1<UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset>) (at ./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Editor/BuildProcessors/URPPreprocessBuild.cs:72)
+UnityEditor.Rendering.Universal.URPPreprocessBuild:OnPreprocessBuild (UnityEditor.Build.Reporting.BuildReport) (at ./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Editor/BuildProcessors/URPPreprocessBuild.cs:31)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass17_0:<OnBuildPreProcess>b__1 (UnityEditor.Build.IPreprocessBuildWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPreprocessBuild, UnityEditor.Build.IPreprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuild>,System.Action`1<UnityEditor.Build.IPreprocessBuild>,System.Collections.Generic.List`1<UnityEditor.Build.IPreprocessBuildWithReport>,System.Action`1<UnityEditor.Build.IPreprocessBuildWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPreProcess (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayer (UnityEditor.BuildPlayerOptions)
+EvacuationBuild:Windows () (at Assets/FireReadyVR/Editor/EvacuationBuild.cs:44)
+
+(Filename: ./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Editor/BuildProcessors/URPPreprocessBuild.cs Line: 72)
+
+Importing 'GUID: 4b83569d67af61e458304325a23e5dfd - Path: Assets/Settings/PC_RPAsset.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 4b83569d67af61e458304325a23e5dfd' -> (Import Result ID: '50eb113f9a7af828ede37161b81286b6') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=eae66dc0e7a749d738136f6c7279b2f0 DependenciesID=b1679a2e67c07c085bceb53eebe66866 StaticDependenciesID=111159dc3ff164d47151c377c775c7df 
+Refreshing native plugins compatible for Editor in 20.43 ms, found 9 plugins.
+Asset Pipeline Refresh (id=63c90778599489841bd9b95c70351a1a): Total: 0.073 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+AcceleratorClientConnectionCallback - disconnected - :0
+Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: '5392923996504d2f9b9a7350f10491f9') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=054c890a8f4b6dddbea933bc5e4b7df4 DependenciesID=048b02b0da7d947213a3b6f70787903a StaticDependenciesID=9d8923563995290fcc2a5608e0173e34 
+Importing 'GUID: 00000000000000006100000000000000 - Path: ProjectSettings/GraphicsSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000006100000000000000' -> (Import Result ID: 'd0168ae0ece034c5bfd7aa510b220535') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=a2dcdb8bc9503711bc0f2e2d72cfd36c DependenciesID=e02170005771c7cd522b3a5f995fc647 StaticDependenciesID=7083cd2ced3719f46aa10be2ea654acb 
+Importing 'GUID: 18dc0cd2c080841dea60987a38ce93fa - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 18dc0cd2c080841dea60987a38ce93fa' -> (Import Result ID: 'b28996d7eec3cefe87f898cebe4bbd2e') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=ac92a3253360087966dd104547753906 DependenciesID=128ba7cf8da2d909503dee92ed85cf6e StaticDependenciesID=fef33c05a9e02e012da5da1ccd4744e5 
+Importing 'GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 2e498d1c8094910479dc3e1b768306a4' -> (Import Result ID: '632ff03ccef77c9d91eec1e76bcf57f7') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=15c8c079d336d28f621b2cb41a27d1c5 DependenciesID=9e1712e1a89c24953b2e2522391c8636 StaticDependenciesID=f4b9ea77a87a231e44986e0077d3f57a 
+Refreshing native plugins compatible for Editor in 17.54 ms, found 9 plugins.
+Asset Pipeline Refresh (id=8dc985b768ae7204d95265fd74250b2e): Total: 0.193 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aESkipCompile.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Users/MOHAMED AMINE/My project (1)
+Worker ready: AssetImportWorkerHW0 0
+ExitCode: 0 Duration: 5s561ms
+[2/3        5s] BuildPlayerDataGenerator Library/BuildPlayerData/Editor/TypeDb-All.json
+*** Tundra build success (5.42 seconds), 1 items updated, 3 evaluated
+Asset Pipeline Refresh (id=a9a92574decd96144a3956004e957ba9): Total: 0.062 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[ScriptCompilation] Requested script compilation because: Recompiling scripts for player build.
+BuildPlayer: start building target 19
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aPDev.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Users/MOHAMED AMINE/My project (1)
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+Total cache size 268041572
+Total cache size after purge 268041572, took 00:00:02.6647210
+ExitCode: 0 Duration: 10s
+[442/760    0s] WriteResponseFile Library/Bee/artifacts/rsp/4747638433968585886.rsp
+[630/760    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[671/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Collections.Tests.CoreCLR.ProtectedJobNested.dll
+[673/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.TextMeshPro.dll
+[674/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.Management.dll
+[675/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.dll
+[676/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.SurfaceCache.Runtime.dll
+[677/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.2D.Runtime.dll
+[678/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.Config.Runtime.dll
+[679/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Burst.dll
+[680/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InternalAPIEngineBridge.004.dll
+[681/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.OculusQuestSupport.dll
+[682/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.ConformanceAutomation.dll
+[683/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.RuntimeDebugger.dll
+[684/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.Shaders.dll
+[685/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared.dll
+[686/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Collections.Tests.CoreCLR.PrivateJobNested.dll
+[687/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.dll
+[688/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipeline.Universal.ShaderLibrary.dll
+[689/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Core.Runtime.dll
+[690/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Collections.Tests.CoreCLR.PublicJobPrivateGeneric.dll
+[691/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.GPUDriven.Runtime.dll
+[692/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.CoreUtils.dll
+[693/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/UnityEngine.SpatialTracking.dll
+[694/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.PathTracing.Runtime.dll
+[695/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/UnityEngine.XR.LegacyInputHelpers.dll
+[696/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Collections.Tests.CoreCLR.InternalJobNestedPrivate.dll
+[697/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Profiling.Core.dll
+[698/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.UnifiedRayTracing.Runtime.dll
+[699/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InputSystem.dll
+[700/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll
+[701/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.dll
+[702/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Shared.dll
+[703/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.Interaction.Toolkit.dll
+[704/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.MetaQuestSupport.dll
+[705/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.MetaHandMeshData.dll
+[706/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/UnityEngine.UI.dll
+[707/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.TestTooling.dll
+[708/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Core.ShaderLibrary.dll
+[709/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InputSystem.ForUI.dll
+[710/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.Shaders.pdb
+[711/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.MockRuntime.dll
+[712/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.GPUDriven.Runtime.pdb
+[713/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared.pdb
+[714/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.RuntimeDebugger.pdb
+[715/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.ConformanceAutomation.pdb
+[716/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.Config.Runtime.pdb
+[717/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Mathematics.dll
+[718/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.SurfaceCache.Runtime.pdb
+[719/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Collections.dll
+[720/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.OculusQuestSupport.pdb
+[721/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Collections.Tests.CoreCLR.ProtectedJobNested.pdb
+[722/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.Management.pdb
+[723/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.MockRuntime.pdb
+[724/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Core.Runtime.pdb
+[725/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.TestTooling.pdb
+[726/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Burst.pdb
+[727/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.MetaHandMeshData.pdb
+[728/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.2D.Runtime.pdb
+[729/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InputSystem.pdb
+[730/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.TextMeshPro.pdb
+[731/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.PathTracing.Runtime.pdb
+[732/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.pdb
+[733/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/UnityEngine.XR.LegacyInputHelpers.pdb
+[734/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Shared.pdb
+[735/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.pdb
+[736/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Collections.Tests.CoreCLR.InternalJobNestedPrivate.pdb
+[737/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Core.ShaderLibrary.pdb
+[738/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipeline.Universal.ShaderLibrary.pdb
+[739/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Profiling.Core.pdb
+[740/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Collections.Tests.CoreCLR.PublicJobPrivateGeneric.pdb
+[741/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.pdb
+[742/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Collections.pdb
+[743/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.pdb
+[744/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InputSystem.ForUI.pdb
+[745/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.Interaction.Toolkit.pdb
+[746/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/UnityEngine.SpatialTracking.pdb
+[747/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.InternalAPIEngineBridge.004.pdb
+[748/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/UnityEngine.UI.pdb
+[749/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Collections.Tests.CoreCLR.PrivateJobNested.pdb
+[750/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.Mathematics.pdb
+[751/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.UnifiedRayTracing.Runtime.pdb
+[752/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.OpenXR.Features.MetaQuestSupport.pdb
+[753/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Unity.XR.CoreUtils.pdb
+[754/760    2s] Csc Library/Bee/artifacts/1900b0aPDev.dag/FireReadyVR.Evacuation.dll (+2 others)
+Assets\FireReadyVR\Scripts\Core\AutomaticDemo.cs(137,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\FireReadyVR\Scripts\Core\AutomaticDemo.cs(137,28): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+[755/760    0s] ILPostProcess Library/Bee/artifacts/1900b0aPDev.dag/post-processed/FireReadyVR.Evacuation.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aPDev.dag/FireReadyVR.Evacuation.dll, with 143 defines and 225 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[756/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/FireReadyVR.Evacuation.pdb
+[757/760    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/FireReadyVR.Evacuation.dll
+[759/760    2s] BuildPlayerDataGenerator Library/BuildPlayerData/Player/RuntimeInitializeOnLoads.json (+1 other)
+*** Tundra build success (10.76 seconds), 89 items updated, 760 evaluated
+Assets\FireReadyVR\Scripts\Core\AutomaticDemo.cs(137,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\FireReadyVR\Scripts\Core\AutomaticDemo.cs(137,28): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Total cache size 268041572
+Total cache size after purge 268041572, took 00:00:01.2202057
+Not rebuilding Data files -- no changes
+
+
+Mono dependencies included in the build
+Dependency assembly - System.IO.IsolatedStorage.dll
+Dependency assembly - System.Security.Principal.Windows.dll
+Dependency assembly - FireReadyVR.Evacuation.dll
+Dependency assembly - System.Net.AuthenticationManager.dll
+Dependency assembly - Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.dll
+Dependency assembly - Microsoft.Build.Utilities.v4.0.dll
+Dependency assembly - System.Configuration.Install.dll
+Dependency assembly - System.Web.Extensions.Design.dll
+Dependency assembly - System.ServiceModel.Discovery.dll
+Dependency assembly - System.Text.Encoding.Extensions.dll
+Dependency assembly - System.Web.Routing.dll
+Dependency assembly - System.Net.WebSockets.Client.dll
+Dependency assembly - Mono.Management.dll
+Dependency assembly - System.Net.dll
+Dependency assembly - System.Buffers.dll
+Dependency assembly - Unity.InternalAPIEngineBridge.004.dll
+Dependency assembly - Unity.RenderPipelines.Core.ShaderLibrary.dll
+Dependency assembly - System.Web.Mobile.dll
+Dependency assembly - Unity.RenderPipeline.Universal.ShaderLibrary.dll
+Dependency assembly - System.Reactive.Observable.Aliases.dll
+Dependency assembly - System.Data.Entity.dll
+Dependency assembly - System.Threading.dll
+Dependency assembly - netstandard.dll
+Dependency assembly - System.Resources.Reader.dll
+Dependency assembly - System.Linq.Parallel.dll
+Dependency assembly - System.ComponentModel.dll
+Dependency assembly - System.Net.NetworkInformation.dll
+Dependency assembly - Unity.RenderPipelines.GPUDriven.Runtime.dll
+Dependency assembly - System.Runtime.Serialization.Xml.dll
+Dependency assembly - Unity.XR.Interaction.Toolkit.dll
+Dependency assembly - System.Net.Http.dll
+Dependency assembly - System.Threading.ThreadPool.dll
+Dependency assembly - System.Collections.Immutable.dll
+Dependency assembly - Unity.Collections.Tests.CoreCLR.ProtectedJobNested.dll
+Dependency assembly - Unity.Collections.Tests.CoreCLR.InternalJobNestedPrivate.dll
+Dependency assembly - I18N.CJK.dll
+Dependency assembly - System.Security.Cryptography.Cng.dll
+Dependency assembly - System.Security.Cryptography.X509Certificates.dll
+Dependency assembly - System.IO.FileSystem.AccessControl.dll
+Dependency assembly - System.Data.SqlClient.dll
+Dependency assembly - System.Runtime.Serialization.Primitives.dll
+Dependency assembly - System.Xml.XPath.dll
+Dependency assembly - System.IO.FileSystem.Primitives.dll
+Dependency assembly - System.DirectoryServices.Protocols.dll
+Dependency assembly - System.Drawing.Primitives.dll
+Dependency assembly - I18N.West.dll
+Dependency assembly - System.Web.Http.WebHost.dll
+Dependency assembly - System.AppContext.dll
+Dependency assembly - Accessibility.dll
+Dependency assembly - System.Memory.dll
+Dependency assembly - System.Reflection.Emit.dll
+Dependency assembly - Mono.WebBrowser.dll
+Dependency assembly - Microsoft.Build.dll
+Dependency assembly - System.Net.Sockets.dll
+Dependency assembly - System.Data.OracleClient.dll
+Dependency assembly - System.Xml.XPath.XmlDocument.dll
+Dependency assembly - System.Reflection.Extensions.dll
+Dependency assembly - System.Web.Extensions.dll
+Dependency assembly - Unity.Collections.Tests.CoreCLR.PublicJobPrivateGeneric.dll
+Dependency assembly - System.Security.Cryptography.RandomNumberGenerator.dll
+Dependency assembly - Unity.XR.OpenXR.dll
+Dependency assembly - System.ComponentModel.Composition.dll
+Dependency assembly - Mono.Tasklets.dll
+Dependency assembly - System.Globalization.dll
+Dependency assembly - System.Runtime.Loader.dll
+Dependency assembly - System.Collections.Concurrent.dll
+Dependency assembly - System.Xml.ReaderWriter.dll
+Dependency assembly - SystemWebTestShim.dll
+Dependency assembly - Unity.XR.OpenXR.Features.OculusQuestSupport.dll
+Dependency assembly - System.Net.ServicePoint.dll
+Dependency assembly - System.Reflection.Emit.Lightweight.dll
+Dependency assembly - System.ValueTuple.dll
+Dependency assembly - System.ComponentModel.DataAnnotations.dll
+Dependency assembly - System.Diagnostics.TraceSource.dll
+Dependency assembly - System.Security.dll
+Dependency assembly - System.Web.ApplicationServices.dll
+Dependency assembly - System.Net.Ping.dll
+Dependency assembly - System.Reactive.Providers.dll
+Dependency assembly - System.Runtime.CompilerServices.VisualC.dll
+Dependency assembly - System.Net.Mail.dll
+Dependency assembly - System.Globalization.Extensions.dll
+Dependency assembly - System.ComponentModel.Primitives.dll
+Dependency assembly - IBM.Data.DB2.dll
+Dependency assembly - System.Web.Mvc.dll
+Dependency assembly - System.Diagnostics.StackTrace.dll
+Dependency assembly - Unity.Collections.Tests.CoreCLR.PrivateJobNested.dll
+Dependency assembly - I18N.Other.dll
+Dependency assembly - CustomMarshalers.dll
+Dependency assembly - System.Reactive.Experimental.dll
+Dependency assembly - RabbitMQ.Client.dll
+Dependency assembly - System.Xml.Serialization.dll
+Dependency assembly - System.Reactive.Debugger.dll
+Dependency assembly - System.Security.Cryptography.Encoding.dll
+Dependency assembly - System.Runtime.Handles.dll
+Dependency assembly - Mono.C5.dll
+Dependency assembly - System.Windows.dll
+Dependency assembly - System.Threading.Tasks.Parallel.dll
+Dependency assembly - System.Security.Cryptography.Hashing.dll
+Dependency assembly - System.Resources.ResourceManager.dll
+Dependency assembly - System.Linq.Queryable.dll
+Dependency assembly - System.Reflection.dll
+Dependency assembly - Microsoft.Win32.Primitives.dll
+Dependency assembly - System.Deployment.dll
+Dependency assembly - System.Data.dll
+Dependency assembly - System.Net.WebSockets.dll
+Dependency assembly - Unity.UnifiedRayTracing.Runtime.dll
+Dependency assembly - Microsoft.VisualC.dll
+Dependency assembly - Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared.dll
+Dependency assembly - Unity.RenderPipelines.Universal.Runtime.dll
+Dependency assembly - Unity.RenderPipelines.Core.Runtime.Shared.dll
+Dependency assembly - System.Reflection.Primitives.dll
+Dependency assembly - System.Security.Cryptography.Hashing.Algorithms.dll
+Dependency assembly - System.Xml.XmlSerializer.dll
+Dependency assembly - System.ObjectModel.dll
+Dependency assembly - Unity.XR.OpenXR.Features.MetaQuestSupport.dll
+Dependency assembly - System.Collections.Specialized.dll
+Dependency assembly - System.Runtime.Serialization.Formatters.Soap.dll
+Dependency assembly - System.Workflow.Activities.dll
+Dependency assembly - System.Reflection.Metadata.dll
+Dependency assembly - System.Linq.Expressions.dll
+Dependency assembly - System.Diagnostics.TraceEvent.dll
+Dependency assembly - System.Net.NameResolution.dll
+Dependency assembly - System.Messaging.dll
+Dependency assembly - System.Numerics.Vectors.dll
+Dependency assembly - System.Threading.Timer.dll
+Dependency assembly - System.Runtime.DurableInstancing.dll
+Dependency assembly - System.ServiceProcess.ServiceController.dll
+Dependency assembly - Unity.XR.OpenXR.Features.ConformanceAutomation.dll
+Dependency assembly - System.Diagnostics.FileVersionInfo.dll
+Dependency assembly - System.IO.MemoryMappedFiles.dll
+Dependency assembly - System.ServiceModel.Duplex.dll
+Dependency assembly - Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll
+Dependency assembly - System.Web.WebPages.Razor.dll
+Dependency assembly - Mono.Http.dll
+Dependency assembly - UnityEngine.XR.LegacyInputHelpers.dll
+Dependency assembly - Unity.RenderPipelines.Universal.Shaders.dll
+Dependency assembly - System.Security.Cryptography.Encryption.Aes.dll
+Dependency assembly - Microsoft.Web.Infrastructure.dll
+Dependency assembly - System.Security.Cryptography.Csp.dll
+Dependency assembly - System.Threading.Overlapped.dll
+Dependency assembly - System.Xml.XmlDocument.dll
+Dependency assembly - System.Security.Cryptography.DeriveBytes.dll
+Dependency assembly - System.Xml.XDocument.dll
+Dependency assembly - Mono.Messaging.dll
+Dependency assembly - Mono.Security.Win32.dll
+Dependency assembly - System.Xml.Linq.dll
+Dependency assembly - System.ComponentModel.EventBasedAsync.dll
+Dependency assembly - Unity.Profiling.Core.dll
+Dependency assembly - System.IO.Compression.dll
+Dependency assembly - Commons.Xml.Relaxng.dll
+Dependency assembly - System.Web.DynamicData.dll
+Dependency assembly - System.IO.Compression.ZipFile.dll
+Dependency assembly - Microsoft.Build.Tasks.v4.0.dll
+Dependency assembly - System.Security.Claims.dll
+Dependency assembly - System.Reactive.Core.dll
+Dependency assembly - System.Reactive.Windows.Threading.dll
+Dependency assembly - Mono.Security.dll
+Dependency assembly - System.Collections.dll
+Dependency assembly - System.IO.FileSystem.Watcher.dll
+Dependency assembly - System.Runtime.InteropServices.RuntimeInformation.dll
+Dependency assembly - System.Net.Utilities.dll
+Dependency assembly - System.ServiceModel.Primitives.dll
+Dependency assembly - Unity.PathTracing.Runtime.dll
+Dependency assembly - ICSharpCode.SharpZipLib.dll
+Dependency assembly - Unity.SurfaceCache.Runtime.dll
+Dependency assembly - System.Runtime.Serialization.dll
+Dependency assembly - System.Windows.Forms.dll
+Dependency assembly - System.Diagnostics.Process.dll
+Dependency assembly - Microsoft.Build.Framework.dll
+Dependency assembly - System.Diagnostics.TextWriterTraceListener.dll
+Dependency assembly - System.Diagnostics.Debug.dll
+Dependency assembly - Mono.Data.Sqlite.dll
+Dependency assembly - System.Security.Cryptography.Primitives.dll
+Dependency assembly - Unity.XR.OpenXR.TestTooling.dll
+Dependency assembly - System.ServiceModel.Activation.dll
+Dependency assembly - I18N.dll
+Dependency assembly - System.Security.AccessControl.dll
+Dependency assembly - System.Reactive.Runtime.Remoting.dll
+Dependency assembly - System.IO.Hashing.dll
+Dependency assembly - System.IO.FileSystem.dll
+Dependency assembly - System.EnterpriseServices.dll
+Dependency assembly - System.Json.dll
+Dependency assembly - System.Net.Security.dll
+Dependency assembly - System.ServiceModel.NetTcp.dll
+Dependency assembly - Microsoft.Build.Engine.dll
+Dependency assembly - System.Data.Common.dll
+Dependency assembly - Mono.Profiler.Log.dll
+Dependency assembly - System.Diagnostics.Contracts.dll
+Dependency assembly - System.dll
+Dependency assembly - System.Diagnostics.Tracing.dll
+Dependency assembly - System.IdentityModel.Selectors.dll
+Dependency assembly - System.Runtime.Serialization.Json.dll
+Dependency assembly - System.Xml.Xsl.Primitives.dll
+Dependency assembly - I18N.MidEast.dll
+Dependency assembly - System.Security.Cryptography.OpenSsl.dll
+Dependency assembly - System.Reactive.Linq.dll
+Dependency assembly - System.Runtime.Remoting.dll
+Dependency assembly - UnityEngine.UI.dll
+Dependency assembly - System.Dynamic.Runtime.dll
+Dependency assembly - System.Runtime.Numerics.dll
+Dependency assembly - Unity.Collections.dll
+Dependency assembly - Mono.CSharp.dll
+Dependency assembly - Microsoft.Win32.Registry.dll
+Dependency assembly - Mono.Data.Tds.dll
+Dependency assembly - Mono.Options.dll
+Dependency assembly - Mono.Messaging.RabbitMQ.dll
+Dependency assembly - PEAPI.dll
+Dependency assembly - System.Web.Http.dll
+Dependency assembly - System.Runtime.Serialization.Formatters.dll
+Dependency assembly - I18N.Rare.dll
+Dependency assembly - Microsoft.CSharp.dll
+Dependency assembly - cscompmgd.dll
+Dependency assembly - System.Web.Services.dll
+Dependency assembly - System.ServiceModel.Routing.dll
+Dependency assembly - WindowsBase.dll
+Dependency assembly - System.Globalization.Calendars.dll
+Dependency assembly - System.Core.dll
+Dependency assembly - System.Security.SecureString.dll
+Dependency assembly - System.Collections.NonGeneric.dll
+Dependency assembly - System.Security.Cryptography.Algorithms.dll
+Dependency assembly - monodoc.dll
+Dependency assembly - System.Runtime.Caching.dll
+Dependency assembly - System.Xml.XPath.XDocument.dll
+Dependency assembly - Unity.RenderPipelines.Universal.Config.Runtime.dll
+Dependency assembly - System.ServiceProcess.dll
+Dependency assembly - Unity.TextMeshPro.dll
+Dependency assembly - System.Xaml.dll
+Dependency assembly - System.Text.Json.dll
+Dependency assembly - System.IO.Compression.FileSystem.dll
+Dependency assembly - System.Web.dll
+Dependency assembly - WebMatrix.Data.dll
+Dependency assembly - System.Reflection.DispatchProxy.dll
+Dependency assembly - System.Threading.Thread.dll
+Dependency assembly - System.Text.Encoding.dll
+Dependency assembly - System.Data.Services.Client.dll
+Dependency assembly - Mono.Simd.dll
+Dependency assembly - Unity.InputSystem.ForUI.dll
+Dependency assembly - System.Drawing.Design.dll
+Dependency assembly - System.Reflection.TypeExtensions.dll
+Dependency assembly - mscorlib.dll
+Dependency assembly - System.Reactive.PlatformServices.dll
+Dependency assembly - System.Resources.ReaderWriter.dll
+Dependency assembly - Microsoft.Win32.Registry.AccessControl.dll
+Dependency assembly - System.IdentityModel.dll
+Dependency assembly - System.Security.Cryptography.ProtectedData.dll
+Dependency assembly - System.Dynamic.dll
+Dependency assembly - Novell.Directory.Ldap.dll
+Dependency assembly - System.Console.dll
+Dependency assembly - System.IO.FileSystem.DriveInfo.dll
+Dependency assembly - Unity.XR.OpenXR.Features.RuntimeDebugger.dll
+Dependency assembly - System.Data.Linq.dll
+Dependency assembly - System.Workflow.Runtime.dll
+Dependency assembly - System.Windows.Forms.DataVisualization.dll
+Dependency assembly - System.ServiceModel.Web.dll
+Dependency assembly - System.Net.Primitives.dll
+Dependency assembly - Mono.XBuild.Tasks.dll
+Dependency assembly - SMDiagnostics.dll
+Dependency assembly - System.Net.Http.Formatting.dll
+Dependency assembly - System.Management.dll
+Dependency assembly - System.Net.Requests.dll
+Dependency assembly - System.Web.Http.SelfHost.dll
+Dependency assembly - System.Security.Cryptography.Encryption.ECDiffieHellman.dll
+Dependency assembly - System.Runtime.InteropServices.WindowsRuntime.dll
+Dependency assembly - System.Xml.dll
+Dependency assembly - Unity.Burst.dll
+Dependency assembly - Unity.RenderPipelines.Universal.2D.Runtime.dll
+Dependency assembly - System.Security.Cryptography.Encryption.ECDsa.dll
+Dependency assembly - System.Security.Principal.dll
+Dependency assembly - System.IO.UnmanagedMemoryStream.dll
+Dependency assembly - Unity.XR.Management.dll
+Dependency assembly - Microsoft.Bcl.AsyncInterfaces.dll
+Dependency assembly - System.Text.Encodings.Web.dll
+Dependency assembly - System.ComponentModel.TypeConverter.dll
+Dependency assembly - System.Data.DataSetExtensions.dll
+Dependency assembly - System.Security.Cryptography.RSA.dll
+Dependency assembly - System.Threading.AccessControl.dll
+Dependency assembly - Unity.XR.CoreUtils.dll
+Dependency assembly - System.Design.dll
+Dependency assembly - System.Web.Abstractions.dll
+Dependency assembly - Unity.XR.OpenXR.Features.MockRuntime.dll
+Dependency assembly - System.IO.Pipes.dll
+Dependency assembly - System.Threading.Tasks.dll
+Dependency assembly - System.ServiceModel.Internals.dll
+Dependency assembly - System.ComponentModel.Annotations.dll
+Dependency assembly - System.Reflection.Emit.ILGeneration.dll
+Dependency assembly - System.Security.Cryptography.Encryption.dll
+Dependency assembly - System.Threading.Tasks.Dataflow.dll
+Dependency assembly - System.Web.RegularExpressions.dll
+Dependency assembly - Mono.Btls.Interface.dll
+Dependency assembly - Unity.Collections.LowLevel.ILSupport.dll
+Dependency assembly - UnityEngine.SpatialTracking.dll
+Dependency assembly - System.Net.Http.Rtc.dll
+Dependency assembly - System.Transactions.dll
+Dependency assembly - Mono.CompilerServices.SymbolWriter.dll
+Dependency assembly - System.Web.WebPages.Deployment.dll
+Dependency assembly - System.Json.Microsoft.dll
+Dependency assembly - Mono.Cairo.dll
+Dependency assembly - Mono.Parallel.dll
+Dependency assembly - System.Reactive.Windows.Forms.dll
+Dependency assembly - Mono.Posix.dll
+Dependency assembly - System.Resources.Writer.dll
+Dependency assembly - System.Runtime.InteropServices.dll
+Dependency assembly - System.Net.HttpListener.dll
+Dependency assembly - System.Text.RegularExpressions.dll
+Dependency assembly - System.Reactive.Interfaces.dll
+Dependency assembly - Unity.Mathematics.dll
+Dependency assembly - System.Text.Encoding.CodePages.dll
+Dependency assembly - System.Diagnostics.DiagnosticSource.dll
+Dependency assembly - System.Net.WebHeaderCollection.dll
+Dependency assembly - System.ServiceModel.Security.dll
+Dependency assembly - Microsoft.Extensions.Logging.Abstractions.dll
+Dependency assembly - System.Web.WebPages.dll
+Dependency assembly - Unity.RenderPipelines.Core.Runtime.dll
+Dependency assembly - System.Runtime.CompilerServices.Unsafe.dll
+Dependency assembly - System.DirectoryServices.dll
+Dependency assembly - System.Net.Http.WebRequest.dll
+Dependency assembly - System.Threading.Tasks.Extensions.dll
+Dependency assembly - System.ServiceModel.dll
+Dependency assembly - System.Data.Services.dll
+Dependency assembly - System.Diagnostics.Tools.dll
+Dependency assembly - System.Numerics.dll
+Dependency assembly - Microsoft.Extensions.DependencyInjection.Abstractions.dll
+Dependency assembly - System.Security.Cryptography.Pkcs.dll
+Dependency assembly - System.Web.Razor.dll
+Dependency assembly - Unity.XR.OpenXR.Features.MetaHandMeshData.dll
+Dependency assembly - System.Workflow.ComponentModel.dll
+Dependency assembly - Unity.InputSystem.dll
+Dependency assembly - System.Runtime.dll
+Dependency assembly - System.Runtime.Extensions.dll
+Dependency assembly - System.ServiceModel.Http.dll
+Dependency assembly - System.Reflection.Context.dll
+Dependency assembly - System.Configuration.dll
+Dependency assembly - System.Drawing.dll
+Dependency assembly - System.IO.dll
+Dependency assembly - System.Linq.dll
+Dependency assembly - System.Net.Cache.dll
+
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --dagfile="Library/Bee/Player352b1e77.dag" --profile="Library/Bee/backend1.traceevents" Player
+WorkingDir: C:/Users/MOHAMED AMINE/My project (1)
+DisplayProgressbar: Incremental Player Build
+C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data\Tools\Burst\Client\bcl\bcl.dll exited after 9423 ms.
+stdout:
+Starting 1 library requests
+Completed library C:\Users\MOHAMED AMINE\My project (1)\Library\BurstCache\Windows-Intel\93cbf8238e72b8bf9e9c2b8160f7a08c.dll with result FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch,FoundInCacheModuleHashMatch
+Total end-to-end time      :      8915ms
+Peak physical memory usage :   392,035MB
+Peak virtual memory usage  : 2 311,621GB
+Peak paged memory usage    :   420,047MB
+Done
+stderr:
+
+[208/659    0s] AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config
+[209/659    0s] CopyFiles Builds/FireReadyVR_Evacuation/FireReadyVR_Evacuation_Data/boot.config
+[210/659    2s] UnityLinker C:/Users/MOHAMED AMINE/My project (1)/Library/Bee/artifacts/unitylinker_dwek.traceevents
+C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\il2cpp\build\deploy\UnityLinker.exe @Library\Bee\artifacts\rsp\1473205914170166096.rsp
+[579/659    0s] CopyFiles Builds/FireReadyVR_Evacuation/FireReadyVR_Evacuation_Data/Managed/FireReadyVR.Evacuation.dll
+[587/659    0s] CopyFiles Builds/FireReadyVR_Evacuation/FireReadyVR_Evacuation_Data/Managed/FireReadyVR.Evacuation.pdb
+[654/659    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/FireReadyVR.Evacuation-FeaturesChecked.txt
+[655/659    9s] GenerateNativePluginsForAssemblies Library/Bee/artifacts/WinPlayerBuildProgram/AsyncPluginsFromLinker
+*** Tundra requires additional run (15.53 seconds), 7 items updated, 659 evaluated
+*** Additional run caused by: timestamp change of Library/Bee/artifacts/WinPlayerBuildProgram/Features/FireReadyVR.Evacuation-FeaturesChecked.txt
+ExitCode: 4 Duration: 15s
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\PlaybackEngines\WindowsStandaloneSupport\WinPlayerBuildProgram.exe" "C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Bee;C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/BuildPipeline" "Library/Bee/Player352b1e77.dag.json" "Library/Bee/Player352b1e77-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/MOHAMED AMINE/My project (1)
+ExitCode: 0 Duration: 1s227ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --dagfile="Library/Bee/Player352b1e77.dag" --dagfilejson="Library\Bee\Player352b1e77.dag.json" --profile="Library/Bee/backend2.traceevents" Player
+WorkingDir: C:/Users/MOHAMED AMINE/My project (1)
+Finished compiling graph: 660 nodes, 1763 flattened edges (1763 ToBuild, 0 ToUse), maximum node priority 455
+*** Tundra build success (0.49 seconds), 0 items updated, 659 evaluated
+ExitCode: 0 Duration: 0s556ms
+Refreshing native plugins compatible for Editor in 24.10 ms, found 9 plugins.
+
+-------------------------------------------------------------------------------
+Build Report
+Information on used Assets is not available, since player data was not rebuilt.
+Do a clean build to view the Asset build report information.
+-------------------------------------------------------------------------------
+The character with Unicode value \u25B6 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [Texte].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayer (UnityEditor.BuildPlayerOptions)
+EvacuationBuild:Windows () (at Assets/FireReadyVR/Editor/EvacuationBuild.cs:44)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 63 unused Assets / (0.9 MB). Loaded Objects now: 8335.
+Memory consumption went from 442.7 MB to 441.8 MB.
+Total: 40.803900 ms (FindLiveObjects: 1.765400 ms CreateObjectMapping: 0.815800 ms MarkObjects: 35.642600 ms  DeleteObjects: 1.794300 ms)
+
+DisplayProgressNotification: Build Successful
+Build Finished, Result: Success.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            102.321 ms
+	Integration:            34.218 ms
+	Integration of assets:  1.538 ms
+	Thread Wait Time:       -1.332 ms
+	Total Operation Time:   136.745 ms
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 8333.
+Memory consumption went from 438.4 MB to 438.4 MB.
+Total: 24.845800 ms (FindLiveObjects: 1.415800 ms CreateObjectMapping: 0.265500 ms MarkObjects: 22.332900 ms  DeleteObjects: 0.089600 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Total cache size 268041572
+Total cache size after purge 268041572, took 00:00:01.5420523
+Could not find Samples directory (Assets\Samples). Failed to update package sample cache.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+UnityEditor.XR.Interaction.Toolkit.ProjectValidation.ProjectValidationUtility:UpdatePackageSampleCache () (at ./Library/PackageCache/com.unity.xr.interaction.toolkit@530ce2e6c59e/Editor/ProjectValidation/ProjectValidationUtility.cs:171)
+UnityEditor.XR.Interaction.Toolkit.ProjectValidation.ProjectValidationUtility:GetImportedSamples (string,System.Collections.Generic.List`1<System.ValueTuple`2<string, Unity.XR.CoreUtils.Editor.PackageVersion>>) (at ./Library/PackageCache/com.unity.xr.interaction.toolkit@530ce2e6c59e/Editor/ProjectValidation/ProjectValidationUtility.cs:98)
+UnityEditor.XR.Interaction.Toolkit.Analytics.Hooks.XRIAnalyticsUtility:GetImportedXRISamplesData () (at ./Library/PackageCache/com.unity.xr.interaction.toolkit@530ce2e6c59e/Editor/Analytics/Hooks/XRIAnalyticsUtility.cs:296)
+UnityEditor.XR.Interaction.Toolkit.Analytics.Hooks.BuildProcessor:GetEventPayload (UnityEditor.Build.Reporting.BuildReport,UnityEditor.XR.Interaction.Toolkit.Analytics.Hooks.XRISceneAnalyzer,System.Collections.Generic.List`1<UnityEditor.XR.Interaction.Toolkit.Analytics.StaticSceneData>,bool) (at ./Library/PackageCache/com.unity.xr.interaction.toolkit@530ce2e6c59e/Editor/Analytics/Hooks/BuildHook.cs:170)
+UnityEditor.XR.Interaction.Toolkit.Analytics.Hooks.BuildProcessor:OnPostprocessBuild (UnityEditor.Build.Reporting.BuildReport) (at ./Library/PackageCache/com.unity.xr.interaction.toolkit@530ce2e6c59e/Editor/Analytics/Hooks/BuildHook.cs:102)
+UnityEditor.Build.BuildPipelineInterfaces/<>c__DisplayClass21_0:<OnBuildPostProcess>b__1 (UnityEditor.Build.IPostprocessBuildWithReport)
+UnityEditor.Build.BuildPipelineInterfaces:InvokeCallbackInterfacesPair<UnityEditor.Build.IPostprocessBuild, UnityEditor.Build.IPostprocessBuildWithReport> (System.Collections.Generic.List`1<UnityEditor.Build.IPostprocessBuild>,System.Action`1<UnityEditor.Build.IPostprocessBuild>,System.Collections.Generic.List`1<UnityEditor.Build.IPostprocessBuildWithReport>,System.Action`1<UnityEditor.Build.IPostprocessBuildWithReport>,bool)
+UnityEditor.Build.BuildPipelineInterfaces:OnBuildPostProcess (UnityEditor.Build.Reporting.BuildReport)
+UnityEditor.BuildPipeline:BuildPlayerInternal (string[],string,string,UnityEditor.BuildTargetGroup,UnityEditor.BuildTarget,int,UnityEditor.BuildOptions,string[],string[],bool)
+UnityEditor.BuildPipeline:BuildPlayer (UnityEditor.BuildPlayerOptions)
+EvacuationBuild:Windows () (at Assets/FireReadyVR/Editor/EvacuationBuild.cs:44)
+
+(Filename: ./Library/PackageCache/com.unity.xr.interaction.toolkit@530ce2e6c59e/Editor/ProjectValidation/ProjectValidationUtility.cs Line: 171)
+
+##utp:{"success":true,"type":"PlayerBuildInfo","version":2,"phase":"Immediate","time":1796818000488,"processId":30648,"steps":[{"description":"Call PrepareForBuild callbacks","duration":11},{"description":"Call internal build started callbacks","duration":4},{"description":"Preprocess Player","duration":648},{"description":"Save scenes before build","duration":0},{"description":"Prepare For Build","duration":30},{"description":"ProducePlayerScriptAssemblies","duration":18045},{"description":"Verify Build setup","duration":1643},{"description":"Prepare assets for target platform","duration":2},{"description":"Prepare splash screen","duration":5},{"description":"Run script only build","duration":106},{"description":"Build scripts DLLs","duration":196},{"description":"Postprocess built player","duration":19216},{"description":"Call Post-Process callbacks","duration":585}],"duration":40491}
+Batchmode quit successfully invoked - shutting down!
+Curl error 42: Callback aborted
+Killing ADB server in 0,1727371 seconds.
+AcceleratorClientConnectionCallback - disconnected - :0
+Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: 'e2ac2069ada15a54339707a80d83aba2') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=054c890a8f4b6dddbea933bc5e4b7df4 DependenciesID=d15a75b4f0e2bdb6aea3821f6078d589 StaticDependenciesID=8bab64084cf9dd0ce6075f9506e7b28c 
+Refreshing native plugins compatible for Editor in 19.99 ms, found 9 plugins.
+Asset Pipeline Refresh (id=a40f4314a86153145b7f4477f6b09387): Total: 0.167 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-MOHAMED AMINE-1.19.0-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-MOHAMED AMINE-1.19.0 channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 000000000000FAF8, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000C828, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000FAF8, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000C828, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 9176
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

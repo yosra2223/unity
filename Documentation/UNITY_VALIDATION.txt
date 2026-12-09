@@ -1,0 +1,3 @@
+2026-12-09T12:25:40.2594296Z
+Validation structurelle Unity : 0 erreur(s).
+Les tests de jouabilité et au casque restent distincts.

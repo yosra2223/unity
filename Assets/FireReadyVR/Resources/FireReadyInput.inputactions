@@ -1,0 +1,534 @@
+{
+  "name": "FireReadyInput",
+  "maps": [
+    {
+      "name": "Evacuation",
+      "id": "17d273fcb5355aee82ec84244bb27319",
+      "actions": [
+        {
+          "name": "Look",
+          "type": "Value",
+          "id": "3c6bc8e324ee5838a3f7607f07519bdd",
+          "expectedControlType": "Vector2",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "InteractPC",
+          "type": "Button",
+          "id": "cf83c56763e250e28ede3049ff621999",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "Crouch",
+          "type": "Button",
+          "id": "d7dcca6f52ff525c925d44d65a69b969",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "MovePC",
+          "type": "Value",
+          "id": "756c4c6a6d605d1f9b1ef50756b23e0d",
+          "expectedControlType": "Vector2",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "MoveVR",
+          "type": "Value",
+          "id": "7571e56d20835fd8bd5ee6ea614edb2a",
+          "expectedControlType": "Vector2",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "TurnVR",
+          "type": "Value",
+          "id": "9cfa153d45a255adad9f6f8b5967f693",
+          "expectedControlType": "Vector2",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "PauseVR",
+          "type": "Button",
+          "id": "4adf6c51a95d548eb194dc1395b2ab5b",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "HeadPosition",
+          "type": "Value",
+          "id": "5f18afec245755fe9bd53b105d28c1aa",
+          "expectedControlType": "Vector3",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "HeadRotation",
+          "type": "Value",
+          "id": "feb03bba18b052858fc7e11ea5e07033",
+          "expectedControlType": "Quaternion",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "HeadTrackingState",
+          "type": "Value",
+          "id": "5b6647f7abae5dbf9f275a6c3c1baf41",
+          "expectedControlType": "Integer",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "LeftPosition",
+          "type": "Value",
+          "id": "c309246cf2d65679a2dfd2eec985f89e",
+          "expectedControlType": "Vector3",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "LeftRotation",
+          "type": "Value",
+          "id": "51b635ae98ee5c74af7cadbe47f8831e",
+          "expectedControlType": "Quaternion",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "LeftTrackingState",
+          "type": "Value",
+          "id": "f16f61c3d1ae5c3b8cc3bcd19a30818f",
+          "expectedControlType": "Integer",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "LeftSelect",
+          "type": "Button",
+          "id": "6afeea7eae51592fad64389e261ae1ef",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "LeftGrip",
+          "type": "Button",
+          "id": "e343ef37ef235b41837d116478accce3",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "RightPosition",
+          "type": "Value",
+          "id": "dfdf9a5137065058941abe2cd9ab57ba",
+          "expectedControlType": "Vector3",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "RightRotation",
+          "type": "Value",
+          "id": "512f2f86654850be871e664299f78682",
+          "expectedControlType": "Quaternion",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "RightTrackingState",
+          "type": "Value",
+          "id": "9b23404d5ab55c17b7c2d31c06f44fe6",
+          "expectedControlType": "Integer",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "RightSelect",
+          "type": "Button",
+          "id": "a567e495a4f158a99bf2c0f6b15a29f8",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        },
+        {
+          "name": "RightGrip",
+          "type": "Button",
+          "id": "8d1f730a01f65b47a88a5eb45eafbbb4",
+          "expectedControlType": "Button",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": false
+        }
+      ],
+      "bindings": [
+        {
+          "name": "",
+          "id": "5fc7c44c389a530abef0ff555c45b450",
+          "path": "<Mouse>/delta",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Look",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "8e4df15207f75adbbb522933d6d7618e",
+          "path": "<Keyboard>/e",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "InteractPC",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "aa59ae3c4a8c59d1acfd048fed7c63b5",
+          "path": "<Keyboard>/leftCtrl",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Crouch",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "4e42132b95985660bc6241de4d863836",
+          "path": "<Keyboard>/rightCtrl",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Crouch",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "WASD",
+          "id": "25230a60236c59c2991f2526e7ffab51",
+          "path": "2DVector",
+          "action": "MovePC",
+          "isComposite": true,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "up",
+          "id": "af15da9b439c5baf98e210732a061865",
+          "path": "<Keyboard>/w",
+          "action": "MovePC",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "down",
+          "id": "0bb13856b2895db1b8eadd7aeee4a7bf",
+          "path": "<Keyboard>/s",
+          "action": "MovePC",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "left",
+          "id": "91c9495f513f5aa18d4d06198179ef01",
+          "path": "<Keyboard>/a",
+          "action": "MovePC",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "right",
+          "id": "3ec05a0b03cb5aa98c0ffb0049d6b51e",
+          "path": "<Keyboard>/d",
+          "action": "MovePC",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "ZQSD",
+          "id": "3a8730708e8c550e9d23e3af1ad5c329",
+          "path": "2DVector",
+          "action": "MovePC",
+          "isComposite": true,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "up",
+          "id": "d896f1d3cfc45c30ae1b7a634f0c41c1",
+          "path": "<Keyboard>/z",
+          "action": "MovePC",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "down",
+          "id": "75038edb1a3454a6805421058bd4d562",
+          "path": "<Keyboard>/s",
+          "action": "MovePC",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "left",
+          "id": "2bfe79eeaa6c5cdcb6716d23f28e648b",
+          "path": "<Keyboard>/q",
+          "action": "MovePC",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "right",
+          "id": "674e822d21115f59b834f96fb571ecd9",
+          "path": "<Keyboard>/d",
+          "action": "MovePC",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "Flèches",
+          "id": "7fd00a10d3e34b54b2be32ff87c43091",
+          "path": "2DVector",
+          "action": "MovePC",
+          "isComposite": true,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "up",
+          "id": "0bb83c8bba6a40c49d5e57bcc7f0c371",
+          "path": "<Keyboard>/upArrow",
+          "action": "MovePC",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "down",
+          "id": "2a39bfe9650444dfb3042f5e21445ec9",
+          "path": "<Keyboard>/downArrow",
+          "action": "MovePC",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "left",
+          "id": "502004e6ab874f1db8cd4d6c21396220",
+          "path": "<Keyboard>/leftArrow",
+          "action": "MovePC",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "right",
+          "id": "6c8d25eb57f84985a5e621111daed0ab",
+          "path": "<Keyboard>/rightArrow",
+          "action": "MovePC",
+          "isComposite": false,
+          "isPartOfComposite": true
+        },
+        {
+          "name": "",
+          "id": "3cdf73f2c5fd5cbbbf5d431a091b6df2",
+          "path": "<XRController>{LeftHand}/primary2DAxis",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "MoveVR",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "4a020b17d5e453a09cfb6d41f1d23fb1",
+          "path": "<XRController>{RightHand}/primary2DAxis",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "TurnVR",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "37b24ff7d2bb58d3a55d080091420f67",
+          "path": "<XRController>{LeftHand}/menuButton",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "PauseVR",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "208114ed53045036beaa1e263d12469a",
+          "path": "<XRHMD>/centerEyePosition",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "HeadPosition",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "2d7175ba1d9951f3a23009dd31f7d89d",
+          "path": "<XRHMD>/centerEyeRotation",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "HeadRotation",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "688397e33870576d8efd4bb3a8c2a1fc",
+          "path": "<XRHMD>/trackingState",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "HeadTrackingState",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "3e473228975a54c0a5eff8ca1c3aa216",
+          "path": "<XRController>{LeftHand}/devicePosition",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "LeftPosition",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "5b3a8d60e1145b7a83aa0ef109117c98",
+          "path": "<XRController>{LeftHand}/deviceRotation",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "LeftRotation",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "f1a7a7d650f25e1b8c6b5416987731b3",
+          "path": "<XRController>{LeftHand}/trackingState",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "LeftTrackingState",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "125b9d9b0f5659f58edbbb1793e4ebf4",
+          "path": "<XRController>{LeftHand}/triggerPressed",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "LeftSelect",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "b69eb2722a1c57a5b89dc053cc53884c",
+          "path": "<XRController>{LeftHand}/gripPressed",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "LeftGrip",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "428b1ded9f965b44a3d05249b6288925",
+          "path": "<XRController>{RightHand}/devicePosition",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "RightPosition",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "4dafc6b13fa05b8a97cc3e53a17d8e95",
+          "path": "<XRController>{RightHand}/deviceRotation",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "RightRotation",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "a0c8d59136a25afbbb75b8220c620259",
+          "path": "<XRController>{RightHand}/trackingState",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "RightTrackingState",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "e03a983981e058b1a624ba6e735518e8",
+          "path": "<XRController>{RightHand}/triggerPressed",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "RightSelect",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "5af8fa71f29654cb8ae5f06ef5e094bf",
+          "path": "<XRController>{RightHand}/gripPressed",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "RightGrip",
+          "isComposite": false,
+          "isPartOfComposite": false
+        }
+      ]
+    }
+  ],
+  "controlSchemes": []
+}

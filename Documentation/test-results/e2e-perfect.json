@@ -1,0 +1,64 @@
+{
+    "moduleId": 4,
+    "module": "Mission évacuation",
+    "sessionId": "81de05d8389c4b0d9ad057ba4fec40d1",
+    "completedAt": "2026-12-09T11:49:57.2542003Z",
+    "status": "Terminé",
+    "completed": true,
+    "score": 100,
+    "elapsedSeconds": 6.6798858642578125,
+    "durationSeconds": 6.6798858642578125,
+    "correctActions": 11,
+    "errorCount": 0,
+    "actions": [
+        "assembly",
+        "exit",
+        "Porte de départ:checked",
+        "Porte de départ:closed",
+        "Porte de départ:opened",
+        "smoke:passed",
+        "Sortie de secours A:checked",
+        "Sortie de secours A:closed",
+        "Sortie de secours A:opened",
+        "stairs",
+        "Zone fumée:crouched"
+    ],
+    "errors": [],
+    "skills": [
+        "Parcours sécurisé suivi",
+        "Portes vérifiées avant ouverture",
+        "Position basse sous la fumée",
+        "Ascenseur évité",
+        "Portes refermées sans verrouillage",
+        "Point de rassemblement atteint"
+    ],
+    "respectedInstructions": [
+        "Parcours sécurisé suivi",
+        "Portes vérifiées avant ouverture",
+        "Position basse sous la fumée",
+        "Ascenseur évité",
+        "Portes refermées sans verrouillage",
+        "Point de rassemblement atteint"
+    ],
+    "scoreBreakdown": [
+        "<color=#43D17A>[ VALIDÉ ]</color>  Parcours sécurisé suivi  <b>20 / 20</b>",
+        "<color=#43D17A>[ VALIDÉ ]</color>  Portes vérifiées avant ouverture  <b>15 / 15</b>",
+        "<color=#43D17A>[ VALIDÉ ]</color>  Position basse sous la fumée  <b>20 / 20</b>",
+        "<color=#43D17A>[ VALIDÉ ]</color>  Ascenseur évité  <b>15 / 15</b>",
+        "<color=#43D17A>[ VALIDÉ ]</color>  Portes refermées sans verrouillage  <b>10 / 10</b>",
+        "<color=#43D17A>[ VALIDÉ ]</color>  Point de rassemblement atteint  <b>20 / 20</b>"
+    ],
+    "recommendations": [
+        "Consignes respectées. Garder son calme et appliquer les consignes du responsable de sécurité."
+    ],
+    "completedAdditionalObjectives": 0,
+    "totalAdditionalObjectives": 5,
+    "additionalObjectives": [
+        "Plan consulté : non",
+        "Alerte correctement transmise : non",
+        "Fumée signalée au poste : non",
+        "Collègue rassuré et orienté vers EXIT A : non",
+        "Choix du rassemblement : non"
+    ],
+    "additionalDecisionErrors": []
+}

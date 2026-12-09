@@ -1,0 +1,119 @@
+Process is running in low integrity mode...
+Mono path[0] = 'C:/Users/MOHAMED AMINE/My project (1)/Builds/FireReadyVR_Evacuation/FireReadyVR_Evacuation_Data/Managed'
+Mono config path = 'C:/Users/MOHAMED AMINE/My project (1)/Builds/FireReadyVR_Evacuation/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Found 5 interfaces on host : 0) 192.168.56.1 1) 192.168.11.100 2) 192.168.12.100 3) 172.18.208.1 4) 192.168.1.123
+Player connection [56100]  Target information:
+
+Player connection [56100]  * "[IP] 192.168.56.1 [Port] 55000 [Flags] 2 [Guid] 4249673428 [EditorId] 557592155 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [56100]  * "[IP] 192.168.11.100 [Port] 55000 [Flags] 2 [Guid] 4249673428 [EditorId] 557592155 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [56100]  * "[IP] 192.168.12.100 [Port] 55000 [Flags] 2 [Guid] 4249673428 [EditorId] 557592155 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [56100]  * "[IP] 172.18.208.1 [Port] 55000 [Flags] 2 [Guid] 4249673428 [EditorId] 557592155 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [56100]  * "[IP] 192.168.1.123 [Port] 55000 [Flags] 2 [Guid] 4249673428 [EditorId] 557592155 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [56100] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.6.11f1 (34837772f4f8)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Users/MOHAMED AMINE/My project (1)/Builds/FireReadyVR_Evacuation/FireReadyVR_Evacuation_Data/UnitySubsystems
+[Subsystems] No descriptors matched for  examples in UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json.
+[D3D12 Device Filter] Vendor Name: ATI
+[D3D12 Device Filter] Device Name: AMD Radeon (TM) Graphics
+[D3D12 Device Filter] Driver Version: 31.0.21914.9003
+[D3D12 Device Filter] Feature Level: 12.1
+[D3D12 Device Filter] Graphics Memory: 7086 MB
+[D3D12 Device Filter] Processor Count: 16
+[D3D12 Device Filter] Device Type: Integrated
+[D3D12 Device Filter] D3D12 API denied by user filter: {"Vendor": "ATI", "Device Type:": Integrated}
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+[XR] [56100] [23:44:30.550][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [56100] [23:44:30.557][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [56100] [23:44:30.557][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [56100] [23:44:30.557][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [56100] [23:44:30.557][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [56100] [23:44:30.558][Info   ] Available Layers: (0)
+[XR] [56100] [23:44:30.558][Error  ] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon (TM) Graphics (ID=0x15e7)
+    Vendor:   ATI
+    VRAM:     7086 MB
+    Driver:   31.0.21914.9003
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.038 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+XRGeneral Settings awakening...
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UnityEngine.XR.Management.XRGeneralSettings:Awake () (at ./Library/PackageCache/com.unity.xr.management@2ad85c7dd480/Runtime/XRGeneralSettings.cs:86)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initializing input.
+Using Windows.Gaming.Input
+UnloadTime: 17.346700 ms
+Curl error 6: Could not resolve host: engine-data.unity3d.com
+Curl error 6: Could not resolve host: config.uca.cloud.unity3d.com
+Réglage du volume appliqué pour la session, mais non sauvegardé : Could not store preference value
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:LogWarning (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:223)
+FireReadyVR.Evacuation.MenuController:SetVolume (single) (at C:/Users/MOHAMED AMINE/My project (1)/Assets/FireReadyVR/Scripts/UI/MenuController.cs:114)
+FireReadyVR.Evacuation.MenuController:Start () (at C:/Users/MOHAMED AMINE/My project (1)/Assets/FireReadyVR/Scripts/UI/MenuController.cs:25)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 223)
+
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 38.388500 ms
+Unloading 26 unused Assets / (19.3 KB). Loaded Objects now: 3578.
+Memory consumption went from 180.1 MB to 180.1 MB.
+Total: 9.169600 ms (FindLiveObjects: 0.611400 ms CreateObjectMapping: 0.215000 ms MarkObjects: 7.708100 ms  DeleteObjects: 0.558000 ms)
+
+Curl error 6: Could not resolve host: engine-data.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 19.161600 ms
+Unloading 50 unused Assets / (431.1 KB). Loaded Objects now: 3127.
+Memory consumption went from 181.7 MB to 181.3 MB.
+Total: 9.027300 ms (FindLiveObjects: 0.622300 ms CreateObjectMapping: 0.232100 ms MarkObjects: 6.882300 ms  DeleteObjects: 1.175300 ms)
+
+Réglage du volume appliqué pour la session, mais non sauvegardé : Could not store preference value
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:LogWarning (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:223)
+FireReadyVR.Evacuation.MenuController:SetVolume (single) (at C:/Users/MOHAMED AMINE/My project (1)/Assets/FireReadyVR/Scripts/UI/MenuController.cs:114)
+FireReadyVR.Evacuation.MenuController:Start () (at C:/Users/MOHAMED AMINE/My project (1)/Assets/FireReadyVR/Scripts/UI/MenuController.cs:25)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 223)
+
+Curl error 6: Could not resolve host: engine-data.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: engine-data.unity3d.com

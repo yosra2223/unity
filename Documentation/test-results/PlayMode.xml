@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="11" result="Failed(Child)" total="11" passed="8" failed="3" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-09 11:49:23Z" end-time="2026-12-09 11:49:57Z" duration="34,6109408">
+  <test-suite type="TestSuite" id="1017" name="FireReadyVR_Evacuation" fullname="FireReadyVR_Evacuation" runstate="Runnable" testcasecount="11" result="Failed" site="Child" start-time="2026-12-09 11:49:23Z" end-time="2026-12-09 11:49:57Z" duration="34.610941" total="11" passed="8" failed="3" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1030" name="FireReadyVR.Evacuation.PlayModeTests.dll" fullname="C:/Users/MOHAMED AMINE/My project (1)/Library/ScriptAssemblies/FireReadyVR.Evacuation.PlayModeTests.dll" runstate="Runnable" testcasecount="11" result="Failed" site="Child" start-time="2026-12-09 11:49:23Z" end-time="2026-12-09 11:49:57Z" duration="34.585251" total="11" passed="8" failed="3" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="8576" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestFixture" id="1018" name="ScenarioPlayModeTests" fullname="ScenarioPlayModeTests" classname="ScenarioPlayModeTests" runstate="Runnable" testcasecount="11" result="Failed" site="Child" start-time="2026-12-09 11:49:23Z" end-time="2026-12-09 11:49:57Z" duration="34.579360" total="11" passed="8" failed="3" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-case id="1027" name="AutomaticDemoCompletesRealRouteWithoutErrors" fullname="ScenarioPlayModeTests.AutomaticDemoCompletesRealRouteWithoutErrors" methodname="AutomaticDemoCompletesRealRouteWithoutErrors" classname="ScenarioPlayModeTests" runstate="Runnable" seed="1870572309" result="Passed" start-time="2026-12-09 11:49:23Z" end-time="2026-12-09 11:49:30Z" duration="7.322858" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Rapport sauvegardé : C:/Users/MOHAMED AMINE/AppData/LocalLow/FireReadyVR/FireReadyVR_Evacuation\EvacuationReports\eb49b80670cd473c9ed485abf2117ce7.json
+]]></output>
+        </test-case>
+        <test-case id="1021" name="ClosedDoorAndWallsBlockWalking" fullname="ScenarioPlayModeTests.ClosedDoorAndWallsBlockWalking" methodname="ClosedDoorAndWallsBlockWalking" classname="ScenarioPlayModeTests" runstate="Runnable" seed="847845972" result="Passed" start-time="2026-12-09 11:49:30Z" end-time="2026-12-09 11:49:33Z" duration="3.322505" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1023" name="DangerousDoorNeverOpens" fullname="ScenarioPlayModeTests.DangerousDoorNeverOpens" methodname="DangerousDoorNeverOpens" classname="ScenarioPlayModeTests" runstate="Runnable" seed="355420138" result="Passed" start-time="2026-12-09 11:49:33Z" end-time="2026-12-09 11:49:34Z" duration="1.133122" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1020" name="ErrorsAreRecordedOnceAndReduceScore" fullname="ScenarioPlayModeTests.ErrorsAreRecordedOnceAndReduceScore" methodname="ErrorsAreRecordedOnceAndReduceScore" classname="ScenarioPlayModeTests" runstate="Runnable" seed="1531328934" result="Failed" start-time="2026-12-09 11:49:34Z" end-time="2026-12-09 11:49:42Z" duration="7.609934" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  Expected: 50
+  But was:  68
+]]></message>
+            <stack-trace><![CDATA[at ScenarioPlayModeTests+<ErrorsAreRecordedOnceAndReduceScore>d__8.MoveNext () [0x0003b] in C:\Users\MOHAMED AMINE\My project (1)\Assets\FireReadyVR\Tests\PlayMode\ScenarioPlayModeTests.cs:126
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+          </failure>
+          <output><![CDATA[Rapport sauvegardé : C:/Users/MOHAMED AMINE/AppData/LocalLow/FireReadyVR/FireReadyVR_Evacuation\EvacuationReports\f382f54d8a834ff19bcb3c278c78aa88.json
+]]></output>
+        </test-case>
+        <test-case id="1026" name="ForbiddenBranchIsDetectedWhenWalkedInto" fullname="ScenarioPlayModeTests.ForbiddenBranchIsDetectedWhenWalkedInto" methodname="ForbiddenBranchIsDetectedWhenWalkedInto" classname="ScenarioPlayModeTests" runstate="Runnable" seed="1977152268" result="Failed" start-time="2026-12-09 11:49:42Z" end-time="2026-12-09 11:49:46Z" duration="3.853239" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  La branche interdite doit être accessible avant la porte dangereuse.
+  Expected: greater than 2.29999995f
+  But was:  0.224999934f
+]]></message>
+            <stack-trace><![CDATA[at ScenarioPlayModeTests+<ForbiddenBranchIsDetectedWhenWalkedInto>d__14.MoveNext () [0x000fa] in C:\Users\MOHAMED AMINE\My project (1)\Assets\FireReadyVR\Tests\PlayMode\ScenarioPlayModeTests.cs:192
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1029" name="GrabSocketPracticeCanPickAndDockRadioOnPC" fullname="ScenarioPlayModeTests.GrabSocketPracticeCanPickAndDockRadioOnPC" methodname="GrabSocketPracticeCanPickAndDockRadioOnPC" classname="ScenarioPlayModeTests" runstate="Runnable" seed="1240359563" result="Passed" start-time="2026-12-09 11:49:46Z" end-time="2026-12-09 11:49:46Z" duration="0.422985" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1025" name="MenuButtonLoadsModule" fullname="ScenarioPlayModeTests.MenuButtonLoadsModule" methodname="MenuButtonLoadsModule" classname="ScenarioPlayModeTests" runstate="Runnable" seed="46552198" result="Failed" start-time="2026-12-09 11:49:46Z" end-time="2026-12-09 11:49:47Z" duration="0.549817" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <failure>
+            <message><![CDATA[  Expected: not null
+  But was:  null
+]]></message>
+            <stack-trace><![CDATA[at ScenarioPlayModeTests+<MenuButtonLoadsModule>d__13.MoveNext () [0x0009d] in C:\Users\MOHAMED AMINE\My project (1)\Assets\FireReadyVR\Tests\PlayMode\ScenarioPlayModeTests.cs:171
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__8.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:52
+]]></stack-trace>
+          </failure>
+        </test-case>
+        <test-case id="1022" name="PauseDoesNotAdvanceTimeAndResumeWorks" fullname="ScenarioPlayModeTests.PauseDoesNotAdvanceTimeAndResumeWorks" methodname="PauseDoesNotAdvanceTimeAndResumeWorks" classname="ScenarioPlayModeTests" runstate="Runnable" seed="1234077127" result="Passed" start-time="2026-12-09 11:49:47Z" end-time="2026-12-09 11:49:48Z" duration="1.358095" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[The character with Unicode value \u25B6 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [Texte].
+]]></output>
+        </test-case>
+        <test-case id="1024" name="ReloadClearsTimeDoorAndScore" fullname="ScenarioPlayModeTests.ReloadClearsTimeDoorAndScore" methodname="ReloadClearsTimeDoorAndScore" classname="ScenarioPlayModeTests" runstate="Runnable" seed="1225411839" result="Passed" start-time="2026-12-09 11:49:48Z" end-time="2026-12-09 11:49:49Z" duration="1.183875" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1019" name="SafeRunCompletesWith100" fullname="ScenarioPlayModeTests.SafeRunCompletesWith100" methodname="SafeRunCompletesWith100" classname="ScenarioPlayModeTests" runstate="Runnable" seed="947637922" result="Passed" start-time="2026-12-09 11:49:49Z" end-time="2026-12-09 11:49:57Z" duration="7.504419" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Rapport sauvegardé : C:/Users/MOHAMED AMINE/AppData/LocalLow/FireReadyVR/FireReadyVR_Evacuation\EvacuationReports\81de05d8389c4b0d9ad057ba4fec40d1.json
+]]></output>
+        </test-case>
+        <test-case id="1028" name="ZeroWeightsKeepInstructionsVisible" fullname="ScenarioPlayModeTests.ZeroWeightsKeepInstructionsVisible" methodname="ZeroWeightsKeepInstructionsVisible" classname="ScenarioPlayModeTests" runstate="Runnable" seed="2143244687" result="Passed" start-time="2026-12-09 11:49:57Z" end-time="2026-12-09 11:49:57Z" duration="0.262494" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: C:/Users/MOHAMED AMINE/AppData/LocalLow/FireReadyVR/FireReadyVR_Evacuation\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

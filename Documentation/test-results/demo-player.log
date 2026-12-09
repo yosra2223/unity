@@ -1,0 +1,680 @@
+Process is running in low integrity mode...
+Mono path[0] = 'C:/Users/MOHAMED AMINE/My project (1)/Builds/FireReadyVR_Evacuation/FireReadyVR_Evacuation_Data/Managed'
+Mono config path = 'C:/Users/MOHAMED AMINE/My project (1)/Builds/FireReadyVR_Evacuation/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Found 5 interfaces on host : 0) 192.168.56.1 1) 192.168.11.100 2) 192.168.12.100 3) 172.18.208.1 4) 192.168.1.123
+Player connection [70776]  Target information:
+
+Player connection [70776]  * "[IP] 192.168.56.1 [Port] 55000 [Flags] 2 [Guid] 845585978 [EditorId] 3239938135 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [70776]  * "[IP] 192.168.11.100 [Port] 55000 [Flags] 2 [Guid] 845585978 [EditorId] 3239938135 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [70776]  * "[IP] 192.168.12.100 [Port] 55000 [Flags] 2 [Guid] 845585978 [EditorId] 3239938135 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [70776]  * "[IP] 172.18.208.1 [Port] 55000 [Flags] 2 [Guid] 845585978 [EditorId] 3239938135 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [70776]  * "[IP] 192.168.1.123 [Port] 55000 [Flags] 2 [Guid] 845585978 [EditorId] 3239938135 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [70776] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.6.11f1 (34837772f4f8)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Users/MOHAMED AMINE/My project (1)/Builds/FireReadyVR_Evacuation/FireReadyVR_Evacuation_Data/UnitySubsystems
+[Subsystems] No descriptors matched for  examples in UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json.
+[D3D12 Device Filter] Vendor Name: ATI
+[D3D12 Device Filter] Device Name: AMD Radeon (TM) Graphics
+[D3D12 Device Filter] Driver Version: 31.0.21914.9003
+[D3D12 Device Filter] Feature Level: 12.1
+[D3D12 Device Filter] Graphics Memory: 7086 MB
+[D3D12 Device Filter] Processor Count: 16
+[D3D12 Device Filter] Device Type: Integrated
+[D3D12 Device Filter] D3D12 API denied by user filter: {"Vendor": "ATI", "Device Type:": Integrated}
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+[XR] [70776] [23:25:39.243][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:25:39.246][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:25:39.246][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:25:39.246][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:25:39.246][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:25:39.247][Info   ] Available Layers: (0)
+[XR] [70776] [23:25:39.247][Error  ] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon (TM) Graphics (ID=0x15e7)
+    Vendor:   ATI
+    VRAM:     7086 MB
+    Driver:   31.0.21914.9003
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.031 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+XRGeneral Settings awakening...
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UnityEngine.XR.Management.XRGeneralSettings:Awake () (at ./Library/PackageCache/com.unity.xr.management@2ad85c7dd480/Runtime/XRGeneralSettings.cs:86)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initializing input.
+Using Windows.Gaming.Input
+UnloadTime: 10.081200 ms
+Curl error 6: Could not resolve host: engine-data.unity3d.com
+Curl error 6: Could not resolve host: config.uca.cloud.unity3d.com
+[Subsystems] OpenXR XR Plugin successfully registered Provider for OpenXR Display
+[Subsystems] OpenXR XR Plugin successfully registered Provider for OpenXR Input
+[Subsystems] OpenXR XR Plugin successfully registered Provider for OpenXR Display
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Loading OpenXR loader library at path: openxr_loader
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:LoadOpenXRSymbols () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:572)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:254)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:224)
+UnityEngine.XR.Management.XRManagerSettings/<InitializeLoader>d__29:MoveNext () (at ./Library/PackageCache/com.unity.xr.management@2ad85c7dd480/Runtime/XRManagerSettings.cs:221)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[XR] [70776] [23:26:04.629][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:04.630][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:04.630][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Loading plugin UnityOpenXR for subsystem OpenXR Display...
+[XR] [70776] [23:26:04.665][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:04.666][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:04.666][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:04.666][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:04.666][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:04.666][Info   ] Available Layers: (0)
+[XR] [70776] [23:26:04.667][Error  ] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Failed to initialize subsystem OpenXR Display [error: 1]
+[XR] [70776] [23:26:04.670][Error  ] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED
+[XR] [70776] [23:26:04.671][Info   ] 
+
+==== Start Unity OpenXR Diagnostic Report ====
+
+
+[XR] [70776] [23:26:04.671][Info   ] ==== Report Reason: System Shutdown ====
+
+
+[XR] [70776] [23:26:04.671][Info   ] ==== OpenXR Settings ====
+[XR] [70776] [23:26:04.671][Info   ] 
+[XR] [70776] [23:26:04.671][Info   ] Symmetric Projection: False
+[XR] [70776] [23:26:04.671][Info   ] Stereo Rendering Mode: SinglePassInstanced
+[XR] [70776] [23:26:04.671][Info   ] Latency Optimization: PrioritizeRendering
+[XR] [70776] [23:26:04.671][Info   ] Color Submission Modes: kRenderTextureFormatGroup8888
+[XR] [70776] [23:26:04.671][Info   ] Depth Submission Mode: None
+[XR] [70776] [23:26:04.671][Info   ] Space Warp Motion Vector Texture Format: RGBA16f
+[XR] [70776] [23:26:04.671][Info   ] Optimize Buffer Discards: False
+[XR] [70776] [23:26:04.671][Info   ] Multiview Render Regions Optimization Mode: None
+[XR] [70776] [23:26:04.671][Info   ] Use OpenXR Predicted Time: True
+[XR] [70776] [23:26:04.671][Info   ] Foveated Rendering API: SRPFoveation
+[XR] [70776] [23:26:04.671][Info   ] 
+[XR] [70776] [23:26:04.671][Info   ] ==== OpenXR Provider Info ====
+[XR] [70776] [23:26:04.671][Info   ] 
+[XR] [70776] [23:26:04.671][Info   ] Provider Version: ecb5f4e-dirty
+[XR] [70776] [23:26:04.671][Info   ] App: FireReadyVR_Evacuation #1521753221
+[XR] [70776] [23:26:04.671][Info   ] Engine: 6000.6.11f1 #90223617
+[XR] [70776] [23:26:04.671][Info   ] 
+[XR] [70776] [23:26:04.671][Info   ] ==== OpenXR Runtime Info ====
+[XR] [70776] [23:26:04.671][Info   ] 
+[XR] [70776] [23:26:04.671][Info   ] Available Layers: (0)
+[XR] [70776] [23:26:04.671][Info   ] 
+[XR] [70776] [23:26:04.671][Info   ] ==== Last 20 non-XR_SUCCESS returns ====
+[XR] [70776] [23:26:04.671][Info   ] [FAILURE] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE (8x)
+[XR] [70776] [23:26:04.671][Info   ] [FAILURE] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE (1x)
+[XR] [70776] [23:26:04.671][Info   ] [FAILURE] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED (1x)
+[XR] [70776] [23:26:04.672][Info   ] 
+[XR] [70776] [23:26:04.672][Info   ] ==== Last 20 Events ====
+[XR] [70776] [23:26:04.672][Info   ] 
+
+==== End Unity OpenXR Diagnostic Report ====
+
+
+PlayerPrefsException: Could not store preference value
+  at UnityEngine.PlayerPrefs.SetFloat (System.String key, System.Single value) [0x00014] in C:\build\output\unity\unity\Runtime\Export\PlayerPrefs\PlayerPrefs.bindings.cs:38 
+  at FireReadyVR.Evacuation.MenuController.SetVolume (System.Single value) [0x0003c] in C:\Users\MOHAMED AMINE\My project (1)\Assets\FireReadyVR\Scripts\UI\MenuController.cs:107 
+  at FireReadyVR.Evacuation.MenuController.Start () [0x0004f] in C:\Users\MOHAMED AMINE\My project (1)\Assets\FireReadyVR\Scripts\UI\MenuController.cs:25 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&) (at C:\build\output\unity\unity\Runtime\Export\Scripting\StackTrace.cs:50)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/PlayerPrefs/PlayerPrefs.bindings.cs Line: 38)
+
+Curl error 6: Could not resolve host: engine-data.services.api.unity.com
+Curl error 6: Could not resolve host: engine-data.services.api.unity.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: engine-data.services.api.unity.com
+Curl error 6: Could not resolve host: engine-data.services.api.unity.com
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 33.351900 ms
+Unloading 25 unused Assets / (37.1 KB). Loaded Objects now: 3523.
+Memory consumption went from 179.7 MB to 179.7 MB.
+Total: 12.506200 ms (FindLiveObjects: 0.994700 ms CreateObjectMapping: 0.659300 ms MarkObjects: 9.899800 ms  DeleteObjects: 0.772100 ms)
+
+Loading OpenXR loader library at path: openxr_loader
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:LoadOpenXRSymbols () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:572)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:254)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:224)
+UnityEngine.XR.Management.XRManagerSettings/<InitializeLoader>d__29:MoveNext () (at ./Library/PackageCache/com.unity.xr.management@2ad85c7dd480/Runtime/XRManagerSettings.cs:221)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[XR] [70776] [23:26:07.881][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:07.881][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:07.882][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Loading plugin UnityOpenXR for subsystem OpenXR Display...
+[XR] [70776] [23:26:07.882][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:07.883][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:07.883][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:07.883][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:07.883][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:07.883][Info   ] Available Layers: (0)
+[XR] [70776] [23:26:07.883][Error  ] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Failed to initialize subsystem OpenXR Display [error: 1]
+[XR] [70776] [23:26:07.883][Error  ] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED
+[XR] [70776] [23:26:07.883][Info   ] 
+
+==== Start Unity OpenXR Diagnostic Report ====
+
+
+[XR] [70776] [23:26:07.883][Info   ] ==== Report Reason: System Shutdown ====
+
+
+[XR] [70776] [23:26:07.883][Info   ] ==== OpenXR Settings ====
+[XR] [70776] [23:26:07.883][Info   ] 
+[XR] [70776] [23:26:07.884][Info   ] Symmetric Projection: False
+[XR] [70776] [23:26:07.884][Info   ] Stereo Rendering Mode: SinglePassInstanced
+[XR] [70776] [23:26:07.884][Info   ] Latency Optimization: PrioritizeRendering
+[XR] [70776] [23:26:07.884][Info   ] Color Submission Modes: kRenderTextureFormatGroup8888
+[XR] [70776] [23:26:07.884][Info   ] Depth Submission Mode: None
+[XR] [70776] [23:26:07.884][Info   ] Space Warp Motion Vector Texture Format: RGBA16f
+[XR] [70776] [23:26:07.884][Info   ] Optimize Buffer Discards: False
+[XR] [70776] [23:26:07.884][Info   ] Multiview Render Regions Optimization Mode: None
+[XR] [70776] [23:26:07.884][Info   ] Use OpenXR Predicted Time: True
+[XR] [70776] [23:26:07.884][Info   ] Foveated Rendering API: SRPFoveation
+[XR] [70776] [23:26:07.884][Info   ] 
+[XR] [70776] [23:26:07.884][Info   ] ==== OpenXR Provider Info ====
+[XR] [70776] [23:26:07.884][Info   ] 
+[XR] [70776] [23:26:07.884][Info   ] Provider Version: ecb5f4e-dirty
+[XR] [70776] [23:26:07.884][Info   ] App: FireReadyVR_Evacuation #1521753221
+[XR] [70776] [23:26:07.884][Info   ] Engine: 6000.6.11f1 #90223617
+[XR] [70776] [23:26:07.884][Info   ] 
+[XR] [70776] [23:26:07.884][Info   ] ==== OpenXR Runtime Info ====
+[XR] [70776] [23:26:07.884][Info   ] 
+[XR] [70776] [23:26:07.884][Info   ] Available Layers: (0)
+[XR] [70776] [23:26:07.884][Info   ] 
+[XR] [70776] [23:26:07.884][Info   ] ==== Last 20 non-XR_SUCCESS returns ====
+[XR] [70776] [23:26:07.884][Info   ] [FAILURE] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE (8x)
+[XR] [70776] [23:26:07.884][Info   ] [FAILURE] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE (1x)
+[XR] [70776] [23:26:07.884][Info   ] [FAILURE] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED (1x)
+[XR] [70776] [23:26:07.884][Info   ] 
+[XR] [70776] [23:26:07.884][Info   ] ==== Last 20 Events ====
+[XR] [70776] [23:26:07.884][Info   ] 
+
+==== End Unity OpenXR Diagnostic Report ====
+
+
+Curl error 6: Could not resolve host: engine-data.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: engine-data.unity3d.com
+Curl error 6: Could not resolve host: engine-data.unity3d.com
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 13.680800 ms
+Unloading 42 unused Assets / (400.3 KB). Loaded Objects now: 3128.
+Memory consumption went from 181.0 MB to 180.6 MB.
+Total: 7.986600 ms (FindLiveObjects: 0.654500 ms CreateObjectMapping: 0.240700 ms MarkObjects: 5.458000 ms  DeleteObjects: 1.514400 ms)
+
+Loading OpenXR loader library at path: openxr_loader
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:LoadOpenXRSymbols () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:572)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:254)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:224)
+UnityEngine.XR.Management.XRManagerSettings/<InitializeLoader>d__29:MoveNext () (at ./Library/PackageCache/com.unity.xr.management@2ad85c7dd480/Runtime/XRManagerSettings.cs:221)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[XR] [70776] [23:26:38.815][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:38.815][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:38.816][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Loading plugin UnityOpenXR for subsystem OpenXR Display...
+[XR] [70776] [23:26:38.816][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:38.816][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:38.816][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:38.817][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:38.817][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:38.817][Info   ] Available Layers: (0)
+[XR] [70776] [23:26:38.817][Error  ] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Failed to initialize subsystem OpenXR Display [error: 1]
+[XR] [70776] [23:26:38.817][Error  ] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED
+[XR] [70776] [23:26:38.817][Info   ] 
+
+==== Start Unity OpenXR Diagnostic Report ====
+
+
+[XR] [70776] [23:26:38.817][Info   ] ==== Report Reason: System Shutdown ====
+
+
+[XR] [70776] [23:26:38.817][Info   ] ==== OpenXR Settings ====
+[XR] [70776] [23:26:38.817][Info   ] 
+[XR] [70776] [23:26:38.817][Info   ] Symmetric Projection: False
+[XR] [70776] [23:26:38.817][Info   ] Stereo Rendering Mode: SinglePassInstanced
+[XR] [70776] [23:26:38.817][Info   ] Latency Optimization: PrioritizeRendering
+[XR] [70776] [23:26:38.817][Info   ] Color Submission Modes: kRenderTextureFormatGroup8888
+[XR] [70776] [23:26:38.817][Info   ] Depth Submission Mode: None
+[XR] [70776] [23:26:38.817][Info   ] Space Warp Motion Vector Texture Format: RGBA16f
+[XR] [70776] [23:26:38.817][Info   ] Optimize Buffer Discards: False
+[XR] [70776] [23:26:38.817][Info   ] Multiview Render Regions Optimization Mode: None
+[XR] [70776] [23:26:38.817][Info   ] Use OpenXR Predicted Time: True
+[XR] [70776] [23:26:38.817][Info   ] Foveated Rendering API: SRPFoveation
+[XR] [70776] [23:26:38.817][Info   ] 
+[XR] [70776] [23:26:38.817][Info   ] ==== OpenXR Provider Info ====
+[XR] [70776] [23:26:38.817][Info   ] 
+[XR] [70776] [23:26:38.817][Info   ] Provider Version: ecb5f4e-dirty
+[XR] [70776] [23:26:38.817][Info   ] App: FireReadyVR_Evacuation #1521753221
+[XR] [70776] [23:26:38.817][Info   ] Engine: 6000.6.11f1 #90223617
+[XR] [70776] [23:26:38.817][Info   ] 
+[XR] [70776] [23:26:38.817][Info   ] ==== OpenXR Runtime Info ====
+[XR] [70776] [23:26:38.817][Info   ] 
+[XR] [70776] [23:26:38.817][Info   ] Available Layers: (0)
+[XR] [70776] [23:26:38.817][Info   ] 
+[XR] [70776] [23:26:38.817][Info   ] ==== Last 20 non-XR_SUCCESS returns ====
+[XR] [70776] [23:26:38.817][Info   ] [FAILURE] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE (8x)
+[XR] [70776] [23:26:38.817][Info   ] [FAILURE] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE (1x)
+[XR] [70776] [23:26:38.817][Info   ] [FAILURE] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED (1x)
+[XR] [70776] [23:26:38.817][Info   ] 
+[XR] [70776] [23:26:38.817][Info   ] ==== Last 20 Events ====
+[XR] [70776] [23:26:38.817][Info   ] 
+
+==== End Unity OpenXR Diagnostic Report ====
+
+
+PlayerPrefsException: Could not store preference value
+  at UnityEngine.PlayerPrefs.SetFloat (System.String key, System.Single value) [0x00014] in C:\build\output\unity\unity\Runtime\Export\PlayerPrefs\PlayerPrefs.bindings.cs:38 
+  at FireReadyVR.Evacuation.MenuController.SetVolume (System.Single value) [0x0003c] in C:\Users\MOHAMED AMINE\My project (1)\Assets\FireReadyVR\Scripts\UI\MenuController.cs:107 
+  at FireReadyVR.Evacuation.MenuController.Start () [0x0004f] in C:\Users\MOHAMED AMINE\My project (1)\Assets\FireReadyVR\Scripts\UI\MenuController.cs:25 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&) (at C:\build\output\unity\unity\Runtime\Export\Scripting\StackTrace.cs:50)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/PlayerPrefs/PlayerPrefs.bindings.cs Line: 38)
+
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 2.198200 ms
+Unloading 22 unused Assets / (20.3 KB). Loaded Objects now: 3524.
+Memory consumption went from 181.1 MB to 181.1 MB.
+Total: 7.552000 ms (FindLiveObjects: 0.687400 ms CreateObjectMapping: 0.180000 ms MarkObjects: 6.464400 ms  DeleteObjects: 0.125400 ms)
+
+Loading OpenXR loader library at path: openxr_loader
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:LoadOpenXRSymbols () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:572)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:254)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:224)
+UnityEngine.XR.Management.XRManagerSettings/<InitializeLoader>d__29:MoveNext () (at ./Library/PackageCache/com.unity.xr.management@2ad85c7dd480/Runtime/XRManagerSettings.cs:221)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[XR] [70776] [23:26:46.826][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:46.826][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:46.826][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Loading plugin UnityOpenXR for subsystem OpenXR Display...
+[XR] [70776] [23:26:46.827][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:46.827][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:46.827][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:46.827][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:46.827][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:46.827][Info   ] Available Layers: (0)
+[XR] [70776] [23:26:46.827][Error  ] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Failed to initialize subsystem OpenXR Display [error: 1]
+[XR] [70776] [23:26:46.827][Error  ] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED
+[XR] [70776] [23:26:46.827][Info   ] 
+
+==== Start Unity OpenXR Diagnostic Report ====
+
+
+[XR] [70776] [23:26:46.827][Info   ] ==== Report Reason: System Shutdown ====
+
+
+[XR] [70776] [23:26:46.827][Info   ] ==== OpenXR Settings ====
+[XR] [70776] [23:26:46.827][Info   ] 
+[XR] [70776] [23:26:46.827][Info   ] Symmetric Projection: False
+[XR] [70776] [23:26:46.827][Info   ] Stereo Rendering Mode: SinglePassInstanced
+[XR] [70776] [23:26:46.827][Info   ] Latency Optimization: PrioritizeRendering
+[XR] [70776] [23:26:46.827][Info   ] Color Submission Modes: kRenderTextureFormatGroup8888
+[XR] [70776] [23:26:46.827][Info   ] Depth Submission Mode: None
+[XR] [70776] [23:26:46.827][Info   ] Space Warp Motion Vector Texture Format: RGBA16f
+[XR] [70776] [23:26:46.827][Info   ] Optimize Buffer Discards: False
+[XR] [70776] [23:26:46.827][Info   ] Multiview Render Regions Optimization Mode: None
+[XR] [70776] [23:26:46.827][Info   ] Use OpenXR Predicted Time: True
+[XR] [70776] [23:26:46.827][Info   ] Foveated Rendering API: SRPFoveation
+[XR] [70776] [23:26:46.827][Info   ] 
+[XR] [70776] [23:26:46.827][Info   ] ==== OpenXR Provider Info ====
+[XR] [70776] [23:26:46.827][Info   ] 
+[XR] [70776] [23:26:46.827][Info   ] Provider Version: ecb5f4e-dirty
+[XR] [70776] [23:26:46.827][Info   ] App: FireReadyVR_Evacuation #1521753221
+[XR] [70776] [23:26:46.827][Info   ] Engine: 6000.6.11f1 #90223617
+[XR] [70776] [23:26:46.827][Info   ] 
+[XR] [70776] [23:26:46.827][Info   ] ==== OpenXR Runtime Info ====
+[XR] [70776] [23:26:46.827][Info   ] 
+[XR] [70776] [23:26:46.827][Info   ] Available Layers: (0)
+[XR] [70776] [23:26:46.827][Info   ] 
+[XR] [70776] [23:26:46.827][Info   ] ==== Last 20 non-XR_SUCCESS returns ====
+[XR] [70776] [23:26:46.827][Info   ] [FAILURE] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE (8x)
+[XR] [70776] [23:26:46.827][Info   ] [FAILURE] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE (1x)
+[XR] [70776] [23:26:46.827][Info   ] [FAILURE] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED (1x)
+[XR] [70776] [23:26:46.828][Info   ] 
+[XR] [70776] [23:26:46.828][Info   ] ==== Last 20 Events ====
+[XR] [70776] [23:26:46.828][Info   ] 
+
+==== End Unity OpenXR Diagnostic Report ====
+
+
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.751200 ms
+Unloading 42 unused Assets / (321.1 KB). Loaded Objects now: 3128.
+Memory consumption went from 181.1 MB to 180.7 MB.
+Total: 8.282700 ms (FindLiveObjects: 0.510600 ms CreateObjectMapping: 0.130100 ms MarkObjects: 7.024600 ms  DeleteObjects: 0.505300 ms)
+
+Loading OpenXR loader library at path: openxr_loader
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:LoadOpenXRSymbols () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:572)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:254)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:224)
+UnityEngine.XR.Management.XRManagerSettings/<InitializeLoader>d__29:MoveNext () (at ./Library/PackageCache/com.unity.xr.management@2ad85c7dd480/Runtime/XRManagerSettings.cs:221)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[XR] [70776] [23:26:48.998][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:48.998][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:48.998][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Loading plugin UnityOpenXR for subsystem OpenXR Display...
+[XR] [70776] [23:26:48.998][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:48.998][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:48.998][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:48.998][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:48.998][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:26:48.998][Info   ] Available Layers: (0)
+[XR] [70776] [23:26:48.999][Error  ] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Failed to initialize subsystem OpenXR Display [error: 1]
+[XR] [70776] [23:26:48.999][Error  ] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED
+[XR] [70776] [23:26:48.999][Info   ] 
+
+==== Start Unity OpenXR Diagnostic Report ====
+
+
+[XR] [70776] [23:26:48.999][Info   ] ==== Report Reason: System Shutdown ====
+
+
+[XR] [70776] [23:26:48.999][Info   ] ==== OpenXR Settings ====
+[XR] [70776] [23:26:48.999][Info   ] 
+[XR] [70776] [23:26:48.999][Info   ] Symmetric Projection: False
+[XR] [70776] [23:26:48.999][Info   ] Stereo Rendering Mode: SinglePassInstanced
+[XR] [70776] [23:26:48.999][Info   ] Latency Optimization: PrioritizeRendering
+[XR] [70776] [23:26:48.999][Info   ] Color Submission Modes: kRenderTextureFormatGroup8888
+[XR] [70776] [23:26:48.999][Info   ] Depth Submission Mode: None
+[XR] [70776] [23:26:48.999][Info   ] Space Warp Motion Vector Texture Format: RGBA16f
+[XR] [70776] [23:26:48.999][Info   ] Optimize Buffer Discards: False
+[XR] [70776] [23:26:48.999][Info   ] Multiview Render Regions Optimization Mode: None
+[XR] [70776] [23:26:48.999][Info   ] Use OpenXR Predicted Time: True
+[XR] [70776] [23:26:48.999][Info   ] Foveated Rendering API: SRPFoveation
+[XR] [70776] [23:26:48.999][Info   ] 
+[XR] [70776] [23:26:48.999][Info   ] ==== OpenXR Provider Info ====
+[XR] [70776] [23:26:48.999][Info   ] 
+[XR] [70776] [23:26:48.999][Info   ] Provider Version: ecb5f4e-dirty
+[XR] [70776] [23:26:48.999][Info   ] App: FireReadyVR_Evacuation #1521753221
+[XR] [70776] [23:26:48.999][Info   ] Engine: 6000.6.11f1 #90223617
+[XR] [70776] [23:26:48.999][Info   ] 
+[XR] [70776] [23:26:48.999][Info   ] ==== OpenXR Runtime Info ====
+[XR] [70776] [23:26:48.999][Info   ] 
+[XR] [70776] [23:26:48.999][Info   ] Available Layers: (0)
+[XR] [70776] [23:26:48.999][Info   ] 
+[XR] [70776] [23:26:48.999][Info   ] ==== Last 20 non-XR_SUCCESS returns ====
+[XR] [70776] [23:26:48.999][Info   ] [FAILURE] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE (8x)
+[XR] [70776] [23:26:48.999][Info   ] [FAILURE] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE (1x)
+[XR] [70776] [23:26:48.999][Info   ] [FAILURE] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED (1x)
+[XR] [70776] [23:26:48.999][Info   ] 
+[XR] [70776] [23:26:48.999][Info   ] ==== Last 20 Events ====
+[XR] [70776] [23:26:48.999][Info   ] 
+
+==== End Unity OpenXR Diagnostic Report ====
+
+
+PlayerPrefsException: Could not store preference value
+  at UnityEngine.PlayerPrefs.SetFloat (System.String key, System.Single value) [0x00014] in C:\build\output\unity\unity\Runtime\Export\PlayerPrefs\PlayerPrefs.bindings.cs:38 
+  at FireReadyVR.Evacuation.MenuController.SetVolume (System.Single value) [0x0003c] in C:\Users\MOHAMED AMINE\My project (1)\Assets\FireReadyVR\Scripts\UI\MenuController.cs:107 
+  at FireReadyVR.Evacuation.MenuController.Start () [0x0004f] in C:\Users\MOHAMED AMINE\My project (1)\Assets\FireReadyVR\Scripts\UI\MenuController.cs:25 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&) (at C:\build\output\unity\unity\Runtime\Export\Scripting\StackTrace.cs:50)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/PlayerPrefs/PlayerPrefs.bindings.cs Line: 38)
+
+The character with Unicode value \u25B6 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [Texte].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:66)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:226)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases () (at C:/build/output/unity/unity/Modules/UI/ScriptBindings/UICanvas.bindings.cs:161)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 226)
+
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 2.444600 ms
+Unloading 22 unused Assets / (38.1 KB). Loaded Objects now: 3524.
+Memory consumption went from 181.5 MB to 181.5 MB.
+Total: 8.434900 ms (FindLiveObjects: 0.767900 ms CreateObjectMapping: 0.169500 ms MarkObjects: 7.269200 ms  DeleteObjects: 0.148400 ms)
+
+Loading OpenXR loader library at path: openxr_loader
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:LoadOpenXRSymbols () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:572)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:254)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:224)
+UnityEngine.XR.Management.XRManagerSettings/<InitializeLoader>d__29:MoveNext () (at ./Library/PackageCache/com.unity.xr.management@2ad85c7dd480/Runtime/XRManagerSettings.cs:221)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[XR] [70776] [23:27:04.021][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:04.021][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:04.021][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Loading plugin UnityOpenXR for subsystem OpenXR Display...
+[XR] [70776] [23:27:04.021][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:04.022][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:04.022][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:04.022][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:04.022][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:04.022][Info   ] Available Layers: (0)
+[XR] [70776] [23:27:04.022][Error  ] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Failed to initialize subsystem OpenXR Display [error: 1]
+[XR] [70776] [23:27:04.022][Error  ] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED
+[XR] [70776] [23:27:04.022][Info   ] 
+
+==== Start Unity OpenXR Diagnostic Report ====
+
+
+[XR] [70776] [23:27:04.022][Info   ] ==== Report Reason: System Shutdown ====
+
+
+[XR] [70776] [23:27:04.022][Info   ] ==== OpenXR Settings ====
+[XR] [70776] [23:27:04.022][Info   ] 
+[XR] [70776] [23:27:04.022][Info   ] Symmetric Projection: False
+[XR] [70776] [23:27:04.022][Info   ] Stereo Rendering Mode: SinglePassInstanced
+[XR] [70776] [23:27:04.022][Info   ] Latency Optimization: PrioritizeRendering
+[XR] [70776] [23:27:04.022][Info   ] Color Submission Modes: kRenderTextureFormatGroup8888
+[XR] [70776] [23:27:04.022][Info   ] Depth Submission Mode: None
+[XR] [70776] [23:27:04.022][Info   ] Space Warp Motion Vector Texture Format: RGBA16f
+[XR] [70776] [23:27:04.022][Info   ] Optimize Buffer Discards: False
+[XR] [70776] [23:27:04.022][Info   ] Multiview Render Regions Optimization Mode: None
+[XR] [70776] [23:27:04.022][Info   ] Use OpenXR Predicted Time: True
+[XR] [70776] [23:27:04.022][Info   ] Foveated Rendering API: SRPFoveation
+[XR] [70776] [23:27:04.022][Info   ] 
+[XR] [70776] [23:27:04.022][Info   ] ==== OpenXR Provider Info ====
+[XR] [70776] [23:27:04.022][Info   ] 
+[XR] [70776] [23:27:04.022][Info   ] Provider Version: ecb5f4e-dirty
+[XR] [70776] [23:27:04.022][Info   ] App: FireReadyVR_Evacuation #1521753221
+[XR] [70776] [23:27:04.022][Info   ] Engine: 6000.6.11f1 #90223617
+[XR] [70776] [23:27:04.022][Info   ] 
+[XR] [70776] [23:27:04.022][Info   ] ==== OpenXR Runtime Info ====
+[XR] [70776] [23:27:04.022][Info   ] 
+[XR] [70776] [23:27:04.022][Info   ] Available Layers: (0)
+[XR] [70776] [23:27:04.022][Info   ] 
+[XR] [70776] [23:27:04.022][Info   ] ==== Last 20 non-XR_SUCCESS returns ====
+[XR] [70776] [23:27:04.022][Info   ] [FAILURE] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE (8x)
+[XR] [70776] [23:27:04.022][Info   ] [FAILURE] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE (1x)
+[XR] [70776] [23:27:04.022][Info   ] [FAILURE] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED (1x)
+[XR] [70776] [23:27:04.022][Info   ] 
+[XR] [70776] [23:27:04.022][Info   ] ==== Last 20 Events ====
+[XR] [70776] [23:27:04.022][Info   ] 
+
+==== End Unity OpenXR Diagnostic Report ====
+
+
+The character with Unicode value \u25B6 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [Texte].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:66)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:226)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases () (at C:/build/output/unity/unity/Modules/UI/ScriptBindings/UICanvas.bindings.cs:161)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 226)
+
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 3.156800 ms
+Unloading 42 unused Assets / (310.4 KB). Loaded Objects now: 3128.
+Memory consumption went from 181.5 MB to 181.2 MB.
+Total: 10.853900 ms (FindLiveObjects: 0.513600 ms CreateObjectMapping: 0.116200 ms MarkObjects: 9.379900 ms  DeleteObjects: 0.576200 ms)
+
+Loading OpenXR loader library at path: openxr_loader
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:LoadOpenXRSymbols () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:572)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:InitializeInternal () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:254)
+UnityEngine.XR.OpenXR.OpenXRLoaderBase:Initialize () (at ./Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/OpenXRLoader.cs:224)
+UnityEngine.XR.Management.XRManagerSettings/<InitializeLoader>d__29:MoveNext () (at ./Library/PackageCache/com.unity.xr.management@2ad85c7dd480/Runtime/XRManagerSettings.cs:221)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at C:/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+[XR] [70776] [23:27:06.430][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:06.430][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:06.430][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Loading plugin UnityOpenXR for subsystem OpenXR Display...
+[XR] [70776] [23:27:06.430][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:06.430][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:06.431][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:06.431][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:06.431][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [70776] [23:27:06.431][Info   ] Available Layers: (0)
+[XR] [70776] [23:27:06.431][Error  ] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE
+[Subsystems] Failed to initialize subsystem OpenXR Display [error: 1]
+[XR] [70776] [23:27:06.431][Error  ] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED
+[XR] [70776] [23:27:06.431][Info   ] 
+
+==== Start Unity OpenXR Diagnostic Report ====
+
+
+[XR] [70776] [23:27:06.431][Info   ] ==== Report Reason: System Shutdown ====
+
+
+[XR] [70776] [23:27:06.431][Info   ] ==== OpenXR Settings ====
+[XR] [70776] [23:27:06.431][Info   ] 
+[XR] [70776] [23:27:06.431][Info   ] Symmetric Projection: False
+[XR] [70776] [23:27:06.431][Info   ] Stereo Rendering Mode: SinglePassInstanced
+[XR] [70776] [23:27:06.431][Info   ] Latency Optimization: PrioritizeRendering
+[XR] [70776] [23:27:06.431][Info   ] Color Submission Modes: kRenderTextureFormatGroup8888
+[XR] [70776] [23:27:06.431][Info   ] Depth Submission Mode: None
+[XR] [70776] [23:27:06.431][Info   ] Space Warp Motion Vector Texture Format: RGBA16f
+[XR] [70776] [23:27:06.431][Info   ] Optimize Buffer Discards: False
+[XR] [70776] [23:27:06.431][Info   ] Multiview Render Regions Optimization Mode: None
+[XR] [70776] [23:27:06.431][Info   ] Use OpenXR Predicted Time: True
+[XR] [70776] [23:27:06.431][Info   ] Foveated Rendering API: SRPFoveation
+[XR] [70776] [23:27:06.431][Info   ] 
+[XR] [70776] [23:27:06.431][Info   ] ==== OpenXR Provider Info ====
+[XR] [70776] [23:27:06.431][Info   ] 
+[XR] [70776] [23:27:06.431][Info   ] Provider Version: ecb5f4e-dirty
+[XR] [70776] [23:27:06.431][Info   ] App: FireReadyVR_Evacuation #1521753221
+[XR] [70776] [23:27:06.431][Info   ] Engine: 6000.6.11f1 #90223617
+[XR] [70776] [23:27:06.431][Info   ] 
+[XR] [70776] [23:27:06.431][Info   ] ==== OpenXR Runtime Info ====
+[XR] [70776] [23:27:06.431][Info   ] 
+[XR] [70776] [23:27:06.431][Info   ] Available Layers: (0)
+[XR] [70776] [23:27:06.431][Info   ] 
+[XR] [70776] [23:27:06.431][Info   ] ==== Last 20 non-XR_SUCCESS returns ====
+[XR] [70776] [23:27:06.431][Info   ] [FAILURE] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE (8x)
+[XR] [70776] [23:27:06.431][Info   ] [FAILURE] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE (1x)
+[XR] [70776] [23:27:06.431][Info   ] [FAILURE] xrPollEvent: XR_ERROR_FUNCTION_UNSUPPORTED (1x)
+[XR] [70776] [23:27:06.432][Info   ] 
+[XR] [70776] [23:27:06.432][Info   ] ==== Last 20 Events ====
+[XR] [70776] [23:27:06.432][Info   ] 
+
+==== End Unity OpenXR Diagnostic Report ====
+
+
+PlayerPrefsException: Could not store preference value
+  at UnityEngine.PlayerPrefs.SetFloat (System.String key, System.Single value) [0x00014] in C:\build\output\unity\unity\Runtime\Export\PlayerPrefs\PlayerPrefs.bindings.cs:38 
+  at FireReadyVR.Evacuation.MenuController.SetVolume (System.Single value) [0x0003c] in C:\Users\MOHAMED AMINE\My project (1)\Assets\FireReadyVR\Scripts\UI\MenuController.cs:107 
+  at FireReadyVR.Evacuation.MenuController.Start () [0x0004f] in C:\Users\MOHAMED AMINE\My project (1)\Assets\FireReadyVR\Scripts\UI\MenuController.cs:25 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&) (at C:\build\output\unity\unity\Runtime\Export\Scripting\StackTrace.cs:50)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/PlayerPrefs/PlayerPrefs.bindings.cs Line: 38)
+

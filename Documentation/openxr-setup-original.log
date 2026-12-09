@@ -1,0 +1,656 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 4416)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 26960)
+VBCSCompiler prewarm took 63.00 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.11f1 (34837772f4f8) revision 3441527'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-MOHAMED AMINE" at "2026-12-07T13:06:05.459945Z"
+OS: 'Windows 11  (10.0.26200) Core' Language: 'fr' Physical Memory: 14173 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-07T13:06:05Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+C:\Users\MOHAMED AMINE\My project (1)
+-executeMethod
+EvacuationSceneBuilder.Setup
+-logFile
+C:\Users\MOHAMED AMINE\My project (1)\Documentation\openxr-setup-original.log
+Successfully changed project path to: C:\Users\MOHAMED AMINE\My project (1)
+C:/Users/MOHAMED AMINE/My project (1)
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11616, path: "C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              163940c88b88499481762d6bda61d928
+  Correlation Id:          8913d163f9f314890ecaa7cfe3039555
+  External correlation Id: 3639230765571373276
+  Machine Id:              9/4FLxYCcuq/qmOFx8oEdlq4Pc8=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-MOHAMED AMINE" (connect: 0.00s, validation: 0.01s, handshake: 0.25s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-MOHAMED AMINE-notifications" at "2026-12-07T13:06:05.7274686Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 11270712242548-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.38s
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [26480]  Target information:
+
+Player connection [26480]  * "[IP] 192.168.56.1 [Port] 55506 [Flags] 2 [Guid] 1458075948 [EditorId] 1458075948 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26480]  * "[IP] 192.168.11.100 [Port] 55506 [Flags] 2 [Guid] 1458075948 [EditorId] 1458075948 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26480]  * "[IP] 192.168.12.100 [Port] 55506 [Flags] 2 [Guid] 1458075948 [EditorId] 1458075948 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26480]  * "[IP] 172.18.208.1 [Port] 55506 [Flags] 2 [Guid] 1458075948 [EditorId] 1458075948 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26480]  * "[IP] 172.18.9.13 [Port] 55506 [Flags] 2 [Guid] 1458075948 [EditorId] 1458075948 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-37JFNLC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26480] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [26480] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-24128" after 0.0 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/MOHAMED AMINE/My project (1)Unity Data Store running and initialised
+[Licensing::Client] Successfully resolved entitlement details
+Refreshing native plugins compatible for Editor in 5.56 ms, found 0 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.11f1 (34837772f4f8)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/MOHAMED AMINE/My project (1)/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        AMD Radeon (TM) Graphics (ID=0x15e7)
+    Vendor:          ATI
+    VRAM:            7086 MB
+    App VRAM Budget: 8406 MB
+    Driver:          31.0.21914.9003
+    Unified Memory Architecture
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56128
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.012018 seconds.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.426 seconds
+Domain Reload Profiling: 5732ms
+	BeginReloadAssembly (657ms)
+		CreateAndSetChildDomain (6ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (52ms)
+	initialDomainReloadingComplete (279ms)
+	LoadAllAssembliesAndSetupDomain (1297ms)
+		LoadAssemblies (637ms)
+		TypeCache.Refresh (885ms)
+			TypeCache.ScanAssembly (840ms)
+		AnalyzeDomain (2ms)
+	FinalizeReload (3429ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (42ms)
+			BeforeProcessingInitializeOnLoad (445ms)
+			ProcessInitializeOnLoadAttributes (408ms)
+			ProcessInitializeOnLoadMethodAttributes (1689ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 62 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.collab-proxy@2.14.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.collab-proxy@ac5a9def1e96)
+    com.unity.ide.rider@3.1.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.28 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.1 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.inputsystem@2436e68c60c4)
+    com.unity.xr.core-utils@2.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.core-utils@a8b900321199)
+    com.unity.xr.interaction.toolkit@3.6.1 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.interaction.toolkit@530ce2e6c59e)
+    com.unity.xr.management@4.7.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.management@2ad85c7dd480)
+    com.unity.xr.openxr@1.18.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.openxr@b5b77b4027be)
+    com.unity.xr.legacyinputhelpers@3.0.1 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.legacyinputhelpers@3f62d634f63b)
+    com.unity.searcher@4.9.5 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.render-pipelines.universal@dd3d9560a6c5)
+    com.unity.test-framework@1.8.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.test-framework@01a8b42f9cf6)
+    com.unity.ugui@2.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.ugui@94a7352bff9c)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.mathematics@1.4.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.render-pipelines.core@8e1845564a47)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.shadergraph@807b608040c3)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.collections@c70d71c1212e)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.test-framework.performance@816c370aad5b)
+[Subsystems] Looking for new subsystems at path C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.openxr@b5b77b4027be
+[Subsystems] Novel subsystem found at Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/MOHAMED AMINE/My project (1)/Assets
+[Subsystems] Discovering subsystems at path C:\Users\MOHAMED AMINE\My project (1)\Library\PackageCache\com.unity.xr.openxr@b5b77b4027be
+[Subsystems] No descriptors matched for  examples in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in Library/PackageCache/com.unity.xr.openxr@b5b77b4027be/Runtime/UnitySubsystemsManifest.json.
+[Package Manager] Done registering packages in 0.09 seconds
+AcceleratorClientConnectionCallback - disconnected - :0
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/MOHAMED AMINE/My project (1)
+DisplayProgressbar: Compiling Scripts
+ExitCode: 4 Duration: 1s121ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1300b0aE-inputdata.json
+*** Tundra requires additional run (1.00 seconds), 0 items updated, 612 evaluated
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1300b0aE.dag.json" "Library/Bee/1300b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/MOHAMED AMINE/My project (1)
+ExitCode: 0 Duration: 10s
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1300b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/MOHAMED AMINE/My project (1)
+ExitCode: 0 Duration: 12s
+Finished compiling graph: 1098 nodes, 22818 flattened edges (18970 ToBuild, 176 ToUse), maximum node priority 1344
+[ 835/1095  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1079/1095  4s] Csc Library/Bee/artifacts/1300b0aE.dag/FireReadyVR.Evacuation.dll (+2 others)
+[1080/1095  1s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/FireReadyVR.Evacuation.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/FireReadyVR.Evacuation.dll, with 159 defines and 306 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1081/1095  0s] CopyFiles Library/ScriptAssemblies/FireReadyVR.Evacuation.pdb
+[1082/1095  0s] CopyFiles Library/ScriptAssemblies/FireReadyVR.Evacuation.dll
+[1083/1095  3s] Csc Library/Bee/artifacts/1300b0aE.dag/FireReadyVR.Evacuation.Tests.dll (+2 others)
+[1084/1095  3s] Csc Library/Bee/artifacts/1300b0aE.dag/FireReadyVR.Evacuation.PlayModeTests.dll (+2 others)
+[1085/1095  0s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/FireReadyVR.Evacuation.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/FireReadyVR.Evacuation.Tests.dll, with 157 defines and 304 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1086/1095  0s] CopyFiles Library/ScriptAssemblies/FireReadyVR.Evacuation.Tests.pdb
+[1087/1095  0s] CopyFiles Library/ScriptAssemblies/FireReadyVR.Evacuation.Tests.dll
+[1088/1095  0s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/FireReadyVR.Evacuation.PlayModeTests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/FireReadyVR.Evacuation.PlayModeTests.dll, with 159 defines and 292 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1089/1095  4s] Csc Library/Bee/artifacts/1300b0aE.dag/FireReadyVR.Evacuation.Editor.dll (+2 others)
+[1090/1095  0s] CopyFiles Library/ScriptAssemblies/FireReadyVR.Evacuation.PlayModeTests.dll
+[1091/1095  0s] CopyFiles Library/ScriptAssemblies/FireReadyVR.Evacuation.PlayModeTests.pdb
+[1092/1095  0s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/FireReadyVR.Evacuation.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/FireReadyVR.Evacuation.Editor.dll, with 157 defines and 321 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1093/1095  0s] CopyFiles Library/ScriptAssemblies/FireReadyVR.Evacuation.Editor.pdb
+[1094/1095  0s] CopyFiles Library/ScriptAssemblies/FireReadyVR.Evacuation.Editor.dll
+*** Tundra build success (12.37 seconds), 17 items updated, 1095 evaluated
+AssetDatabase: script compilation time: 28.479598s
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: '8e49b7514b312643f4365535c63f61b4') in 0.159 seconds [static dependencies only]. Details - ImportResultOutputID=0a89a5c5f492143e0fa186859e17ba6f DependenciesID=05cda61f9ee0f18f219c4348a8ac70ca StaticDependenciesID=3114ada331109bf330e196e38fac2c10 
+Refreshing native plugins compatible for Editor in 735.60 ms, found 9 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  7.154 seconds
+Domain Reload Profiling: 23409ms
+	BeginReloadAssembly (2086ms)
+		DisableScriptedObjects (264ms)
+		CreateAndSetChildDomain (347ms)
+	RebuildCommonClasses (81ms)
+	RebuildNativeTypeToScriptingClass (137ms)
+	initialDomainReloadingComplete (751ms)
+	LoadAllAssembliesAndSetupDomain (13193ms)
+		LoadAssemblies (9477ms)
+		TypeCache.Refresh (3246ms)
+			TypeCache.ScanAssembly (3146ms)
+		AnalyzeDomain (442ms)
+			BuildScriptInfoCaches (401ms)
+			ResolveRequiredComponents (34ms)
+	FinalizeReload (7161ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (7ms)
+			InitializePlatformSupportModulesInManaged (70ms)
+			BeforeProcessingInitializeOnLoad (781ms)
+			ProcessInitializeOnLoadAttributes (1575ms)
+			ProcessInitializeOnLoadMethodAttributes (1544ms)
+			AfterProcessingInitializeOnLoad (62ms)
+			EditorAssembliesLoaded (8ms)
+		AwakeInstancesAfterBackupRestoration (164ms)
+Starting new worker id: 0 with log in C:/Users/MOHAMED AMINE/My project (1)/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: d90f9ea4285654ae8ce2a1fec490e6ad - Path: Assets/FireReadyVR/Scenes/MainMenu.unity' with importer (DefaultImporter)
+Imported 'GUID: d90f9ea4285654ae8ce2a1fec490e6ad' -> (Import Result ID: '5b0536fe39bf88228a1b010f64516981') in 0.043 seconds [static dependencies only]. Details - ImportResultOutputID=da35c040585f1f824f540ba53e7accb3 DependenciesID=17f75ef1ec7dafe5afdd41e72ce20351 StaticDependenciesID=6bba5726ffe32b28d5ee37c12a254b28 
+Importing 'GUID: bb63b9a0022f11c4286f79e3fcefb6d1 - Path: Assets/FireReadyVR/Scenes/FireReadyVR_Gameplay.unity' with importer (DefaultImporter)
+Imported 'GUID: bb63b9a0022f11c4286f79e3fcefb6d1' -> (Import Result ID: 'b7af208ffc8a4a2c93ad91dfa5179fc7') in 0.023 seconds [static dependencies only]. Details - ImportResultOutputID=57de59569eaf511fe37422f3d3e38dfe DependenciesID=5e7c0fa693f88cac48da429504f2dddf StaticDependenciesID=c106719462fc1a9a56e6bc7e4c371c20 
+Importing 'GUID: f07a55523a247054c8e4ea211b4d63e6 - Path: Assets/FireReadyVR/XR/AndroidGeneral.asset' with importer (NativeFormatImporter)
+Imported 'GUID: f07a55523a247054c8e4ea211b4d63e6' -> (Import Result ID: '22d680daafead962938199c2116cfa71') in 0.125 seconds [static dependencies only]. Details - ImportResultOutputID=7af7945ed8bddedcda1b76991f380d06 DependenciesID=36018cf55c1438bc2cfd0b602bd84562 StaticDependenciesID=90cfb91ab6658d4cf483ca6c48e2298d 
+Importing 'GUID: c2e84f073c416e44f9459472ecdec218 - Path: Assets/XR/Settings/OpenXR Package Settings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c2e84f073c416e44f9459472ecdec218' -> (Import Result ID: '29d6ef734208529913949d128fcc7c28') in 0.025 seconds [static dependencies only]. Details - ImportResultOutputID=220435a851e0a040c71889adbdf4c382 DependenciesID=6932a7add0fd7f7cfc6fff31cb2371e9 StaticDependenciesID=3446c49fa658df008674a629829a4ef5 
+Importing 'GUID: c3f236adbdb48ee479488c084737044e - Path: Assets/FireReadyVR/XR/GeneralSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c3f236adbdb48ee479488c084737044e' -> (Import Result ID: '2d0bc446e04d51f2848415a93d16ce59') in 0.019 seconds [static dependencies only]. Details - ImportResultOutputID=a2dc2bfaa5749e1b98b0d4996702f0d5 DependenciesID=a791ae8a25a24631cc76c190518d673e StaticDependenciesID=0fc57dbae0636a8786ee65934474dc23 
+Importing 'GUID: 8f3a4862abfc30149b12829634622efc - Path: Assets/FireReadyVR/XR/AndroidManager.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 8f3a4862abfc30149b12829634622efc' -> (Import Result ID: '241205822ca7c386d25da8a2501a7c80') in 0.019 seconds [static dependencies only]. Details - ImportResultOutputID=b393c1f87d9c86bdf07e4616e0ca8cb6 DependenciesID=bb29776cd1859d6637a8236db2d7f8cb StaticDependenciesID=ce8056a268a0250e5bcce2ce8fe82fb9 
+Importing 'GUID: d19f4f8a13b6edb48b986a47ec96402e - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapShadowMaskIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.14 seconds
+
+Compiling Ray Tracing Shader "LightmapShadowMaskIntegration.urtshader", keywords = <no keywords>
+    finished in 5.69 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: d19f4f8a13b6edb48b986a47ec96402e' -> (Import Result ID: '507e51fcb4c63acc9f61763c1f7ae8d5') in 7.738 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d3e72c8dc2b137ae3bc95b2719550e96 DependenciesID=e63020ac3fd35b70d84a0adbc4e1eeb7 StaticDependenciesID=9fd4e9b2e1ad89e7cbffc601eff4d03f 
+Importing 'GUID: 737a1597422c12547a8714d76a9406ec - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapGBufferDebug.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapGBufferDebug.urtshader", keywords = <no keywords>
+    finished in 0.79 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 737a1597422c12547a8714d76a9406ec' -> (Import Result ID: 'cf53eb0681aab9042f5171019bfd47c2') in 0.878 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4fb4ccfc06a1da6eda0e66c4d7f54bd0 DependenciesID=7f4e57ddca6943c98567318a08bc2768 StaticDependenciesID=b513b01e29d0aa4d28825e4d4fb57fb4 
+Importing 'GUID: f32463968f29423cad25aee15a14b9f1 - Path: Packages/com.unity.render-pipelines.core/Runtime/Lighting/SurfaceCache/PunctualLightSampling.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "PunctualLightSampling.urtshader", keywords = <no keywords>
+    finished in 0.77 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: f32463968f29423cad25aee15a14b9f1' -> (Import Result ID: '2e940312efe436e5787d4300f9ec1aef') in 1.104 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2ff0bda83830a439bf20d17e8dde0273 DependenciesID=69aa0d4b7a970f5a9ad1c3622b15b405 StaticDependenciesID=b63d74c4e924df89cb98a36e44fc1845 
+Importing 'GUID: 1451d029813b192429211be28181beab - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapNormalIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapNormalIntegration.urtshader", keywords = <no keywords>
+    finished in 0.73 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 1451d029813b192429211be28181beab' -> (Import Result ID: 'bdca3ad8bb142145eba29b63e981693a') in 0.813 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=62f3581ea91c00e1c9dce6c36f0cb0c0 DependenciesID=58935db1c085dbc3a89053ee7eaaf724 StaticDependenciesID=5afd8eadeec03e368f74c3a5603c453d 
+Importing 'GUID: 94a070d33e408384bafc1dea4a565df9 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "TraceRenderingLayerMask.urtshader", keywords = <no keywords>
+    finished in 0.47 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 94a070d33e408384bafc1dea4a565df9' -> (Import Result ID: '53f6fadc21101a6afd99bcc673a83a69') in 0.588 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f4a8c0ae426f538357c45e1d98e423f6 DependenciesID=8cc71deb80f4a98d70baeffbae400b23 StaticDependenciesID=25a592d065c9c4788553066128367c57 
+Importing 'GUID: 94a39d12848d8d64ca962a72b74e7c50 - Path: Packages/com.unity.render-pipelines.core/Runtime/Lighting/SurfaceCache/Estimation.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "Estimation.urtshader", keywords = <no keywords>
+    finished in 0.82 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 94a39d12848d8d64ca962a72b74e7c50' -> (Import Result ID: '92370c6d68fed3d2d6d18c36d98f43c1') in 0.938 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=51c5b6f41f377424878ec7bdcda0b199 DependenciesID=1ec8a12ba672a49a56d8ab59f9b427d6 StaticDependenciesID=ffb0a11028fb7b99287455d15347e1d8 
+Importing 'GUID: f5ba4d424d4566249b3d94cf81a3e916 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapDirectDirectionalAndEnvironmentIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapDirectDirectionalAndEnvironmentIntegration.urtshader", keywords = <no keywords>
+    finished in 1.68 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: f5ba4d424d4566249b3d94cf81a3e916' -> (Import Result ID: '466000d022d95814c5e6682c62ca47b8') in 1.771 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7f4934d71c9d1009b4c1922174d0d873 DependenciesID=7b893c715dbf95ce3c156cf977bd4011 StaticDependenciesID=d4bdfd2147f181839dcd88d16b4cc45b 
+Importing 'GUID: 7624adbeb148b5c48ab5ab660cc2602a - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapIndirectIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapIndirectIntegration.urtshader", keywords = <no keywords>
+    finished in 4.50 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 7624adbeb148b5c48ab5ab660cc2602a' -> (Import Result ID: '25944e388114228d0aaf851ab0f25d63') in 4.603 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=047594a0e02feb459627df8dda9bdc9a DependenciesID=a2874a95877e8656cb22b09d23b8c982 StaticDependenciesID=637eaa30376abb268136eb146f59c034 
+Importing 'GUID: 5951703b3d165764c95c653e98350884 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapDirectBRDFIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapDirectBRDFIntegration.urtshader", keywords = <no keywords>
+    finished in 1.07 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 5951703b3d165764c95c653e98350884' -> (Import Result ID: '62e91184305abbfd6e6bfae0cde0d11c') in 1.157 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4a6b35d027dc073d925e136977d2a2f DependenciesID=59055b1e08b354b844061f27dcf04bf6 StaticDependenciesID=059ad849da4bff5dcc29e3cff7813344 
+Importing 'GUID: 99ac6221b6ecd7b479be13e8b9866300 - Path: Packages/com.unity.render-pipelines.core/Tests/Editor/PathTracing/Shaders/TerrainRayMarchingTest.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "TerrainRayMarchingTest.urtshader", keywords = <no keywords>
+    finished in 0.57 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 99ac6221b6ecd7b479be13e8b9866300' -> (Import Result ID: 'f4e05be25c1c340a3fa6028343450bd9') in 0.883 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f656b2da027d29f600c0b9ffd8b189c1 DependenciesID=3421af03139668c99e43e8b10f7d5202 StaticDependenciesID=9bd449fe018a48415143d373811214ef 
+Importing 'GUID: e9f4de6d1e07fb94f9a60d35b618f724 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapGBufferIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapGBufferIntegration.urtshader", keywords = <no keywords>
+    finished in 0.45 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: e9f4de6d1e07fb94f9a60d35b618f724' -> (Import Result ID: '1b1863d0fbe7d4be9fbee52ae78e7ad3') in 0.558 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e316b00647859f573ad6bce4cbd3343f DependenciesID=15cbb4fc78e2735fbe21d8cb916dfb7a StaticDependenciesID=3c625e26646b7228663e0de2b2c1d69b 
+Importing 'GUID: 5a2a534753fbdb44e96c3c78b5a6999d - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/DynamicGI/DynamicGISkyOcclusion.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "DynamicGISkyOcclusion.urtshader", keywords = <no keywords>
+    finished in 0.69 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 5a2a534753fbdb44e96c3c78b5a6999d' -> (Import Result ID: '4f3f95bf6263936f5325fa2afc0b63fb') in 0.811 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b0e0b5b00360710f32d995dd1fa5e4e4 DependenciesID=309adfabab55c97157524bf0b9daa679 StaticDependenciesID=72ee5fda06862b709c15f6cbb7db6f05 
+Importing 'GUID: 5bbebdef5916845478fcef13fa10d89f - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapDirectStochasticLightIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapDirectStochasticLightIntegration.urtshader", keywords = <no keywords>
+    finished in 1.50 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 5bbebdef5916845478fcef13fa10d89f' -> (Import Result ID: '13e5bddb3ca2e2f453a9a01f9776084f') in 1.642 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a3814b123c84a80e0b12fd8bb12eb62e DependenciesID=3a012d6b8898180d47ecf4c35e4337e3 StaticDependenciesID=471ca71b6b19c4611a46691a7356c8a6 
+Importing 'GUID: 1c410815c01ce1d4d82c645c0cd45747 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapAOIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapAOIntegration.urtshader", keywords = <no keywords>
+    finished in 0.98 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 1c410815c01ce1d4d82c645c0cd45747' -> (Import Result ID: '6f2bf1a59eec40e8b48238a9d3a88a8b') in 1.065 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b744e2db2a07dc4a718eb6dd03d662a1 DependenciesID=b38ba3e4b7d953687db4f4ef6b88d4b2 StaticDependenciesID=219d1b7269d01f2442d424f53e04d073 
+Importing 'GUID: 2c32233d92a2d0745930664c087c5c9a - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationValidity.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationValidity.urtshader", keywords = <no keywords>
+    finished in 0.51 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 2c32233d92a2d0745930664c087c5c9a' -> (Import Result ID: '9884068fe4ef01c032e5dab9cfd586bb') in 0.612 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d01322e9d1f1f1d61d5de3af53ee8b4b DependenciesID=6dd0803c6b971ebac8a5adefc91e38c5 StaticDependenciesID=89ce6b5e76d568c473e42bb2e82d857d 
+Importing 'GUID: ace95ac84e213794891b4bd7c9b3c158 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapValidityIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapValidityIntegration.urtshader", keywords = <no keywords>
+    finished in 1.01 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: ace95ac84e213794891b4bd7c9b3c158' -> (Import Result ID: 'dff251d7af6085bac6581bbb801fbc9d') in 1.106 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d1ff2d70a0c3e390a13de20ad1adfa29 DependenciesID=928327bc101e008cee46dc640436cc47 StaticDependenciesID=af3a8789fbe725883be9c99ebb7cf5e2 
+Importing 'GUID: 5ecdabd800f05984696f22ba95284516 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationIndirect.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationIndirect.urtshader", keywords = <no keywords>
+    finished in 4.34 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 5ecdabd800f05984696f22ba95284516' -> (Import Result ID: 'd74f10c04bcffc6e0f3cedf067bf1181') in 4.482 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=feb2d2ae16434b9432c3470b3f81d0e9 DependenciesID=8dd02b6b9580223c3e2856b435701bf7 StaticDependenciesID=1ad901001e2e557153e1de5753d25220 
+Importing 'GUID: 6e0b547bab30a804c8123974120d583f - Path: Packages/com.unity.render-pipelines.core/Tests/Runtime/PathTracing/PathIteratorTest.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "PathIteratorTest.urtshader", keywords = <no keywords>
+    finished in 4.33 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 6e0b547bab30a804c8123974120d583f' -> (Import Result ID: 'a50c1208d996c588226baa6f6d57f1c0') in 4.439 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f11dd0620e3d235c304776a0cf4b27d DependenciesID=ca23ed00a670c174d5f58dec61a69297 StaticDependenciesID=e24ea404bb4dabe55ffbcaa7b840b299 
+Importing 'GUID: de3013e16d99f2746ab1735ec06a660b - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationOcclusion.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationOcclusion.urtshader", keywords = <no keywords>
+    finished in 1.09 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: de3013e16d99f2746ab1735ec06a660b' -> (Import Result ID: '55d342a2377c9278f28069a336d80b0c') in 1.181 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e767b6846224656020db66b751a9ff14 DependenciesID=ca52508dceb1c1a4e80c71040331ac54 StaticDependenciesID=d23a0c4a2896e547ad436f2fd232bb27 
+Importing 'GUID: fe7f1a959d1d3f544a208b7e8805e6cd - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationDirectDirectionalAndEnvironment.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationDirectDirectionalAndEnvironment.urtshader", keywords = <no keywords>
+    finished in 1.55 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: fe7f1a959d1d3f544a208b7e8805e6cd' -> (Import Result ID: '147ef0d7244fc51dc9dd0ea5d4399dcb') in 1.634 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d4ff000ab38d66920bbf28a37fb3a0e0 DependenciesID=40d243cc5b8affefefd757598eb7ea61 StaticDependenciesID=b8525778ccd6bf87644fae631483c773 
+Importing 'GUID: 1f9bfe60b4ad75943a5281839c1a4e5c - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationDirectStochasticLight.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationDirectStochasticLight.urtshader", keywords = <no keywords>
+    finished in 1.50 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: 1f9bfe60b4ad75943a5281839c1a4e5c' -> (Import Result ID: 'a6532284e9526d13bb77e734158b2112') in 1.589 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=09359bd333e297d61ee428ed3dd65715 DependenciesID=ca330a8eebb60d8a32909d1901dc877c StaticDependenciesID=bb23e9aed0fe8778db1283cad6c57003 
+Importing 'GUID: ff2cbab5da58bf04d82c5f34037ed123 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/VirtualOffset/TraceVirtualOffset.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "TraceVirtualOffset.urtshader", keywords = <no keywords>
+    finished in 0.39 seconds. Local cache hits 0, remote cache hits 0, compiled 1 platform variants
+Imported 'GUID: ff2cbab5da58bf04d82c5f34037ed123' -> (Import Result ID: 'ce22b398ea981d12df97ca839cf93044') in 0.473 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d834a3026b27358eb2ccb7924d92b639 DependenciesID=5872462598d2f93b24c6c8c368288ed7 StaticDependenciesID=577fb2ca56f9c9cef1dba593cc7f61b6 
+Importing 'GUID: b2762ffabe09f144e8015a3a34beda4f - Path: Assets/FireReadyVR/Prefabs/PlayerRig.prefab' with importer (PrefabImporter)
+Imported 'GUID: b2762ffabe09f144e8015a3a34beda4f' -> (Import Result ID: 'a1649968f6a50d1ace7752e42ea0f8ae') in 0.247 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bbbf6940b06f3e89326e931dbf4bde9c DependenciesID=ae5a3d8916690ce21b1fbfd3a8a799e1 StaticDependenciesID=0df09ee0b046b6eff3a04e6b8e6254ff 
+Worker ready: AssetImportWorkerHW0 0
+Refreshing native plugins compatible for Editor in 48.30 ms, found 9 plugins.
+
+Asset Pipeline Refresh (id=b301d26f33a2a094bad2ed58bf07ed67): Total: 138.019 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=30 (actual=30, local cache=0, cache server=0)
+		Asset DB Process Time: managed=30 ms, native=85213 ms
+		Asset DB Callback time: managed=4561 ms, native=2762 ms
+		Scripting: domain reloads=1, domain reload time=16645 ms, compile time=28490 ms, other=315 ms
+		Project Asset Count: scripts=1428, non-scripts=2224
+		Asset File Changes: new=0, changed=11, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 152.292ms
+	ApplyChangesToAssetFolders: 1.874ms
+	Scan: 1012.654ms
+	Collect global state as custom dependencies: 109.889ms
+	OnSourceAssetsModified: 2.121ms
+	CategorizeScriptCompilationAssets: 6200.654ms
+	ProcessAssetsWithTransientArtifactChanges: 428.224ms
+	CategorizeAssets: 1829.091ms
+	CompileScripts: 28489.603ms
+	ImportOutOfDateAssets: 49445.622ms (8258.470ms without children)
+		ImportManagerImport: 40965.608ms (34.166ms without children)
+			UpdateCategorizedAssets: 31.313ms
+		ReloadNativeAssets: 10.264ms
+		UnloadImportedAssets: 105.825ms
+		ReloadImportedAssets: 2.977ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 3.095ms
+		InitializingProgressBar: 0.467ms
+		ImportSchedulerStart: 101.877ms
+	PostProcessAllAssets: 7123.625ms
+		VCAutoAddAssetPostprocess 1747.750ms
+		RaytracingShaderImportPostprocess 406.492ms
+		ComputeShaderImportPostprocess 384.714ms
+		XRBuildSystem.XRAssetImported 9.420ms
+		ShaderAssetModifiedCallback 4.054ms
+		PostProcessCallbackCreateDeferredMaterials 1.848ms
+		WindowTitlePostprocess 0.372ms
+		SpeedTreeImporter.PostprocessAllAssets 0.185ms
+		AssemblyValidation.PostprocessAllAssets 0.150ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 0.128ms
+		BlockShaderImporter.PostprocessAllAssets 0.127ms
+		MonoPostProcessAllAssets: 4553.454ms
+			AssetPostprocessor.OnPostprocessAllAssets 4105.955ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 134.826ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 67.626ms
+			AssetCallbacks.OnPostprocessAllAssets 63.626ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 28.102ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 12.761ms
+			AssetChangedListener.OnPostprocessAllAssets 9.239ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 9.012ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 7.581ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 5.860ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 3.980ms
+			MaterialPostprocessor.OnPostprocessAllAssets 3.781ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 3.458ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 2.842ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 2.502ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 2.169ms
+			PostProcessor.OnPostprocessAllAssets 2.085ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 1.950ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.939ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 1.555ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 1.227ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.193ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.154ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 1.129ms
+			AssetEvents.OnPostprocessAllAssets 1.039ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.943ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.839ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.699ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.694ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.668ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.647ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.498ms
+			SyncVS.PostprocessSyncProject 0.414ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.270ms
+	PostAssetChangesProfiler: 64.314ms
+	UnloadStreamsBegin: 4.695ms
+	PersistCurrentRevisions: 1.927ms
+	GenerateScriptTypeHashes: 10.163ms
+	GenerateScriptTypeSerializationHashes: 18.858ms
+	Untracked: 42982.130ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 5.306ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-FireReadyVR_Evacuation
+[Licensing::Client] Successfully resolved entitlement details
+Unloading 52 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5888 unused Assets / (9.0 MB). Loaded Objects now: 6933.
+Memory consumption went from 424.6 MB to 415.6 MB.
+Total: 39.916500 ms (FindLiveObjects: 1.262100 ms CreateObjectMapping: 2.562900 ms MarkObjects: 28.595000 ms  DeleteObjects: 6.180000 ms)
+
+
+Asset Pipeline Refresh (id=3b605e479e5cf4c45bbe49540fe9a2f0): Total: 0.323 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=322 ms
+		Asset DB Callback time: managed=0 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1428, non-scripts=2224
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	ApplyChangesToAssetFolders: 0.488ms
+	Collect global state as custom dependencies: 4.526ms
+	ProcessAssetsWithTransientArtifactChanges: 0.395ms
+	CategorizeAssets: 122.339ms
+	ImportOutOfDateAssets: 7.318ms (0.547ms without children)
+		ReloadNativeAssets: 0.118ms
+		UnloadImportedAssets: 0.488ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 4.294ms
+		ImportSchedulerStart: 1.860ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.451ms
+	PersistCurrentRevisions: 0.271ms
+	Untracked: 115.892ms
+
+Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: 'e2ac2069ada15a54339707a80d83aba2') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=054c890a8f4b6dddbea933bc5e4b7df4 DependenciesID=d15a75b4f0e2bdb6aea3821f6078d589 StaticDependenciesID=8bab64084cf9dd0ce6075f9506e7b28c 
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: '8e49b7514b312643f4365535c63f61b4') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=0a89a5c5f492143e0fa186859e17ba6f DependenciesID=05cda61f9ee0f18f219c4348a8ac70ca StaticDependenciesID=3114ada331109bf330e196e38fac2c10 
+Importing 'GUID: 1e2541c8c2bac244a86f039939b26b2e - Path: Assets/FireReadyVR/XR/StandaloneGeneral.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1e2541c8c2bac244a86f039939b26b2e' -> (Import Result ID: '8c6c0271c83ddbd8b223439dbf9fb1de') in 0.023 seconds [static dependencies only]. Details - ImportResultOutputID=16ed78147a354f5d05b20f988bffc726 DependenciesID=655c2c0641b219f5591320d3f8d71942 StaticDependenciesID=31567216c22ffbcff3d0e7bd9565c10c 
+Refreshing native plugins compatible for Editor in 24.94 ms, found 9 plugins.
+Asset Pipeline Refresh (id=db1ed4cc70a8dc148ab6dddb18197d7e): Total: 0.198 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f0f366671ad97a241bc1dc7d3f617cdb - Path: Assets/FireReadyVR/XR/StandaloneManager.asset' with importer (NativeFormatImporter)
+Imported 'GUID: f0f366671ad97a241bc1dc7d3f617cdb' -> (Import Result ID: '94ebf99077b67fc51cdf4ceeb48c1542') in 0.024 seconds [static dependencies only]. Details - ImportResultOutputID=c4ba7deb78db4639444075965bbec8fc DependenciesID=187b2b019a250b77ef951fef698d9de8 StaticDependenciesID=8d69450ce8397ac4d1898b307090cfce 
+Importing 'GUID: f07a55523a247054c8e4ea211b4d63e6 - Path: Assets/FireReadyVR/XR/AndroidGeneral.asset' with importer (NativeFormatImporter)
+Imported 'GUID: f07a55523a247054c8e4ea211b4d63e6' -> (Import Result ID: 'ef7024c11769dde9189ccc2a59abee91') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=7af7945ed8bddedcda1b76991f380d06 DependenciesID=61314621a147dad3a1dceb35f50a3441 StaticDependenciesID=2c41e2149ccbced29be0dbd51b136a89 
+Importing 'GUID: c2e84f073c416e44f9459472ecdec218 - Path: Assets/XR/Settings/OpenXR Package Settings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c2e84f073c416e44f9459472ecdec218' -> (Import Result ID: '29d6ef734208529913949d128fcc7c28') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=220435a851e0a040c71889adbdf4c382 DependenciesID=6932a7add0fd7f7cfc6fff31cb2371e9 StaticDependenciesID=3446c49fa658df008674a629829a4ef5 
+Importing 'GUID: 1e2541c8c2bac244a86f039939b26b2e - Path: Assets/FireReadyVR/XR/StandaloneGeneral.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1e2541c8c2bac244a86f039939b26b2e' -> (Import Result ID: '8c6c0271c83ddbd8b223439dbf9fb1de') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=16ed78147a354f5d05b20f988bffc726 DependenciesID=655c2c0641b219f5591320d3f8d71942 StaticDependenciesID=31567216c22ffbcff3d0e7bd9565c10c 
+Refreshing native plugins compatible for Editor in 21.47 ms, found 9 plugins.
+Asset Pipeline Refresh (id=32711be70c2fa1042aa7e66ba67e7ff2): Total: 0.194 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: '8e49b7514b312643f4365535c63f61b4') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=0a89a5c5f492143e0fa186859e17ba6f DependenciesID=05cda61f9ee0f18f219c4348a8ac70ca StaticDependenciesID=3114ada331109bf330e196e38fac2c10 
+Importing 'GUID: f07a55523a247054c8e4ea211b4d63e6 - Path: Assets/FireReadyVR/XR/AndroidGeneral.asset' with importer (NativeFormatImporter)
+Imported 'GUID: f07a55523a247054c8e4ea211b4d63e6' -> (Import Result ID: 'ef7024c11769dde9189ccc2a59abee91') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=7af7945ed8bddedcda1b76991f380d06 DependenciesID=61314621a147dad3a1dceb35f50a3441 StaticDependenciesID=2c41e2149ccbced29be0dbd51b136a89 
+Importing 'GUID: c2e84f073c416e44f9459472ecdec218 - Path: Assets/XR/Settings/OpenXR Package Settings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c2e84f073c416e44f9459472ecdec218' -> (Import Result ID: '29d6ef734208529913949d128fcc7c28') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=220435a851e0a040c71889adbdf4c382 DependenciesID=6932a7add0fd7f7cfc6fff31cb2371e9 StaticDependenciesID=3446c49fa658df008674a629829a4ef5 
+Importing 'GUID: c3f236adbdb48ee479488c084737044e - Path: Assets/FireReadyVR/XR/GeneralSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c3f236adbdb48ee479488c084737044e' -> (Import Result ID: '2d0bc446e04d51f2848415a93d16ce59') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=a2dc2bfaa5749e1b98b0d4996702f0d5 DependenciesID=a791ae8a25a24631cc76c190518d673e StaticDependenciesID=0fc57dbae0636a8786ee65934474dc23 
+Importing 'GUID: 8f3a4862abfc30149b12829634622efc - Path: Assets/FireReadyVR/XR/AndroidManager.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 8f3a4862abfc30149b12829634622efc' -> (Import Result ID: '241205822ca7c386d25da8a2501a7c80') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b393c1f87d9c86bdf07e4616e0ca8cb6 DependenciesID=bb29776cd1859d6637a8236db2d7f8cb StaticDependenciesID=ce8056a268a0250e5bcce2ce8fe82fb9 
+Refreshing native plugins compatible for Editor in 23.23 ms, found 9 plugins.
+Asset Pipeline Refresh (id=1f382c058ee00b34291b683c99805366): Total: 0.096 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c3f236adbdb48ee479488c084737044e - Path: Assets/FireReadyVR/XR/GeneralSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c3f236adbdb48ee479488c084737044e' -> (Import Result ID: '2d0bc446e04d51f2848415a93d16ce59') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=a2dc2bfaa5749e1b98b0d4996702f0d5 DependenciesID=a791ae8a25a24631cc76c190518d673e StaticDependenciesID=0fc57dbae0636a8786ee65934474dc23 
+Refreshing native plugins compatible for Editor in 24.07 ms, found 9 plugins.
+Asset Pipeline Refresh (id=bb14c3b1ac1c12c4ba646cc5434d0057): Total: 0.082 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+FireReadyVR : OpenXR, profils contrôleurs et Input System configurés. Vérifier Project Validation pour le casque retenu.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EvacuationSceneBuilder:Setup () (at Assets/FireReadyVR/Editor/EvacuationSceneBuilder.cs:90)
+
+(Filename: Assets/FireReadyVR/Editor/EvacuationSceneBuilder.cs Line: 90)
+
+[Licensing::Client] Successfully resolved entitlement details
+Batchmode quit successfully invoked - shutting down!
+Killing ADB server in 2,4188834 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-MOHAMED AMINE-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-MOHAMED AMINE channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

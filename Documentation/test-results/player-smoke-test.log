@@ -1,0 +1,84 @@
+Mono path[0] = 'C:/Users/MOHAMED AMINE/My project (1)/Builds/FireReadyVR_Evacuation/FireReadyVR_Evacuation_Data/Managed'
+Mono config path = 'C:/Users/MOHAMED AMINE/My project (1)/Builds/FireReadyVR_Evacuation/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Found 5 interfaces on host : 0) 192.168.56.1 1) 192.168.11.100 2) 192.168.12.100 3) 172.18.208.1 4) 192.168.1.123
+Player connection [40024]  Target information:
+
+Player connection [40024]  * "[IP] 192.168.56.1 [Port] 55000 [Flags] 2 [Guid] 4049920553 [EditorId] 1269182920 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [40024]  * "[IP] 192.168.11.100 [Port] 55000 [Flags] 2 [Guid] 4049920553 [EditorId] 1269182920 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [40024]  * "[IP] 192.168.12.100 [Port] 55000 [Flags] 2 [Guid] 4049920553 [EditorId] 1269182920 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [40024]  * "[IP] 172.18.208.1 [Port] 55000 [Flags] 2 [Guid] 4049920553 [EditorId] 1269182920 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [40024]  * "[IP] 192.168.1.123 [Port] 55000 [Flags] 2 [Guid] 4049920553 [EditorId] 1269182920 [Version] 1048832 [Id] WindowsPlayer(2,DESKTOP-37JFNLC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] FireReadyVR_Evacuation" 
+
+Player connection [40024] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.6.11f1 (34837772f4f8)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Users/MOHAMED AMINE/My project (1)/Builds/FireReadyVR_Evacuation/FireReadyVR_Evacuation_Data/UnitySubsystems
+[Subsystems] No descriptors matched for  examples in UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in UnitySubsystems/UnityOpenXR/UnitySubsystemsManifest.json.
+Forcing GfxDevice: Direct3D 11
+GfxDevice: creating device client; kGfxThreadingModeClientWorkerJobs
+[XR] [40024] [12:39:32.786][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [40024] [12:39:32.791][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [40024] [12:39:32.791][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [40024] [12:39:32.792][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [40024] [12:39:32.792][Error  ] xrEnumerateInstanceExtensionProperties: XR_ERROR_RUNTIME_UNAVAILABLE
+[XR] [40024] [12:39:32.793][Info   ] Available Layers: (0)
+[XR] [40024] [12:39:32.793][Error  ] xrCreateInstance: XR_ERROR_RUNTIME_UNAVAILABLE
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon (TM) Graphics (ID=0x15e7)
+    Vendor:   ATI
+    VRAM:     7086 MB
+    Driver:   31.0.21914.9003
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.056 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+XRGeneral Settings awakening...
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:130)
+UnityEngine.XR.Management.XRGeneralSettings:Awake () (at ./Library/PackageCache/com.unity.xr.management@2ad85c7dd480/Runtime/XRGeneralSettings.cs:86)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 130)
+
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initializing input.
+Using Windows.Gaming.Input
+UnloadTime: 13.566100 ms
+Camera "Main Camera" does not use a Tracked Pose Driver (Input System), so its transform will not be updated by an XR device.  In order for this to be updated, please add a Tracked Pose Driver (Input System) with bindings for position and rotation of the center eye.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:66)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:226)
+Unity.XR.CoreUtils.XROrigin:Awake () (at ./Library/PackageCache/com.unity.xr.core-utils@a8b900321199/Runtime/XROrigin.cs:554)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 226)
+
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+CodeReloadManager destroyed
+PlayerConnection::Cleanup##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796131064021,"processId":47904,"allocatedMemory":577908,"memoryLabels":[{"Default":1792},{"Thread":768},{"Manager":539988},{"GfxDevice":72},{"GfxThread":2304},{"Audio":544},{"Serialization":17000},{"Input":2440},{"String":535},{"PoolAlloc":288},{"ScriptManager":5712},{"CodeReload":440},{"CloudService":144},{"WebRequest":3877},{"VR":2072},{"Video":144},{"NativeArray":372},{"CrashReporter":2040},{"CoreBusinessMetrics":128}]}

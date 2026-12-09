@@ -1,0 +1,25 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 23512)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 9128)
+VBCSCompiler prewarm took 56.35 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.11f1 (34837772f4f8) revision 3441527'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-MOHAMED AMINE" at "2026-12-07T13:07:14.5307979Z"
+OS: 'Windows 11  (10.0.26200) Core' Language: 'fr' Physical Memory: 14173 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-07T13:07:14Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.11f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+C:\Users\MOHAMED AMINE\My project (1)
+-executeMethod
+EvacuationSceneBuilder.Setup
+-logFile
+C:\Users\MOHAMED AMINE\My project (1)\Documentation\openxr-setup-session.log
+Successfully changed project path to: C:\Users\MOHAMED AMINE\My project (1)
+C:/Users/MOHAMED AMINE/My project (1)
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 1

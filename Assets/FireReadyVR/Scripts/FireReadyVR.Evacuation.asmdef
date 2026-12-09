@@ -1,0 +1,6 @@
+{
+  "name": "FireReadyVR.Evacuation",
+  "rootNamespace": "FireReadyVR.Evacuation",
+  "references": ["Unity.InputSystem", "Unity.XR.CoreUtils", "Unity.XR.Management", "Unity.XR.Interaction.Toolkit", "Unity.TextMeshPro", "UnityEngine.UI"],
+  "autoReferenced": true
+}

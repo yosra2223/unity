@@ -1,0 +1,11 @@
+Recette finale du lecteur Windows - 2026-12-01
+
+Build Unity 6000.6.11f1 : Succeeded ; Errors: 0.
+Tests EditMode : Passed, 7/7.
+Tests PlayMode : Passed, 9/9.
+Validation structurelle des scènes Unity : 0 erreur.
+Contrôle statique : 33 scripts C#, 4 assemblies ; ressources, GUID et liaisons validés.
+Démarrage du build en mode PC (-fireReadyDesktop, Direct3D 11) : fenêtre FireReadyVR_Evacuation créée et toujours active après 12 secondes. Le processus a ensuite été arrêté par le contrôle de recette.
+Parcours PlayMode nominal : score 100, 10 actions correctes, 0 erreur. Parcours avec erreurs : cas E2E enregistré séparément.
+
+Limite : aucun runtime OpenXR ni casque VR disponible sur cette machine ; la recette physique VR n'a donc pas été exécutée. Le démarrage PC ne valide pas l'affichage ou les contrôleurs dans un casque.

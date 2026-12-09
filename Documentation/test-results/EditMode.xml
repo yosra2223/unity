@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="11" result="Passed" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0,109168">
+  <test-suite type="TestSuite" id="1000" name="FireReadyVR_Evacuation" fullname="FireReadyVR_Evacuation" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.109168" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1014" name="FireReadyVR.Evacuation.Tests.dll" fullname="C:/Users/MOHAMED AMINE/My project (1)/Library/ScriptAssemblies/FireReadyVR.Evacuation.Tests.dll" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.092314" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="47192" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestFixture" id="1002" name="EvaluationTests" fullname="EvaluationTests" classname="EvaluationTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.088150" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1011" name="ClosingOneOfTwoDoorsEarnsPartialCredit" fullname="EvaluationTests.ClosingOneOfTwoDoorsEarnsPartialCredit" methodname="ClosingOneOfTwoDoorsEarnsPartialCredit" classname="EvaluationTests" runstate="Runnable" seed="862075879" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.041157" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1005" name="CorrectActionsAreUnique" fullname="EvaluationTests.CorrectActionsAreUnique" methodname="CorrectActionsAreUnique" classname="EvaluationTests" runstate="Runnable" seed="2093226904" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.001033" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1013" name="EmptyWeightsAreRejected" fullname="EvaluationTests.EmptyWeightsAreRejected" methodname="EmptyWeightsAreRejected" classname="EvaluationTests" runstate="Runnable" seed="622549523" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.006699" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1007" name="FailedCategoryCannotBeRecoveredByRepeatedAction" fullname="EvaluationTests.FailedCategoryCannotBeRecoveredByRepeatedAction" methodname="FailedCategoryCannotBeRecoveredByRepeatedAction" classname="EvaluationTests" runstate="Runnable" seed="254476023" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.000547" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1012" name="IncompleteIsNotSuccessful" fullname="EvaluationTests.IncompleteIsNotSuccessful" methodname="IncompleteIsNotSuccessful" classname="EvaluationTests" runstate="Runnable" seed="1689020854" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.000453" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1008" name="PartialDoorChecksEarnPartialCredit" fullname="EvaluationTests.PartialDoorChecksEarnPartialCredit" methodname="PartialDoorChecksEarnPartialCredit" classname="EvaluationTests" runstate="Runnable" seed="848739818" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.000680" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1010" name="PassingSmokeWithoutCrouchingEarnsHalfSmokeCredit" fullname="EvaluationTests.PassingSmokeWithoutCrouchingEarnsHalfSmokeCredit" methodname="PassingSmokeWithoutCrouchingEarnsHalfSmokeCredit" classname="EvaluationTests" runstate="Runnable" seed="1635652699" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.002726" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1003" name="PerfectRunIs100" fullname="EvaluationTests.PerfectRunIs100" methodname="PerfectRunIs100" classname="EvaluationTests" runstate="Runnable" seed="1126061804" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.000671" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1004" name="RepeatedErrorCountsOnce" fullname="EvaluationTests.RepeatedErrorCountsOnce" methodname="RepeatedErrorCountsOnce" classname="EvaluationTests" runstate="Runnable" seed="1346743358" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.000531" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1009" name="SmokeTraversalAndCrouchingEarnSeparateCredit" fullname="EvaluationTests.SmokeTraversalAndCrouchingEarnSeparateCredit" methodname="SmokeTraversalAndCrouchingEarnSeparateCredit" classname="EvaluationTests" runstate="Runnable" seed="1206773656" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.000701" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1006" name="SpeedHasNoInfluence" fullname="EvaluationTests.SpeedHasNoInfluence" methodname="SpeedHasNoInfluence" classname="EvaluationTests" runstate="Runnable" seed="414053632" result="Passed" start-time="2026-12-09 11:48:54Z" end-time="2026-12-09 11:48:54Z" duration="0.000513" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: C:/Users/MOHAMED AMINE/AppData/LocalLow/FireReadyVR/FireReadyVR_Evacuation\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
